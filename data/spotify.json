@@ -1,134 +1,134 @@
 {
-  "updated_at": "2026-11-28T14:38:14Z",
+  "updated_at": "2026-11-28T21:55:42Z",
   "recent": {
     "top_tracks": [
       {
-        "name": "Kiss",
-        "artist": "Prince",
-        "album": "Parade - Music from the Motion Picture Under the Cherry Moon",
-        "image": "https://i.scdn.co/image/ab67616d00001e0223cc0f0a925845a3de4aca38",
-        "url": "https://open.spotify.com/track/62LJFaYihsdVrrkgUOJC05",
-        "played_at": "2026-11-28T04:43:12.241Z",
+        "name": "Sick Love",
+        "artist": "Red Hot Chili Peppers",
+        "album": "The Getaway",
+        "image": "https://i.scdn.co/image/ab67616d00001e0258406b3f1ac3ceaff7a64fef",
+        "url": "https://open.spotify.com/track/6GsP3uMCd0Dn5T37C93waZ",
+        "played_at": "2026-11-28T21:52:56.996Z",
         "tracks": [
-          "Kiss"
+          "Sick Love"
         ],
         "track_count": 1
       },
       {
-        "name": "Smooth (feat. Rob Thomas)",
-        "artist": "Santana, Rob Thomas",
-        "album": "Supernatural (Legacy Edition)",
-        "image": "https://i.scdn.co/image/ab67616d00001e0205517e4e2defded1e818d3d0",
-        "url": "https://open.spotify.com/track/2pX4FpOgwItRVPPUFdRcxA",
-        "played_at": "2026-11-27T20:29:13.146Z",
+        "name": "Dani California",
+        "artist": "Red Hot Chili Peppers",
+        "album": "Stadium Arcadium",
+        "image": "https://i.scdn.co/image/ab67616d00001e0209fd83d32aee93dceba78517",
+        "url": "https://open.spotify.com/track/10Nmj3JCNoMeBQ87uw5j8k",
+        "played_at": "2026-11-28T21:49:15.537Z",
         "tracks": [
-          "Smooth (feat. Rob Thomas)"
+          "Dani California"
         ],
         "track_count": 1
       },
       {
-        "name": "It Ain't Over 'Til It's Over",
-        "artist": "Lenny Kravitz",
-        "album": "Mama Said",
-        "image": "https://i.scdn.co/image/ab67616d00001e02bfc19627a4a3a604c0a195e5",
-        "url": "https://open.spotify.com/track/6VnpKLtfNH4Dk09YSGPSyR",
-        "played_at": "2026-11-27T20:24:17.713Z",
+        "name": "By the Way",
+        "artist": "Red Hot Chili Peppers",
+        "album": "By the Way (Deluxe Edition)",
+        "image": "https://i.scdn.co/image/ab67616d00001e02de1af2785a83cc660155a0c4",
+        "url": "https://open.spotify.com/track/1f2V8U1BiWaC9aJWmpOARe",
+        "played_at": "2026-11-28T21:44:33.340Z",
         "tracks": [
-          "It Ain't Over 'Til It's Over"
+          "By the Way"
         ],
         "track_count": 1
       },
       {
-        "name": "Don't You Worry 'Bout A Thing",
-        "artist": "Stevie Wonder",
-        "album": "Innervisions",
-        "image": "https://i.scdn.co/image/ab67616d00001e02ea8ab1a548312b79ac955266",
-        "url": "https://open.spotify.com/track/1QvWxgZvTU0w8rlPRE5Zrv",
-        "played_at": "2026-11-27T20:20:14.577Z",
+        "name": "Scar Tissue",
+        "artist": "Red Hot Chili Peppers",
+        "album": "Californication (Deluxe Edition)",
+        "image": "https://i.scdn.co/image/ab67616d00001e0294d08ab63e57b0cae74e8595",
+        "url": "https://open.spotify.com/track/1G391cbiT3v3Cywg8T7DM1",
+        "played_at": "2026-11-28T21:40:56.411Z",
         "tracks": [
-          "Don't You Worry 'Bout A Thing"
+          "Scar Tissue"
         ],
         "track_count": 1
       },
       {
-        "name": "24K Magic",
-        "artist": "Bruno Mars",
-        "album": "24K Magic",
-        "image": "https://i.scdn.co/image/ab67616d00001e02232711f7d66a1e19e89e28c5",
-        "url": "https://open.spotify.com/track/6b8Be6ljOzmkOmFslEb23P",
-        "played_at": "2026-11-27T20:15:29.244Z",
+        "name": "Dark Necessities",
+        "artist": "Red Hot Chili Peppers",
+        "album": "The Getaway",
+        "image": "https://i.scdn.co/image/ab67616d00001e0258406b3f1ac3ceaff7a64fef",
+        "url": "https://open.spotify.com/track/2oaK4JLVnmRGIO9ytBE1bt",
+        "played_at": "2026-11-28T21:37:20.494Z",
         "tracks": [
-          "24K Magic"
+          "Dark Necessities"
         ],
         "track_count": 1
       },
       {
-        "name": "Vultures",
-        "artist": "John Mayer",
-        "album": "Continuum",
-        "image": "https://i.scdn.co/image/ab67616d00001e02fa8e8cc9d6d0862b7033dbaa",
-        "url": "https://open.spotify.com/track/77MmCOTWbUlQBnlEtdlCbN",
-        "played_at": "2026-11-27T20:11:42.749Z",
+        "name": "Snow (Hey Oh)",
+        "artist": "Red Hot Chili Peppers",
+        "album": "Stadium Arcadium",
+        "image": "https://i.scdn.co/image/ab67616d00001e0209fd83d32aee93dceba78517",
+        "url": "https://open.spotify.com/track/2aibwv5hGXSgw7Yru8IYTO",
+        "played_at": "2026-11-28T21:32:18.483Z",
         "tracks": [
-          "Vultures"
+          "Snow (Hey Oh)"
         ],
         "track_count": 1
       },
       {
-        "name": "Give Me One Reason",
-        "artist": "Tracy Chapman",
-        "album": "New Beginning",
-        "image": "https://i.scdn.co/image/ab67616d00001e026b38571f15487588ed53032f",
-        "url": "https://open.spotify.com/track/4vDBJeeQCbhP9FaPPMsYkY",
-        "played_at": "2026-11-27T20:07:30.450Z",
+        "name": "Can't Stop",
+        "artist": "Red Hot Chili Peppers",
+        "album": "By the Way (Deluxe Edition)",
+        "image": "https://i.scdn.co/image/ab67616d00001e02de1af2785a83cc660155a0c4",
+        "url": "https://open.spotify.com/track/3ZOEytgrvLwQaqXreDs2Jx",
+        "played_at": "2026-11-28T21:26:43.801Z",
         "tracks": [
-          "Give Me One Reason"
+          "Can't Stop"
         ],
         "track_count": 1
       },
       {
-        "name": "You Make Me Feel Like Dancing - Remastered",
-        "artist": "Leo Sayer",
-        "album": "Endless Flight",
-        "image": "https://i.scdn.co/image/ab67616d00001e02a256a6d0381defca9e0171a0",
-        "url": "https://open.spotify.com/track/6gTrbqZnyljwXdYQTyBkSx",
-        "played_at": "2026-11-27T20:03:01.649Z",
+        "name": "Otherside",
+        "artist": "Red Hot Chili Peppers",
+        "album": "Californication (Deluxe Edition)",
+        "image": "https://i.scdn.co/image/ab67616d00001e0294d08ab63e57b0cae74e8595",
+        "url": "https://open.spotify.com/track/64BbK9SFKH2jk86U3dGj2P",
+        "played_at": "2026-11-28T21:22:14.783Z",
         "tracks": [
-          "You Make Me Feel Like Dancing - Remastered"
+          "Otherside"
         ],
         "track_count": 1
       }
     ],
     "top_artists": [
       {
+        "name": "Red Hot Chili Peppers",
+        "image": "https://i.scdn.co/image/ab67616100005174c33cc15260b767ddec982ce8",
+        "url": "https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5"
+      },
+      {
         "name": "Bruno Mars",
         "image": "https://i.scdn.co/image/ab67616100005174c7688aad1bf03986934d7e26",
         "url": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
       },
       {
+        "name": "The Black Crowes",
+        "image": "https://i.scdn.co/image/ab676161000051747177a009d34c009b8dbf596c",
+        "url": "https://open.spotify.com/artist/5krkohEVJYw0qoB5VWwxaC"
+      },
+      {
+        "name": "Vampire Weekend",
+        "image": "https://i.scdn.co/image/ab676161000051740bb49b0b71ab3f5871860617",
+        "url": "https://open.spotify.com/artist/5BvJzeQpmsdsFp4HGUYUEx"
+      },
+      {
+        "name": "Turnstile",
+        "image": "https://i.scdn.co/image/ab67616100005174a4c3fd0017b42344516dc16c",
+        "url": "https://open.spotify.com/artist/2qnpHrOzdmOo1S4ox3j17x"
+      },
+      {
         "name": "Stevie Wonder",
         "image": "https://i.scdn.co/image/37c7875911b1d8195b05d40061a86bd01908a0d9",
         "url": "https://open.spotify.com/artist/7guDJrEfX3qb6FEbdPA5qi"
-      },
-      {
-        "name": "Anderson .Paak",
-        "image": "https://i.scdn.co/image/ab6761610000517496287bd47570ff13f0c01496",
-        "url": "https://open.spotify.com/artist/3jK9MiCrA42lLAdMGUZpwa"
-      },
-      {
-        "name": "Silk Sonic",
-        "image": "https://i.scdn.co/image/ab6772690000dd223f22dcab715891ad4e39da71",
-        "url": "https://open.spotify.com/artist/6PvvGcCY2XtUcSRld1Wilr"
-      },
-      {
-        "name": "Prince",
-        "image": "https://i.scdn.co/image/ab67616100005174adf109a73dae96653131b023",
-        "url": "https://open.spotify.com/artist/5a2EaR3hamoenG9rDuVn8j"
-      },
-      {
-        "name": "The Strokes",
-        "image": "https://i.scdn.co/image/ab6761610000517498856eea770468af6dd999d9",
-        "url": "https://open.spotify.com/artist/0epOFNiUfyON9EYx7Tpr6V"
       }
     ]
   },
