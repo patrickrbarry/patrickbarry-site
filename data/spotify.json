@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-11-29T11:07:37Z",
+  "updated_at": "2026-11-29T19:36:53Z",
   "recent": {
     "top_tracks": [
+      {
+        "name": "SEEIN\u2019 STARS",
+        "artist": "Turnstile",
+        "album": "NEVER ENOUGH",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e6b88d3e4886ae3a17621c53",
+        "url": "https://open.spotify.com/track/2Z4nIITCxUoaZvFug5FxtO",
+        "played_at": "2026-11-29T16:54:37.920Z",
+        "tracks": [
+          "SEEIN\u2019 STARS"
+        ],
+        "track_count": 1
+      },
       {
         "name": "Kick Stones (The Boys)",
         "artist": "Westside Cowboy",
@@ -85,18 +97,6 @@
           "Alpha Zulu"
         ],
         "track_count": 1
-      },
-      {
-        "name": "Either Way",
-        "artist": "Wilco",
-        "album": "Sky Blue Sky",
-        "image": "https://i.scdn.co/image/ab67616d00001e0248473ebc10dfa3cf74da92c6",
-        "url": "https://open.spotify.com/track/5ovcVaOus1Wv4vTtyGXlhB",
-        "played_at": "2026-11-29T05:14:09.345Z",
-        "tracks": [
-          "Either Way"
-        ],
-        "track_count": 1
       }
     ],
     "top_artists": [
@@ -126,9 +126,9 @@
         "url": "https://open.spotify.com/artist/2gFsmDBM0hkoZPmrO5EdyO"
       },
       {
-        "name": "Westside Cowboy",
-        "image": "https://i.scdn.co/image/ab676161000051749a41d7c8e586a10d0518c081",
-        "url": "https://open.spotify.com/artist/5LfO4rbJarBvHjB34mU9m2"
+        "name": "Turnstile",
+        "image": "https://i.scdn.co/image/ab67616100005174a4c3fd0017b42344516dc16c",
+        "url": "https://open.spotify.com/artist/2qnpHrOzdmOo1S4ox3j17x"
       }
     ]
   },
