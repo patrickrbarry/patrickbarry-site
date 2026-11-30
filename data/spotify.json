@@ -1,134 +1,134 @@
 {
-  "updated_at": "2026-11-29T19:36:53Z",
+  "updated_at": "2026-11-30T10:42:51Z",
   "recent": {
     "top_tracks": [
       {
-        "name": "SEEIN\u2019 STARS",
-        "artist": "Turnstile",
-        "album": "NEVER ENOUGH",
-        "image": "https://i.scdn.co/image/ab67616d00001e02e6b88d3e4886ae3a17621c53",
-        "url": "https://open.spotify.com/track/2Z4nIITCxUoaZvFug5FxtO",
-        "played_at": "2026-11-29T16:54:37.920Z",
+        "name": "Under The Pressure",
+        "artist": "The War On Drugs",
+        "album": "Lost In The Dream",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f34338e9270f9c0561cf4c7e",
+        "url": "https://open.spotify.com/track/5j58jhAFzAy0keSuQYsQBn",
+        "played_at": "2026-11-30T03:25:50.835Z",
         "tracks": [
-          "SEEIN\u2019 STARS"
+          "Under The Pressure"
         ],
         "track_count": 1
       },
       {
-        "name": "Kick Stones (The Boys)",
-        "artist": "Westside Cowboy",
-        "album": "It Goes On",
-        "image": "https://i.scdn.co/image/ab67616d00001e0259b4c22ba76349483371d480",
-        "url": "https://open.spotify.com/track/6l5shPEg84qzJcojS0zMrV",
-        "played_at": "2026-11-29T06:56:20.689Z",
+        "name": "Thorn In My Pride",
+        "artist": "The Black Crowes",
+        "album": "The Southern Harmony And Musical Companion",
+        "image": "https://i.scdn.co/image/ab67616d00001e028d02d37cd208d1cb2e0d29a4",
+        "url": "https://open.spotify.com/track/4VDfpqLKbbuMMRIl14LLTg",
+        "played_at": "2026-11-30T00:45:02.907Z",
         "tracks": [
-          "Kick Stones (The Boys)"
+          "Thorn In My Pride"
         ],
         "track_count": 1
       },
       {
-        "name": "She's Leaving You",
-        "artist": "MJ Lenderman",
-        "album": "Manning Fireworks",
-        "image": "https://i.scdn.co/image/ab67616d00001e02b18fae872e1700b83e72a15b",
-        "url": "https://open.spotify.com/track/4hJ5jWbqstdYt555NhdtNk",
-        "played_at": "2026-11-29T05:42:22.780Z",
+        "name": "Night By Night",
+        "artist": "Steely Dan",
+        "album": "Pretzel Logic",
+        "image": "https://i.scdn.co/image/ab67616d00001e02120746a40f65d11c2ac29647",
+        "url": "https://open.spotify.com/track/38VMtB7XKuFYDaNsyEuMKR",
+        "played_at": "2026-11-30T00:38:47.411Z",
         "tracks": [
-          "She's Leaving You"
+          "Night By Night"
         ],
         "track_count": 1
       },
       {
-        "name": "Mary Boone",
-        "artist": "Vampire Weekend",
-        "album": "Only God Was Above Us",
-        "image": "https://i.scdn.co/image/ab67616d00001e024eb80469be3cfbbd3471081d",
-        "url": "https://open.spotify.com/track/6OjwIdLlkjCLuOThOwODEY",
-        "played_at": "2026-11-29T05:38:06.793Z",
-        "tracks": [
-          "Mary Boone"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Impossible Germany",
-        "artist": "Wilco",
-        "album": "Sky Blue Sky",
-        "image": "https://i.scdn.co/image/ab67616d00001e0248473ebc10dfa3cf74da92c6",
-        "url": "https://open.spotify.com/track/6L0BBPYeWnaQJeDa0ox0IA",
-        "played_at": "2026-11-29T05:32:32.488Z",
-        "tracks": [
-          "Impossible Germany"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "No One Knows",
+        "name": "Mexicola",
         "artist": "Queens of the Stone Age",
-        "album": "Songs For The Deaf",
-        "image": "https://i.scdn.co/image/ab67616d00001e029b62c36a1f8ac00d60f460cc",
-        "url": "https://open.spotify.com/track/6NvRxjfYkkT2SpirAlmsjH",
-        "played_at": "2026-11-29T05:27:04.817Z",
+        "album": "Queens of the Stone Age",
+        "image": "https://i.scdn.co/image/ab67616d00001e029092d41ad0fc7ed16068efe2",
+        "url": "https://open.spotify.com/track/4NK1A89eLfNQPCoOLxLCSl",
+        "played_at": "2026-11-30T00:35:08.214Z",
         "tracks": [
-          "No One Knows"
+          "Mexicola"
         ],
         "track_count": 1
       },
       {
-        "name": "The Opposite",
-        "artist": "The Smile",
-        "album": "A Light for Attracting Attention",
-        "image": "https://i.scdn.co/image/ab67616d00001e02423ac018d0ec2301e40948a0",
-        "url": "https://open.spotify.com/track/6adP4Nm71rKd9TKeRIMYZw",
-        "played_at": "2026-11-29T05:22:26.274Z",
+        "name": "Gunman",
+        "artist": "Them Crooked Vultures",
+        "album": "Them Crooked Vultures",
+        "image": "https://i.scdn.co/image/ab67616d00001e027355bb17937d57983e09f9f9",
+        "url": "https://open.spotify.com/track/1hreMeBwxRRmChwRSjP1Kk",
+        "played_at": "2026-11-30T00:30:19.452Z",
         "tracks": [
-          "The Opposite"
+          "Gunman"
         ],
         "track_count": 1
       },
       {
-        "name": "Alpha Zulu",
-        "artist": "Phoenix",
-        "album": "Alpha Zulu",
-        "image": "https://i.scdn.co/image/ab67616d00001e02f1741ef093cf4d62b0b4a94d",
-        "url": "https://open.spotify.com/track/1QgegXUzfvRJxNRHM9sP3F",
-        "played_at": "2026-11-29T05:19:23.072Z",
+        "name": "Nonfiction",
+        "artist": "The Black Crowes",
+        "album": "amorica.",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fd80dcd6e6fa06d0603d64f3",
+        "url": "https://open.spotify.com/track/1H12ssYAWFGmZccgBKrQ6g",
+        "played_at": "2026-11-30T00:25:38.777Z",
         "tracks": [
-          "Alpha Zulu"
+          "Nonfiction"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "Paper Scratcher",
+        "artist": "Blind Melon",
+        "album": "Blind Melon",
+        "image": "https://i.scdn.co/image/ab67616d00001e027ed1df1690df31d094d7c2bc",
+        "url": "https://open.spotify.com/track/02oUooUEqZcSutUaEs8xHy",
+        "played_at": "2026-11-30T00:21:31.135Z",
+        "tracks": [
+          "Paper Scratcher"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "Low",
+        "artist": "Foo Fighters",
+        "album": "One By One (Expanded Edition)",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bfff163b0602156a983fa079",
+        "url": "https://open.spotify.com/track/3j8ja2Hq824OaRqIENJPTH",
+        "played_at": "2026-11-30T00:18:24.341Z",
+        "tracks": [
+          "Low"
         ],
         "track_count": 1
       }
     ],
     "top_artists": [
       {
-        "name": "Red Hot Chili Peppers",
-        "image": "https://i.scdn.co/image/ab67616100005174c33cc15260b767ddec982ce8",
-        "url": "https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5"
+        "name": "The Black Crowes",
+        "image": "https://i.scdn.co/image/ab676161000051747177a009d34c009b8dbf596c",
+        "url": "https://open.spotify.com/artist/5krkohEVJYw0qoB5VWwxaC"
       },
       {
-        "name": "Vampire Weekend",
-        "image": "https://i.scdn.co/image/ab676161000051740bb49b0b71ab3f5871860617",
-        "url": "https://open.spotify.com/artist/5BvJzeQpmsdsFp4HGUYUEx"
+        "name": "Queens of the Stone Age",
+        "image": "https://i.scdn.co/image/ab6761610000517469e0a759aed9e92dd2c7ce02",
+        "url": "https://open.spotify.com/artist/4pejUc4iciQfgdX6OKulQn"
       },
       {
-        "name": "Radiohead",
-        "image": "https://i.scdn.co/image/ab67616100005174959527d2fabc9c64287e57b9",
-        "url": "https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb"
+        "name": "Everclear",
+        "image": "https://i.scdn.co/image/ab67616100005174d1bb1d66a3bf8ea9a831c184",
+        "url": "https://open.spotify.com/artist/694QW15WkebjcrWgQHzRYF"
       },
       {
-        "name": "Wilco",
-        "image": "https://i.scdn.co/image/ab67616100005174b990b82996651d23ab4df7e8",
-        "url": "https://open.spotify.com/artist/2QoU3awHVdcHS8LrZEKvSM"
+        "name": "Them Crooked Vultures",
+        "image": "https://i.scdn.co/image/a1792d5eb9cee6c5faaee1b8aafa1cb7205641ca",
+        "url": "https://open.spotify.com/artist/4zYQWYmtimAEmI6WWEzGfO"
       },
       {
-        "name": "Tedeschi Trucks Band",
-        "image": "https://i.scdn.co/image/ab67616100005174e3ac95b46386a5ddd3dc68a8",
-        "url": "https://open.spotify.com/artist/2gFsmDBM0hkoZPmrO5EdyO"
+        "name": "Foo Fighters",
+        "image": "https://i.scdn.co/image/ab676161000051741db35bc9c01d2b1c151e44ce",
+        "url": "https://open.spotify.com/artist/7jy3rLJdDQY21OgRLCZ9sD"
       },
       {
-        "name": "Turnstile",
-        "image": "https://i.scdn.co/image/ab67616100005174a4c3fd0017b42344516dc16c",
-        "url": "https://open.spotify.com/artist/2qnpHrOzdmOo1S4ox3j17x"
+        "name": "Weezer",
+        "image": "https://i.scdn.co/image/ab67616100005174ed4caac362c0498e92337a5c",
+        "url": "https://open.spotify.com/artist/3jOstUTkEu2JkjvRdBA5Gu"
       }
     ]
   },
