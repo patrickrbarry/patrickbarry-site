@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-03",
+  "updated_at": "2026-12-04",
   "companies": [
     {
       "name": "1Huddle",
@@ -52,6 +52,10 @@
     {
       "name": "Aeroshield",
       "group": "Climate, Energy & Materials"
+    },
+    {
+      "name": "Aeyron Health",
+      "group": "Unclassified"
     },
     {
       "name": "AgenQ",
@@ -638,6 +642,10 @@
       "group": "Fintech & Financial Infrastructure"
     },
     {
+      "name": "Gracewell.ai",
+      "group": "Unclassified"
+    },
+    {
       "name": "Grupago",
       "group": "Unclassified"
     },
@@ -766,6 +774,10 @@
       "group": "Marketplaces & Two-Sided Platforms"
     },
     {
+      "name": "Kidney Collective",
+      "group": "Unclassified"
+    },
+    {
       "name": "Kidsmart.ai",
       "group": "Consumer Lifestyle Apps"
     },
@@ -876,6 +888,10 @@
     {
       "name": "Magic Sword",
       "group": "AI/Dev Infrastructure, Security & Web3"
+    },
+    {
+      "name": "Maheeb Jaouni",
+      "group": "Unclassified"
     },
     {
       "name": "Main Therapeutics",
@@ -1210,10 +1226,6 @@
       "group": "Unclassified"
     },
     {
-      "name": "Purly",
-      "group": "Modern Healthtech & Wellness"
-    },
-    {
       "name": "Purple Dot",
       "group": "Enterprise AI & Automation"
     },
@@ -1280,6 +1292,10 @@
     {
       "name": "Resebel, LLC",
       "group": "Fintech & Financial Infrastructure"
+    },
+    {
+      "name": "Restora (Purly)",
+      "group": "Unclassified"
     },
     {
       "name": "Reveal Innovations",
@@ -1362,6 +1378,10 @@
       "group": "Enterprise AI & Automation"
     },
     {
+      "name": "Serenx",
+      "group": "Unclassified"
+    },
+    {
       "name": "Seven Point Tone",
       "group": "Modern Healthtech & Wellness"
     },
@@ -1390,8 +1410,8 @@
       "group": "Modern Healthtech & Wellness"
     },
     {
-      "name": "Solela Engergy",
-      "group": "Climate, Energy & Materials"
+      "name": "Solela Energy",
+      "group": "Unclassified"
     },
     {
       "name": "SongSuite",
@@ -1514,8 +1534,8 @@
       "group": "Fintech & Financial Infrastructure"
     },
     {
-      "name": "The Raine Goup",
-      "group": "Fintech & Financial Infrastructure"
+      "name": "The Raine Group",
+      "group": "Unclassified"
     },
     {
       "name": "The Whole Group",
@@ -1550,8 +1570,8 @@
       "group": "Enterprise AI & Automation"
     },
     {
-      "name": "Topotoretes",
-      "group": "AI/Dev Infrastructure, Security & Web3"
+      "name": "Topoteretes",
+      "group": "Unclassified"
     },
     {
       "name": "Totoscope",
@@ -1598,8 +1618,8 @@
       "group": "Legal, Compliance & GovTech"
     },
     {
-      "name": "Unmudi",
-      "group": "Marketplaces & Two-Sided Platforms"
+      "name": "Unmudl",
+      "group": "Unclassified"
     },
     {
       "name": "Unseen",
