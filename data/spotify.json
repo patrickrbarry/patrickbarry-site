@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T08:33:46Z",
+  "updated_at": "2026-12-05T17:33:33Z",
   "recent": {
     "top_tracks": [
       {
@@ -8,8 +8,9 @@
         "album": "Popstar",
         "image": "https://i.scdn.co/image/ab67616d00001e02f8dc54881b35310061266cdf",
         "url": "https://open.spotify.com/album/06CjF89lLSSiVWXujVVtQs",
-        "played_at": "2026-12-04T22:40:28.934Z",
+        "played_at": "2026-12-05T15:19:07.971Z",
         "tracks": [
+          "Nobody Wanna Dance Anymore",
           "Pillow Fight",
           "Crash Out",
           "I\u2019d Rather Be Alone",
@@ -20,7 +21,7 @@
           "Too Easy",
           "Sunglasses"
         ],
-        "track_count": 9
+        "track_count": 10
       },
       {
         "name": "NEVER ENOUGH",
@@ -119,14 +120,14 @@
         "url": "https://open.spotify.com/artist/5krkohEVJYw0qoB5VWwxaC"
       },
       {
-        "name": "Queens of the Stone Age",
-        "image": "https://i.scdn.co/image/ab6761610000517469e0a759aed9e92dd2c7ce02",
-        "url": "https://open.spotify.com/artist/4pejUc4iciQfgdX6OKulQn"
-      },
-      {
         "name": "Turnstile",
         "image": "https://i.scdn.co/image/ab67616100005174a4c3fd0017b42344516dc16c",
         "url": "https://open.spotify.com/artist/2qnpHrOzdmOo1S4ox3j17x"
+      },
+      {
+        "name": "Queens of the Stone Age",
+        "image": "https://i.scdn.co/image/ab6761610000517469e0a759aed9e92dd2c7ce02",
+        "url": "https://open.spotify.com/artist/4pejUc4iciQfgdX6OKulQn"
       },
       {
         "name": "Them Crooked Vultures",
