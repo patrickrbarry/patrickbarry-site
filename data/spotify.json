@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T17:29:38Z",
+  "updated_at": "2026-12-05T00:17:21Z",
   "recent": {
     "top_tracks": [
       {
@@ -8,14 +8,19 @@
         "album": "Popstar",
         "image": "https://i.scdn.co/image/ab67616d00001e02f8dc54881b35310061266cdf",
         "url": "https://open.spotify.com/album/06CjF89lLSSiVWXujVVtQs",
-        "played_at": "2026-12-01T22:24:27.361Z",
+        "played_at": "2026-12-04T22:40:28.934Z",
         "tracks": [
+          "Pillow Fight",
+          "Crash Out",
+          "I\u2019d Rather Be Alone",
+          "Overdramatic",
+          "Flashbacks",
           "Empty Stadium",
           "Melatonin",
           "Too Easy",
           "Sunglasses"
         ],
-        "track_count": 4
+        "track_count": 9
       },
       {
         "name": "NEVER ENOUGH",
@@ -114,24 +119,24 @@
         "url": "https://open.spotify.com/artist/5krkohEVJYw0qoB5VWwxaC"
       },
       {
-        "name": "Turnstile",
-        "image": "https://i.scdn.co/image/ab67616100005174a4c3fd0017b42344516dc16c",
-        "url": "https://open.spotify.com/artist/2qnpHrOzdmOo1S4ox3j17x"
-      },
-      {
         "name": "Queens of the Stone Age",
         "image": "https://i.scdn.co/image/ab6761610000517469e0a759aed9e92dd2c7ce02",
         "url": "https://open.spotify.com/artist/4pejUc4iciQfgdX6OKulQn"
       },
       {
-        "name": "Everclear",
-        "image": "https://i.scdn.co/image/ab67616100005174d1bb1d66a3bf8ea9a831c184",
-        "url": "https://open.spotify.com/artist/694QW15WkebjcrWgQHzRYF"
+        "name": "Turnstile",
+        "image": "https://i.scdn.co/image/ab67616100005174a4c3fd0017b42344516dc16c",
+        "url": "https://open.spotify.com/artist/2qnpHrOzdmOo1S4ox3j17x"
       },
       {
         "name": "Them Crooked Vultures",
         "image": "https://i.scdn.co/image/a1792d5eb9cee6c5faaee1b8aafa1cb7205641ca",
         "url": "https://open.spotify.com/artist/4zYQWYmtimAEmI6WWEzGfO"
+      },
+      {
+        "name": "Foo Fighters",
+        "image": "https://i.scdn.co/image/ab676161000051741db35bc9c01d2b1c151e44ce",
+        "url": "https://open.spotify.com/artist/7jy3rLJdDQY21OgRLCZ9sD"
       }
     ]
   },
