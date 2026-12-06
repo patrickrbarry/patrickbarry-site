@@ -1,143 +1,142 @@
 {
-  "updated_at": "2026-12-06T04:30:29Z",
+  "updated_at": "2026-12-06T14:01:20Z",
   "recent": {
     "top_tracks": [
       {
-        "name": "Popstar",
-        "artist": "Tinashe",
-        "album": "Popstar",
-        "image": "https://i.scdn.co/image/ab67616d00001e02f8dc54881b35310061266cdf",
-        "url": "https://open.spotify.com/album/06CjF89lLSSiVWXujVVtQs",
-        "played_at": "2026-12-06T04:29:44.040Z",
-        "tracks": [
-          "I\u2019d Rather Be Alone",
-          "Overdramatic",
-          "Flashbacks",
-          "Empty Stadium",
-          "Melatonin",
-          "Nobody Wanna Dance Anymore",
-          "Pillow Fight",
-          "Crash Out",
-          "Too Easy",
-          "Sunglasses"
-        ],
-        "track_count": 10
-      },
-      {
-        "name": "NEVER ENOUGH",
-        "artist": "Turnstile",
-        "album": "NEVER ENOUGH",
-        "image": "https://i.scdn.co/image/ab67616d00001e02e6b88d3e4886ae3a17621c53",
-        "url": "https://open.spotify.com/track/1zoXDi9AY4TF5JoUuCCTL6",
-        "played_at": "2026-12-01T18:40:18.771Z",
-        "tracks": [
-          "NEVER ENOUGH"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Connect",
-        "artist": "Vampire Weekend",
-        "album": "Only God Was Above Us",
-        "image": "https://i.scdn.co/image/ab67616d00001e024eb80469be3cfbbd3471081d",
-        "url": "https://open.spotify.com/track/3Oko2TgOzXPLlE2dbbsNKV",
-        "played_at": "2026-12-01T15:47:40.972Z",
-        "tracks": [
-          "Connect"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Under The Pressure",
-        "artist": "The War On Drugs",
-        "album": "Lost In The Dream",
-        "image": "https://i.scdn.co/image/ab67616d00001e02f34338e9270f9c0561cf4c7e",
-        "url": "https://open.spotify.com/track/5j58jhAFzAy0keSuQYsQBn",
-        "played_at": "2026-11-30T03:25:50.835Z",
-        "tracks": [
-          "Under The Pressure"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Thorn In My Pride",
+        "name": "Cruel Streak",
         "artist": "The Black Crowes",
-        "album": "The Southern Harmony And Musical Companion",
-        "image": "https://i.scdn.co/image/ab67616d00001e028d02d37cd208d1cb2e0d29a4",
-        "url": "https://open.spotify.com/track/4VDfpqLKbbuMMRIl14LLTg",
-        "played_at": "2026-11-30T00:45:02.907Z",
+        "album": "A Pound of Feathers",
+        "image": "https://i.scdn.co/image/ab67616d00001e0266903e37ae7ffbc040745ea2",
+        "url": "https://open.spotify.com/track/5DwcxI3AviY5EQjqqCq8nn",
+        "played_at": "2026-12-06T08:38:22.936Z",
         "tracks": [
-          "Thorn In My Pride"
+          "Cruel Streak"
         ],
         "track_count": 1
       },
       {
-        "name": "Night By Night",
-        "artist": "Steely Dan",
-        "album": "Pretzel Logic",
-        "image": "https://i.scdn.co/image/ab67616d00001e02120746a40f65d11c2ac29647",
-        "url": "https://open.spotify.com/track/38VMtB7XKuFYDaNsyEuMKR",
-        "played_at": "2026-11-30T00:38:47.411Z",
-        "tracks": [
-          "Night By Night"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Mexicola",
+        "name": "Make It Wit Chu",
         "artist": "Queens of the Stone Age",
-        "album": "Queens of the Stone Age",
-        "image": "https://i.scdn.co/image/ab67616d00001e029092d41ad0fc7ed16068efe2",
-        "url": "https://open.spotify.com/track/4NK1A89eLfNQPCoOLxLCSl",
-        "played_at": "2026-11-30T00:35:08.214Z",
+        "album": "Era Vulgaris",
+        "image": "https://i.scdn.co/image/ab67616d00001e0201b7dc44ae31364925b4eadc",
+        "url": "https://open.spotify.com/track/6GyDY0yE47rfk8pcuKhioh",
+        "played_at": "2026-12-06T07:34:13.865Z",
         "tracks": [
-          "Mexicola"
+          "Make It Wit Chu"
         ],
         "track_count": 1
       },
       {
-        "name": "Gunman",
-        "artist": "Them Crooked Vultures",
-        "album": "Them Crooked Vultures",
-        "image": "https://i.scdn.co/image/ab67616d00001e027355bb17937d57983e09f9f9",
-        "url": "https://open.spotify.com/track/1hreMeBwxRRmChwRSjP1Kk",
-        "played_at": "2026-11-30T00:30:19.452Z",
+        "name": "Roman Holiday",
+        "artist": "Fontaines D.C.",
+        "album": "Skinty Fia",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b23737878e75582c2e255029",
+        "url": "https://open.spotify.com/track/4GKJALTXTwhZgLPp0usd5C",
+        "played_at": "2026-12-06T07:29:23.373Z",
         "tracks": [
-          "Gunman"
+          "Roman Holiday"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "Long Distance Call",
+        "artist": "Phoenix",
+        "album": "It's Never Been Like That (Deluxe Version)",
+        "image": "https://i.scdn.co/image/ab67616d00001e024ba84e6d1472a0eb41ad2158",
+        "url": "https://open.spotify.com/track/7dGubYmPavaI9YNansq9TW",
+        "played_at": "2026-12-06T07:24:54.491Z",
+        "tracks": [
+          "Long Distance Call"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "Cobra",
+        "artist": "Geese",
+        "album": "Getting Killed",
+        "image": "https://i.scdn.co/image/ab67616d00001e0245e82ae0372a50834825c018",
+        "url": "https://open.spotify.com/track/7qOBKhD1a54OvLvVee2tGf",
+        "played_at": "2026-12-06T07:21:48.332Z",
+        "tracks": [
+          "Cobra"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "Lonely in the Future",
+        "artist": "The Strokes",
+        "album": "Reality Awaits",
+        "image": "https://i.scdn.co/image/ab67616d00001e026b458d1409d938dad4e3ba2c",
+        "url": "https://open.spotify.com/track/5gBMUQu2FVV1OYu92hbJjv",
+        "played_at": "2026-12-06T07:18:43.222Z",
+        "tracks": [
+          "Lonely in the Future"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "The New Abnormal",
+        "artist": "The Strokes",
+        "album": "The New Abnormal",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e3f1ba3de4659708c25d0f39",
+        "url": "https://open.spotify.com/album/2xkZV2Hl1Omi8rk2D7t5lN",
+        "played_at": "2026-12-06T07:15:23.022Z",
+        "tracks": [
+          "Ode To The Mets",
+          "Not The Same Anymore",
+          "Why Are Sundays So Depressing",
+          "At The Door",
+          "Eternal Summer",
+          "Bad Decisions",
+          "Brooklyn Bridge To Chorus",
+          "Selfless",
+          "The Adults Are Talking"
+        ],
+        "track_count": 9
+      },
+      {
+        "name": "Babygirl (feat. Doechii)",
+        "artist": "Ravyn Lenae, Doechii",
+        "album": "Blue Island",
+        "image": "https://i.scdn.co/image/ab67616d00001e023ab7676f57b866dd4bb04805",
+        "url": "https://open.spotify.com/track/7b1ue9M7mNskt86uE3TlN7",
+        "played_at": "2026-12-06T06:28:24.613Z",
+        "tracks": [
+          "Babygirl (feat. Doechii)"
         ],
         "track_count": 1
       }
     ],
     "top_artists": [
       {
+        "name": "The Strokes",
+        "image": "https://i.scdn.co/image/ab6761610000517498856eea770468af6dd999d9",
+        "url": "https://open.spotify.com/artist/0epOFNiUfyON9EYx7Tpr6V"
+      },
+      {
         "name": "Tinashe",
         "image": "https://i.scdn.co/image/ab676161000051742aa31460f72545bb40d3fdd7",
         "url": "https://open.spotify.com/artist/0NIIxcxNHmOoyBx03SfTCD"
       },
       {
-        "name": "The Black Crowes",
-        "image": "https://i.scdn.co/image/ab676161000051747177a009d34c009b8dbf596c",
-        "url": "https://open.spotify.com/artist/5krkohEVJYw0qoB5VWwxaC"
+        "name": "Troye Sivan",
+        "image": "https://i.scdn.co/image/ab67616100005174867f3b6ab5f4253a6e947490",
+        "url": "https://open.spotify.com/artist/3WGpXCj9YhhfX11TToZcXP"
       },
       {
-        "name": "Turnstile",
-        "image": "https://i.scdn.co/image/ab67616100005174a4c3fd0017b42344516dc16c",
-        "url": "https://open.spotify.com/artist/2qnpHrOzdmOo1S4ox3j17x"
+        "name": "Doechii",
+        "image": "https://i.scdn.co/image/ab67616100005174ca2fee52c41d3f58ceb6474b",
+        "url": "https://open.spotify.com/artist/4E2rKHVDssGJm2SCDOMMJB"
       },
       {
-        "name": "Queens of the Stone Age",
-        "image": "https://i.scdn.co/image/ab6761610000517469e0a759aed9e92dd2c7ce02",
-        "url": "https://open.spotify.com/artist/4pejUc4iciQfgdX6OKulQn"
+        "name": "Dev Lemons",
+        "image": "https://i.scdn.co/image/ab6761610000517427e3c8110c8a6d18bf3c1534",
+        "url": "https://open.spotify.com/artist/5zbFRbEu3FDkqN4j1awLLO"
       },
       {
-        "name": "Foo Fighters",
-        "image": "https://i.scdn.co/image/ab676161000051741db35bc9c01d2b1c151e44ce",
-        "url": "https://open.spotify.com/artist/7jy3rLJdDQY21OgRLCZ9sD"
-      },
-      {
-        "name": "Red Hot Chili Peppers",
-        "image": "https://i.scdn.co/image/ab67616100005174c33cc15260b767ddec982ce8",
-        "url": "https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5"
+        "name": "Fcukers",
+        "image": "https://i.scdn.co/image/ab67616100005174257b47af6ca3a62995dfef9a",
+        "url": "https://open.spotify.com/artist/3UtzOHYm3lQALkKzVD4wyO"
       }
     ]
   },
