@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T23:31:30Z",
+  "updated_at": "2026-12-06T04:30:29Z",
   "recent": {
     "top_tracks": [
       {
@@ -8,16 +8,16 @@
         "album": "Popstar",
         "image": "https://i.scdn.co/image/ab67616d00001e02f8dc54881b35310061266cdf",
         "url": "https://open.spotify.com/album/06CjF89lLSSiVWXujVVtQs",
-        "played_at": "2026-12-05T15:19:07.971Z",
+        "played_at": "2026-12-06T04:29:44.040Z",
         "tracks": [
-          "Nobody Wanna Dance Anymore",
-          "Pillow Fight",
-          "Crash Out",
           "I\u2019d Rather Be Alone",
           "Overdramatic",
           "Flashbacks",
           "Empty Stadium",
           "Melatonin",
+          "Nobody Wanna Dance Anymore",
+          "Pillow Fight",
+          "Crash Out",
           "Too Easy",
           "Sunglasses"
         ],
@@ -130,14 +130,14 @@
         "url": "https://open.spotify.com/artist/4pejUc4iciQfgdX6OKulQn"
       },
       {
-        "name": "Them Crooked Vultures",
-        "image": "https://i.scdn.co/image/a1792d5eb9cee6c5faaee1b8aafa1cb7205641ca",
-        "url": "https://open.spotify.com/artist/4zYQWYmtimAEmI6WWEzGfO"
-      },
-      {
         "name": "Foo Fighters",
         "image": "https://i.scdn.co/image/ab676161000051741db35bc9c01d2b1c151e44ce",
         "url": "https://open.spotify.com/artist/7jy3rLJdDQY21OgRLCZ9sD"
+      },
+      {
+        "name": "Red Hot Chili Peppers",
+        "image": "https://i.scdn.co/image/ab67616100005174c33cc15260b767ddec982ce8",
+        "url": "https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5"
       }
     ]
   },
