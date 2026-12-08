@@ -141,11 +141,13 @@ def get_cover_url(item):
 def get_author(item):
     authors = item.get("authors") or []
     names = [a.get("name", "") for a in authors if a.get("name")]
+    names = [re.sub(r'\s+\d{4,}$', '', n) for n in names]
     return ", ".join(names) or "Unknown Author"
 
 
 def strip_roles(author):
     """Remove translator/editor/narrator credits: ', Name - role' → ''"""
+    author = re.sub(r'\s+\d{4,}$', '', re.sub(r'\s+[–—]\s+', ' - ', author))
     return re.sub(r'[,;]\s+[^,;]+ - [A-Za-z].*?(?=[,;]\s+[^,;]+ - |$)', '', author).strip().rstrip(';,').strip()
 
 
