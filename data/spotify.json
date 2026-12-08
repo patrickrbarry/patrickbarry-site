@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-07T14:20:44Z",
+  "updated_at": "2026-12-08T03:51:33Z",
   "recent": {
     "top_tracks": [
+      {
+        "name": "Husbands",
+        "artist": "Geese",
+        "album": "Getting Killed",
+        "image": "https://i.scdn.co/image/ab67616d00001e0245e82ae0372a50834825c018",
+        "url": "https://open.spotify.com/track/0xATIfA17cJDb9pYAuw70Y",
+        "played_at": "2026-12-06T21:24:39.796Z",
+        "tracks": [
+          "Husbands"
+        ],
+        "track_count": 1
+      },
       {
         "name": "Nausica\u00e4 (Love Will Be Revealed)",
         "artist": "Cameron Winter",
@@ -85,18 +97,6 @@
           "Roman Holiday"
         ],
         "track_count": 1
-      },
-      {
-        "name": "Long Distance Call",
-        "artist": "Phoenix",
-        "album": "It's Never Been Like That (Deluxe Version)",
-        "image": "https://i.scdn.co/image/ab67616d00001e024ba84e6d1472a0eb41ad2158",
-        "url": "https://open.spotify.com/track/7dGubYmPavaI9YNansq9TW",
-        "played_at": "2026-12-06T07:24:54.491Z",
-        "tracks": [
-          "Long Distance Call"
-        ],
-        "track_count": 1
       }
     ],
     "top_artists": [
@@ -116,6 +116,11 @@
         "url": "https://open.spotify.com/artist/3WGpXCj9YhhfX11TToZcXP"
       },
       {
+        "name": "Geese",
+        "image": "https://i.scdn.co/image/ab67616100005174bc9546a945c7563a9eb21f3d",
+        "url": "https://open.spotify.com/artist/0WCo84qtCKfbyIf1lqQWB4"
+      },
+      {
         "name": "Doechii",
         "image": "https://i.scdn.co/image/ab67616100005174ca2fee52c41d3f58ceb6474b",
         "url": "https://open.spotify.com/artist/4E2rKHVDssGJm2SCDOMMJB"
@@ -124,11 +129,6 @@
         "name": "Dev Lemons",
         "image": "https://i.scdn.co/image/ab6761610000517427e3c8110c8a6d18bf3c1534",
         "url": "https://open.spotify.com/artist/5zbFRbEu3FDkqN4j1awLLO"
-      },
-      {
-        "name": "Fcukers",
-        "image": "https://i.scdn.co/image/ab67616100005174257b47af6ca3a62995dfef9a",
-        "url": "https://open.spotify.com/artist/3UtzOHYm3lQALkKzVD4wyO"
       }
     ]
   },
