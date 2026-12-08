@@ -161,6 +161,13 @@ def norm_for_lookup(s):
     return s.strip().lower()
 
 
+def match_key(title, author):
+    """Match on title before any subtitle + first author only, so extra co-author/subtitle differences don't cause duplicate inserts."""
+    t = norm_for_lookup(re.split(r'\s*:\s*', title)[0])
+    first_author = re.split(r'[;,]', strip_roles(author))[0]
+    return (t, norm_for_lookup(first_author))
+
+
 # ── Supabase operations ────────────────────────────────────────────────────────
 
 def fetch_all_books():
@@ -263,7 +270,7 @@ def main():
     # Build lookup: (norm_title, norm_author_stripped) → book record
     # norm_for_lookup strips roles (translators etc.) so Audible's extra credits don't cause false misses
     lookup = {
-        (norm_for_lookup(b["title"]), norm_for_lookup(strip_roles(b["author"]))): b
+        match_key(b["title"], b["author"]): b
         for b in existing
     }
     print(f"  → {len(existing)} books in Bookish\n")
@@ -279,7 +286,7 @@ def main():
         if not title or not author:
             continue
 
-        key = (norm_for_lookup(title), norm_for_lookup(strip_roles(author)))
+        key = match_key(title, author)
         existing_book = lookup.get(key)
 
         if existing_book:
