@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T03:51:33Z",
+  "updated_at": "2026-12-08T14:58:28Z",
   "recent": {
     "top_tracks": [
       {
@@ -211,6 +211,12 @@
         "url": "https://open.spotify.com/artist/22bE4uQ6baNwSHPVcDxLCe"
       },
       {
+        "name": "Camper Van Beethoven",
+        "image": "https://i.scdn.co/image/7d2b454bfc3b537789ed025f59d2eba96d3af072",
+        "genres": [],
+        "url": "https://open.spotify.com/artist/1JXB7XQ9hjLB5pnr1eowKR"
+      },
+      {
         "name": "Geese",
         "image": "https://i.scdn.co/image/ab67616100005174bc9546a945c7563a9eb21f3d",
         "genres": [],
@@ -221,12 +227,6 @@
         "image": "https://i.scdn.co/image/ab67616100005174a4e6cf8b3d6ea5a6b4b5fb8f",
         "genres": [],
         "url": "https://open.spotify.com/artist/2TwOrUcYnAlIiKmVQkkoSZ"
-      },
-      {
-        "name": "Camper Van Beethoven",
-        "image": "https://i.scdn.co/image/7d2b454bfc3b537789ed025f59d2eba96d3af072",
-        "genres": [],
-        "url": "https://open.spotify.com/artist/1JXB7XQ9hjLB5pnr1eowKR"
       }
     ]
   },
