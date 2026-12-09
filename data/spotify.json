@@ -1,7 +1,61 @@
 {
-  "updated_at": "2026-12-09T01:07:49Z",
+  "updated_at": "2026-12-09T13:48:26Z",
   "recent": {
     "top_tracks": [
+      {
+        "name": "Connect",
+        "artist": "Vampire Weekend",
+        "album": "Only God Was Above Us",
+        "image": "https://i.scdn.co/image/ab67616d00001e024eb80469be3cfbbd3471081d",
+        "url": "https://open.spotify.com/track/3Oko2TgOzXPLlE2dbbsNKV",
+        "played_at": "2026-12-09T04:34:43.926Z",
+        "tracks": [
+          "Connect"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "Ain't Wastin' Time No More",
+        "artist": "Allman Brothers Band",
+        "album": "Eat A Peach",
+        "image": "https://i.scdn.co/image/ab67616d00001e024bc9f9e91d7562e4b08493f5",
+        "url": "https://open.spotify.com/track/4euYSSvpQZSAQ4gThyL2QD",
+        "played_at": "2026-12-09T04:29:49.431Z",
+        "tracks": [
+          "Ain't Wastin' Time No More"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "Popstar",
+        "artist": "Tinashe",
+        "album": "Popstar",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f8dc54881b35310061266cdf",
+        "url": "https://open.spotify.com/album/06CjF89lLSSiVWXujVVtQs",
+        "played_at": "2026-12-09T04:25:26.099Z",
+        "tracks": [
+          "I\u2019d Rather Be Alone",
+          "Overdramatic",
+          "Flashbacks",
+          "Empty Stadium",
+          "Melatonin",
+          "Too Easy",
+          "Sunglasses"
+        ],
+        "track_count": 7
+      },
+      {
+        "name": "Be Her",
+        "artist": "Ella Langley",
+        "album": "Be Her",
+        "image": "https://i.scdn.co/image/ab67616d00001e0244cfd85001629f8f476d2723",
+        "url": "https://open.spotify.com/track/05CjWFAcAlY6O9po6Qwakk",
+        "played_at": "2026-12-08T05:44:30.869Z",
+        "tracks": [
+          "Be Her"
+        ],
+        "track_count": 1
+      },
       {
         "name": "Husbands",
         "artist": "Geese",
@@ -49,54 +103,6 @@
           "SOLE"
         ],
         "track_count": 1
-      },
-      {
-        "name": "Pravda",
-        "artist": "Vampire Weekend",
-        "album": "Only God Was Above Us",
-        "image": "https://i.scdn.co/image/ab67616d00001e024eb80469be3cfbbd3471081d",
-        "url": "https://open.spotify.com/track/1vfG5VaQQzr7x7gCbVyQFF",
-        "played_at": "2026-12-06T17:23:28.612Z",
-        "tracks": [
-          "Pravda"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Cruel Streak",
-        "artist": "The Black Crowes",
-        "album": "A Pound of Feathers",
-        "image": "https://i.scdn.co/image/ab67616d00001e0266903e37ae7ffbc040745ea2",
-        "url": "https://open.spotify.com/track/5DwcxI3AviY5EQjqqCq8nn",
-        "played_at": "2026-12-06T08:38:22.936Z",
-        "tracks": [
-          "Cruel Streak"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Make It Wit Chu",
-        "artist": "Queens of the Stone Age",
-        "album": "Era Vulgaris",
-        "image": "https://i.scdn.co/image/ab67616d00001e0201b7dc44ae31364925b4eadc",
-        "url": "https://open.spotify.com/track/6GyDY0yE47rfk8pcuKhioh",
-        "played_at": "2026-12-06T07:34:13.865Z",
-        "tracks": [
-          "Make It Wit Chu"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Roman Holiday",
-        "artist": "Fontaines D.C.",
-        "album": "Skinty Fia",
-        "image": "https://i.scdn.co/image/ab67616d00001e02b23737878e75582c2e255029",
-        "url": "https://open.spotify.com/track/4GKJALTXTwhZgLPp0usd5C",
-        "played_at": "2026-12-06T07:29:23.373Z",
-        "tracks": [
-          "Roman Holiday"
-        ],
-        "track_count": 1
       }
     ],
     "top_artists": [
@@ -111,9 +117,9 @@
         "url": "https://open.spotify.com/artist/0NIIxcxNHmOoyBx03SfTCD"
       },
       {
-        "name": "Troye Sivan",
-        "image": "https://i.scdn.co/image/ab67616100005174867f3b6ab5f4253a6e947490",
-        "url": "https://open.spotify.com/artist/3WGpXCj9YhhfX11TToZcXP"
+        "name": "Vampire Weekend",
+        "image": "https://i.scdn.co/image/ab676161000051740bb49b0b71ab3f5871860617",
+        "url": "https://open.spotify.com/artist/5BvJzeQpmsdsFp4HGUYUEx"
       },
       {
         "name": "Geese",
@@ -121,9 +127,9 @@
         "url": "https://open.spotify.com/artist/0WCo84qtCKfbyIf1lqQWB4"
       },
       {
-        "name": "Doechii",
-        "image": "https://i.scdn.co/image/ab67616100005174ca2fee52c41d3f58ceb6474b",
-        "url": "https://open.spotify.com/artist/4E2rKHVDssGJm2SCDOMMJB"
+        "name": "Troye Sivan",
+        "image": "https://i.scdn.co/image/ab67616100005174867f3b6ab5f4253a6e947490",
+        "url": "https://open.spotify.com/artist/3WGpXCj9YhhfX11TToZcXP"
       },
       {
         "name": "Dev Lemons",
