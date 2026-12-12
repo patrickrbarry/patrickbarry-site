@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-12T03:48:32Z",
+  "updated_at": "2026-12-12T19:01:33Z",
   "recent": {
     "top_tracks": [
+      {
+        "name": "Just Breathe",
+        "artist": "Pearl Jam",
+        "album": "Backspacer",
+        "image": "https://i.scdn.co/image/ab67616d00001e02cd1c5e0054c122d9aa3f829a",
+        "url": "https://open.spotify.com/track/6i81qFkru6Kj1IEsB7KNp2",
+        "played_at": "2026-12-12T07:34:03.691Z",
+        "tracks": [
+          "Just Breathe"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "Maybe It's Time",
+        "artist": "Bradley Cooper",
+        "album": "A Star Is Born Soundtrack",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e2d156fdc691f57900134342",
+        "url": "https://open.spotify.com/track/6jMbPsH6lTOLs5n8Af26AG",
+        "played_at": "2026-12-12T07:30:27.325Z",
+        "tracks": [
+          "Maybe It's Time"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "Mexicola",
+        "artist": "Queens of the Stone Age",
+        "album": "Queens of the Stone Age",
+        "image": "https://i.scdn.co/image/ab67616d00001e029092d41ad0fc7ed16068efe2",
+        "url": "https://open.spotify.com/track/4NK1A89eLfNQPCoOLxLCSl",
+        "played_at": "2026-12-12T07:09:15.240Z",
+        "tracks": [
+          "Mexicola"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "SOLE",
+        "artist": "Turnstile",
+        "album": "NEVER ENOUGH",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e6b88d3e4886ae3a17621c53",
+        "url": "https://open.spotify.com/track/6PaSOin7Y9GnXRZ5U5sMsv",
+        "played_at": "2026-12-12T04:50:26.450Z",
+        "tracks": [
+          "SOLE"
+        ],
+        "track_count": 1
+      },
       {
         "name": "Drown",
         "artist": "The Smashing Pumpkins",
@@ -49,54 +97,6 @@
           "Pravda"
         ],
         "track_count": 1
-      },
-      {
-        "name": "Taxes",
-        "artist": "Geese",
-        "album": "Getting Killed",
-        "image": "https://i.scdn.co/image/ab67616d00001e0245e82ae0372a50834825c018",
-        "url": "https://open.spotify.com/track/5cbDTZG8lBJqVVa2zqROPI",
-        "played_at": "2026-12-11T20:25:28.033Z",
-        "tracks": [
-          "Taxes"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Wristwatch",
-        "artist": "MJ Lenderman",
-        "album": "Manning Fireworks",
-        "image": "https://i.scdn.co/image/ab67616d00001e02b18fae872e1700b83e72a15b",
-        "url": "https://open.spotify.com/track/4j2DQgFAyVuKOBFpq4vEPR",
-        "played_at": "2026-12-11T20:22:15.125Z",
-        "tracks": [
-          "Wristwatch"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "NEVER ENOUGH",
-        "artist": "Turnstile",
-        "album": "NEVER ENOUGH",
-        "image": "https://i.scdn.co/image/ab67616d00001e02e6b88d3e4886ae3a17621c53",
-        "url": "https://open.spotify.com/track/1zoXDi9AY4TF5JoUuCCTL6",
-        "played_at": "2026-12-11T20:18:41.485Z",
-        "tracks": [
-          "NEVER ENOUGH"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Nausica\u00e4 (Love Will Be Revealed)",
-        "artist": "Cameron Winter",
-        "album": "Heavy Metal",
-        "image": "https://i.scdn.co/image/ab67616d00001e024738aa171569052376f162fe",
-        "url": "https://open.spotify.com/track/2tdNTV4xpZgiom27mENc2N",
-        "played_at": "2026-12-11T05:01:35.280Z",
-        "tracks": [
-          "Nausica\u00e4 (Love Will Be Revealed)"
-        ],
-        "track_count": 1
       }
     ],
     "top_artists": [
@@ -116,19 +116,19 @@
         "url": "https://open.spotify.com/artist/5BvJzeQpmsdsFp4HGUYUEx"
       },
       {
-        "name": "Geese",
-        "image": "https://i.scdn.co/image/ab67616100005174bc9546a945c7563a9eb21f3d",
-        "url": "https://open.spotify.com/artist/0WCo84qtCKfbyIf1lqQWB4"
-      },
-      {
         "name": "Turnstile",
         "image": "https://i.scdn.co/image/ab67616100005174a4c3fd0017b42344516dc16c",
         "url": "https://open.spotify.com/artist/2qnpHrOzdmOo1S4ox3j17x"
       },
       {
-        "name": "MJ Lenderman",
-        "image": "https://i.scdn.co/image/ab6761610000517427fa0080c12d5330cf5562b8",
-        "url": "https://open.spotify.com/artist/4tK6Z8fK7Sc9133byjPGIT"
+        "name": "Geese",
+        "image": "https://i.scdn.co/image/ab67616100005174bc9546a945c7563a9eb21f3d",
+        "url": "https://open.spotify.com/artist/0WCo84qtCKfbyIf1lqQWB4"
+      },
+      {
+        "name": "Queens of the Stone Age",
+        "image": "https://i.scdn.co/image/ab6761610000517469e0a759aed9e92dd2c7ce02",
+        "url": "https://open.spotify.com/artist/4pejUc4iciQfgdX6OKulQn"
       }
     ]
   },
