@@ -1,100 +1,100 @@
 {
-  "updated_at": "2026-12-11T10:40:38Z",
+  "updated_at": "2026-12-12T03:48:32Z",
   "recent": {
     "top_tracks": [
       {
-        "name": "Crash Out",
-        "artist": "Tinashe",
-        "album": "Popstar",
-        "image": "https://i.scdn.co/image/ab67616d00001e02f8dc54881b35310061266cdf",
-        "url": "https://open.spotify.com/track/0Rt3ejQiStGoqH7yQDXSQI",
-        "played_at": "2026-12-11T00:32:52.341Z",
+        "name": "Drown",
+        "artist": "The Smashing Pumpkins",
+        "album": "(Rotten Apples) The Smashing Pumpkins Greatest Hits",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c48f42fdafcffcedbdbce025",
+        "url": "https://open.spotify.com/track/3eMYc6FK9XvyauIaxcJtRS",
+        "played_at": "2026-12-11T23:49:58.840Z",
         "tracks": [
-          "Crash Out"
+          "Drown"
         ],
         "track_count": 1
       },
       {
-        "name": "SEEIN\u2019 STARS",
-        "artist": "Turnstile",
-        "album": "NEVER ENOUGH",
-        "image": "https://i.scdn.co/image/ab67616d00001e02e6b88d3e4886ae3a17621c53",
-        "url": "https://open.spotify.com/track/2Z4nIITCxUoaZvFug5FxtO",
-        "played_at": "2026-12-11T00:29:53.562Z",
-        "tracks": [
-          "SEEIN\u2019 STARS"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Tumbling Dice",
-        "artist": "The Rolling Stones",
-        "album": "Exile On Main Street (2010 Re-Mastered)",
-        "image": "https://i.scdn.co/image/ab67616d00001e02ba42bfcfeed19018b1f8cab8",
-        "url": "https://open.spotify.com/track/4hq0S6wznq7SHDyMOFXL9i",
-        "played_at": "2026-12-09T16:15:35.600Z",
-        "tracks": [
-          "Tumbling Dice"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Rats and Clowns",
-        "artist": "The Black Crowes",
-        "album": "Happiness Bastards",
-        "image": "https://i.scdn.co/image/ab67616d00001e0226f8e2ef679577b5c95e5765",
-        "url": "https://open.spotify.com/track/4CfSXCf9plsLsarC2iLsIH",
-        "played_at": "2026-12-09T16:12:12.439Z",
-        "tracks": [
-          "Rats and Clowns"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Tomorrow's Crusades",
+        "name": "Jesse",
         "artist": "Geese",
-        "album": "3D Country",
-        "image": "https://i.scdn.co/image/ab67616d00001e028af65a82cdd9104f19e4047b",
-        "url": "https://open.spotify.com/track/2PCKMPD6nfPXJvfUaCSMN3",
-        "played_at": "2026-12-09T16:08:41.430Z",
+        "album": "4D Country",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ad79bc3828b8ab70f0f896d7",
+        "url": "https://open.spotify.com/track/7i5LhOjEQPM5p31uKteOjZ",
+        "played_at": "2026-12-11T22:47:34.422Z",
         "tracks": [
-          "Tomorrow's Crusades"
+          "Jesse"
         ],
         "track_count": 1
       },
       {
-        "name": "Capricorn",
+        "name": "Doesn't Remind Me",
+        "artist": "Audioslave",
+        "album": "Out of Exile",
+        "image": "https://i.scdn.co/image/ab67616d00001e0207301dd5fedf5ad64cde4882",
+        "url": "https://open.spotify.com/track/0o995gJCGebaza0LWybToU",
+        "played_at": "2026-12-11T22:44:14.285Z",
+        "tracks": [
+          "Doesn't Remind Me"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "Pravda",
         "artist": "Vampire Weekend",
         "album": "Only God Was Above Us",
         "image": "https://i.scdn.co/image/ab67616d00001e024eb80469be3cfbbd3471081d",
-        "url": "https://open.spotify.com/track/4oAGV7IADPWfkpk6aGQqZt",
-        "played_at": "2026-12-09T16:04:17.736Z",
+        "url": "https://open.spotify.com/track/1vfG5VaQQzr7x7gCbVyQFF",
+        "played_at": "2026-12-11T22:43:28.064Z",
         "tracks": [
-          "Capricorn"
+          "Pravda"
         ],
         "track_count": 1
       },
       {
-        "name": "SLOWDIVE",
+        "name": "Taxes",
+        "artist": "Geese",
+        "album": "Getting Killed",
+        "image": "https://i.scdn.co/image/ab67616d00001e0245e82ae0372a50834825c018",
+        "url": "https://open.spotify.com/track/5cbDTZG8lBJqVVa2zqROPI",
+        "played_at": "2026-12-11T20:25:28.033Z",
+        "tracks": [
+          "Taxes"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "Wristwatch",
+        "artist": "MJ Lenderman",
+        "album": "Manning Fireworks",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b18fae872e1700b83e72a15b",
+        "url": "https://open.spotify.com/track/4j2DQgFAyVuKOBFpq4vEPR",
+        "played_at": "2026-12-11T20:22:15.125Z",
+        "tracks": [
+          "Wristwatch"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "NEVER ENOUGH",
         "artist": "Turnstile",
         "album": "NEVER ENOUGH",
         "image": "https://i.scdn.co/image/ab67616d00001e02e6b88d3e4886ae3a17621c53",
-        "url": "https://open.spotify.com/track/1wNspyFiI1E9YGhJzz3AoO",
-        "played_at": "2026-12-09T04:55:35.912Z",
+        "url": "https://open.spotify.com/track/1zoXDi9AY4TF5JoUuCCTL6",
+        "played_at": "2026-12-11T20:18:41.485Z",
         "tracks": [
-          "SLOWDIVE"
+          "NEVER ENOUGH"
         ],
         "track_count": 1
       },
       {
-        "name": "Connect",
-        "artist": "Vampire Weekend",
-        "album": "Only God Was Above Us",
-        "image": "https://i.scdn.co/image/ab67616d00001e024eb80469be3cfbbd3471081d",
-        "url": "https://open.spotify.com/track/3Oko2TgOzXPLlE2dbbsNKV",
-        "played_at": "2026-12-09T04:34:43.926Z",
+        "name": "Nausica\u00e4 (Love Will Be Revealed)",
+        "artist": "Cameron Winter",
+        "album": "Heavy Metal",
+        "image": "https://i.scdn.co/image/ab67616d00001e024738aa171569052376f162fe",
+        "url": "https://open.spotify.com/track/2tdNTV4xpZgiom27mENc2N",
+        "played_at": "2026-12-11T05:01:35.280Z",
         "tracks": [
-          "Connect"
+          "Nausica\u00e4 (Love Will Be Revealed)"
         ],
         "track_count": 1
       }
@@ -111,9 +111,9 @@
         "url": "https://open.spotify.com/artist/0NIIxcxNHmOoyBx03SfTCD"
       },
       {
-        "name": "Turnstile",
-        "image": "https://i.scdn.co/image/ab67616100005174a4c3fd0017b42344516dc16c",
-        "url": "https://open.spotify.com/artist/2qnpHrOzdmOo1S4ox3j17x"
+        "name": "Vampire Weekend",
+        "image": "https://i.scdn.co/image/ab676161000051740bb49b0b71ab3f5871860617",
+        "url": "https://open.spotify.com/artist/5BvJzeQpmsdsFp4HGUYUEx"
       },
       {
         "name": "Geese",
@@ -121,14 +121,14 @@
         "url": "https://open.spotify.com/artist/0WCo84qtCKfbyIf1lqQWB4"
       },
       {
-        "name": "Vampire Weekend",
-        "image": "https://i.scdn.co/image/ab676161000051740bb49b0b71ab3f5871860617",
-        "url": "https://open.spotify.com/artist/5BvJzeQpmsdsFp4HGUYUEx"
+        "name": "Turnstile",
+        "image": "https://i.scdn.co/image/ab67616100005174a4c3fd0017b42344516dc16c",
+        "url": "https://open.spotify.com/artist/2qnpHrOzdmOo1S4ox3j17x"
       },
       {
-        "name": "The Black Crowes",
-        "image": "https://i.scdn.co/image/ab676161000051747177a009d34c009b8dbf596c",
-        "url": "https://open.spotify.com/artist/5krkohEVJYw0qoB5VWwxaC"
+        "name": "MJ Lenderman",
+        "image": "https://i.scdn.co/image/ab6761610000517427fa0080c12d5330cf5562b8",
+        "url": "https://open.spotify.com/artist/4tK6Z8fK7Sc9133byjPGIT"
       }
     ]
   },
