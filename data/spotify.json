@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-12T19:01:33Z",
+  "updated_at": "2026-12-13T08:15:31Z",
   "recent": {
     "top_tracks": [
+      {
+        "name": "Goodbye Daughters of the Revolution",
+        "artist": "The Black Crowes",
+        "album": "Warpaint",
+        "image": "https://i.scdn.co/image/ab67616d00001e022eaa41aa11232f4f9117353f",
+        "url": "https://open.spotify.com/track/4oMRGrDrvpp1TpveeAl8AQ",
+        "played_at": "2026-12-13T06:00:06.013Z",
+        "tracks": [
+          "Goodbye Daughters of the Revolution"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "Shallow",
+        "artist": "Lady Gaga, Bradley Cooper",
+        "album": "A Star Is Born Soundtrack",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e2d156fdc691f57900134342",
+        "url": "https://open.spotify.com/track/2VxeLyX666F8uXCJ0dZF8B",
+        "played_at": "2026-12-13T01:47:05.217Z",
+        "tracks": [
+          "Shallow"
+        ],
+        "track_count": 1
+      },
       {
         "name": "Just Breathe",
         "artist": "Pearl Jam",
@@ -73,38 +97,9 @@
           "Jesse"
         ],
         "track_count": 1
-      },
-      {
-        "name": "Doesn't Remind Me",
-        "artist": "Audioslave",
-        "album": "Out of Exile",
-        "image": "https://i.scdn.co/image/ab67616d00001e0207301dd5fedf5ad64cde4882",
-        "url": "https://open.spotify.com/track/0o995gJCGebaza0LWybToU",
-        "played_at": "2026-12-11T22:44:14.285Z",
-        "tracks": [
-          "Doesn't Remind Me"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Pravda",
-        "artist": "Vampire Weekend",
-        "album": "Only God Was Above Us",
-        "image": "https://i.scdn.co/image/ab67616d00001e024eb80469be3cfbbd3471081d",
-        "url": "https://open.spotify.com/track/1vfG5VaQQzr7x7gCbVyQFF",
-        "played_at": "2026-12-11T22:43:28.064Z",
-        "tracks": [
-          "Pravda"
-        ],
-        "track_count": 1
       }
     ],
     "top_artists": [
-      {
-        "name": "The Strokes",
-        "image": "https://i.scdn.co/image/ab6761610000517498856eea770468af6dd999d9",
-        "url": "https://open.spotify.com/artist/0epOFNiUfyON9EYx7Tpr6V"
-      },
       {
         "name": "Tinashe",
         "image": "https://i.scdn.co/image/ab676161000051742aa31460f72545bb40d3fdd7",
@@ -126,9 +121,14 @@
         "url": "https://open.spotify.com/artist/0WCo84qtCKfbyIf1lqQWB4"
       },
       {
-        "name": "Queens of the Stone Age",
-        "image": "https://i.scdn.co/image/ab6761610000517469e0a759aed9e92dd2c7ce02",
-        "url": "https://open.spotify.com/artist/4pejUc4iciQfgdX6OKulQn"
+        "name": "The Black Crowes",
+        "image": "https://i.scdn.co/image/ab676161000051747177a009d34c009b8dbf596c",
+        "url": "https://open.spotify.com/artist/5krkohEVJYw0qoB5VWwxaC"
+      },
+      {
+        "name": "Bradley Cooper",
+        "image": "https://i.scdn.co/image/ab676161000051749400a1dccee9f0df97847c0f",
+        "url": "https://open.spotify.com/artist/4VIvfOurcf0vuLRxLkGnIG"
       }
     ]
   },
