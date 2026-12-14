@@ -1,100 +1,100 @@
 {
-  "updated_at": "2026-12-13T08:15:31Z",
+  "updated_at": "2026-12-14T00:15:02Z",
   "recent": {
     "top_tracks": [
       {
-        "name": "Goodbye Daughters of the Revolution",
+        "name": "Time Out Of Mind",
+        "artist": "Steely Dan",
+        "album": "Gaucho",
+        "image": "https://i.scdn.co/image/ab67616d00001e0253e10b63c25c7f7a3d7e0f9d",
+        "url": "https://open.spotify.com/track/6qfN0cRXRnOCa7U3ITrRzL",
+        "played_at": "2026-12-14T00:13:31.472Z",
+        "tracks": [
+          "Time Out Of Mind"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "Everything To Everyone",
+        "artist": "Everclear",
+        "album": "So Much For The Afterglow",
+        "image": "https://i.scdn.co/image/ab67616d00001e0265a9e11c89449998ac3da930",
+        "url": "https://open.spotify.com/track/6BdD561PmmMhpUYI7Qhaut",
+        "played_at": "2026-12-13T21:14:50.798Z",
+        "tracks": [
+          "Everything To Everyone"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "peekaboo (feat. azchike)",
+        "artist": "Kendrick Lamar, AZ Chike",
+        "album": "GNX",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e2a0a166493a2bde5480a420",
+        "url": "https://open.spotify.com/track/2Uts1QFB4u2YNIMiqcb4de",
+        "played_at": "2026-12-13T21:04:31.179Z",
+        "tracks": [
+          "peekaboo (feat. azchike)"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "Riot",
+        "artist": "2 Chainz",
+        "album": "Based On A T.R.U. Story (Deluxe)",
+        "image": "https://i.scdn.co/image/ab67616d00001e022a0e6aff34e828392e1df7d0",
+        "url": "https://open.spotify.com/track/4gd29fPdIIIU7cHJXwtycl",
+        "played_at": "2026-12-13T20:55:30.615Z",
+        "tracks": [
+          "Riot"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "Good Morning Captain",
         "artist": "The Black Crowes",
-        "album": "Warpaint",
-        "image": "https://i.scdn.co/image/ab67616d00001e022eaa41aa11232f4f9117353f",
-        "url": "https://open.spotify.com/track/4oMRGrDrvpp1TpveeAl8AQ",
-        "played_at": "2026-12-13T06:00:06.013Z",
+        "album": "Before the Frost... Until the Freeze",
+        "image": "https://i.scdn.co/image/ab67616d00001e027969117b2296394202c90680",
+        "url": "https://open.spotify.com/track/4jxRfox9uMpXaOgYnWyF1H",
+        "played_at": "2026-12-13T20:51:05.203Z",
         "tracks": [
-          "Goodbye Daughters of the Revolution"
+          "Good Morning Captain"
         ],
         "track_count": 1
       },
       {
-        "name": "Shallow",
-        "artist": "Lady Gaga, Bradley Cooper",
-        "album": "A Star Is Born Soundtrack",
-        "image": "https://i.scdn.co/image/ab67616d00001e02e2d156fdc691f57900134342",
-        "url": "https://open.spotify.com/track/2VxeLyX666F8uXCJ0dZF8B",
-        "played_at": "2026-12-13T01:47:05.217Z",
+        "name": "Impossible Germany",
+        "artist": "Wilco",
+        "album": "Sky Blue Sky",
+        "image": "https://i.scdn.co/image/ab67616d00001e0248473ebc10dfa3cf74da92c6",
+        "url": "https://open.spotify.com/track/6L0BBPYeWnaQJeDa0ox0IA",
+        "played_at": "2026-12-13T20:46:54.974Z",
         "tracks": [
-          "Shallow"
+          "Impossible Germany"
         ],
         "track_count": 1
       },
       {
-        "name": "Just Breathe",
-        "artist": "Pearl Jam",
-        "album": "Backspacer",
-        "image": "https://i.scdn.co/image/ab67616d00001e02cd1c5e0054c122d9aa3f829a",
-        "url": "https://open.spotify.com/track/6i81qFkru6Kj1IEsB7KNp2",
-        "played_at": "2026-12-12T07:34:03.691Z",
-        "tracks": [
-          "Just Breathe"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Maybe It's Time",
-        "artist": "Bradley Cooper",
-        "album": "A Star Is Born Soundtrack",
-        "image": "https://i.scdn.co/image/ab67616d00001e02e2d156fdc691f57900134342",
-        "url": "https://open.spotify.com/track/6jMbPsH6lTOLs5n8Af26AG",
-        "played_at": "2026-12-12T07:30:27.325Z",
-        "tracks": [
-          "Maybe It's Time"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Mexicola",
+        "name": "I Sat by the Ocean",
         "artist": "Queens of the Stone Age",
-        "album": "Queens of the Stone Age",
-        "image": "https://i.scdn.co/image/ab67616d00001e029092d41ad0fc7ed16068efe2",
-        "url": "https://open.spotify.com/track/4NK1A89eLfNQPCoOLxLCSl",
-        "played_at": "2026-12-12T07:09:15.240Z",
+        "album": "...Like Clockwork",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a705b56a83b703453d8ddd04",
+        "url": "https://open.spotify.com/track/1D3YGmST01Ba0WRiT7THPG",
+        "played_at": "2026-12-13T18:16:26.311Z",
         "tracks": [
-          "Mexicola"
+          "I Sat by the Ocean"
         ],
         "track_count": 1
       },
       {
-        "name": "SOLE",
-        "artist": "Turnstile",
-        "album": "NEVER ENOUGH",
-        "image": "https://i.scdn.co/image/ab67616d00001e02e6b88d3e4886ae3a17621c53",
-        "url": "https://open.spotify.com/track/6PaSOin7Y9GnXRZ5U5sMsv",
-        "played_at": "2026-12-12T04:50:26.450Z",
+        "name": "Shoegaze",
+        "artist": "Alabama Shakes",
+        "album": "Sound & Color (Deluxe Edition)",
+        "image": "https://i.scdn.co/image/ab67616d00001e02df1884a7ebca0168bdcaf69e",
+        "url": "https://open.spotify.com/track/09nDcxFx9DAkpfxDjse4gZ",
+        "played_at": "2026-12-13T16:54:26.804Z",
         "tracks": [
-          "SOLE"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Drown",
-        "artist": "The Smashing Pumpkins",
-        "album": "(Rotten Apples) The Smashing Pumpkins Greatest Hits",
-        "image": "https://i.scdn.co/image/ab67616d00001e02c48f42fdafcffcedbdbce025",
-        "url": "https://open.spotify.com/track/3eMYc6FK9XvyauIaxcJtRS",
-        "played_at": "2026-12-11T23:49:58.840Z",
-        "tracks": [
-          "Drown"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Jesse",
-        "artist": "Geese",
-        "album": "4D Country",
-        "image": "https://i.scdn.co/image/ab67616d00001e02ad79bc3828b8ab70f0f896d7",
-        "url": "https://open.spotify.com/track/7i5LhOjEQPM5p31uKteOjZ",
-        "played_at": "2026-12-11T22:47:34.422Z",
-        "tracks": [
-          "Jesse"
+          "Shoegaze"
         ],
         "track_count": 1
       }
@@ -111,9 +111,9 @@
         "url": "https://open.spotify.com/artist/5BvJzeQpmsdsFp4HGUYUEx"
       },
       {
-        "name": "Turnstile",
-        "image": "https://i.scdn.co/image/ab67616100005174a4c3fd0017b42344516dc16c",
-        "url": "https://open.spotify.com/artist/2qnpHrOzdmOo1S4ox3j17x"
+        "name": "The Black Crowes",
+        "image": "https://i.scdn.co/image/ab676161000051747177a009d34c009b8dbf596c",
+        "url": "https://open.spotify.com/artist/5krkohEVJYw0qoB5VWwxaC"
       },
       {
         "name": "Geese",
@@ -121,14 +121,14 @@
         "url": "https://open.spotify.com/artist/0WCo84qtCKfbyIf1lqQWB4"
       },
       {
-        "name": "The Black Crowes",
-        "image": "https://i.scdn.co/image/ab676161000051747177a009d34c009b8dbf596c",
-        "url": "https://open.spotify.com/artist/5krkohEVJYw0qoB5VWwxaC"
+        "name": "Turnstile",
+        "image": "https://i.scdn.co/image/ab67616100005174a4c3fd0017b42344516dc16c",
+        "url": "https://open.spotify.com/artist/2qnpHrOzdmOo1S4ox3j17x"
       },
       {
-        "name": "Bradley Cooper",
-        "image": "https://i.scdn.co/image/ab676161000051749400a1dccee9f0df97847c0f",
-        "url": "https://open.spotify.com/artist/4VIvfOurcf0vuLRxLkGnIG"
+        "name": "Queens of the Stone Age",
+        "image": "https://i.scdn.co/image/ab6761610000517469e0a759aed9e92dd2c7ce02",
+        "url": "https://open.spotify.com/artist/4pejUc4iciQfgdX6OKulQn"
       }
     ]
   },
