@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-14T00:15:02Z",
+  "updated_at": "2026-12-14T14:58:34Z",
   "recent": {
     "top_tracks": [
+      {
+        "name": "Ball and Biscuit",
+        "artist": "The White Stripes",
+        "album": "Elephant",
+        "image": "https://i.scdn.co/image/ab67616d00001e027028981d09d2e5833c9c78ad",
+        "url": "https://open.spotify.com/track/0O2SYh5AZ0y8MAPOVC4Mxz",
+        "played_at": "2026-12-14T02:26:36.347Z",
+        "tracks": [
+          "Ball and Biscuit"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "Let Love Rule",
+        "artist": "Lenny Kravitz",
+        "album": "Let Love Rule",
+        "image": "https://i.scdn.co/image/ab67616d00001e0239cc367cdb271ae005d61def",
+        "url": "https://open.spotify.com/track/2pmN85k5m9nO1rWaCDdrNE",
+        "played_at": "2026-12-14T00:24:33.390Z",
+        "tracks": [
+          "Let Love Rule"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "King Of Pain",
+        "artist": "The Police",
+        "album": "Synchronicity (Remastered 2003)",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c8e97cafeb2acb85b21a777e",
+        "url": "https://open.spotify.com/track/1V15l05snHYHYVxerjMFGo",
+        "played_at": "2026-12-14T00:19:06.641Z",
+        "tracks": [
+          "King Of Pain"
+        ],
+        "track_count": 1
+      },
       {
         "name": "Time Out Of Mind",
         "artist": "Steely Dan",
@@ -61,42 +97,6 @@
           "Good Morning Captain"
         ],
         "track_count": 1
-      },
-      {
-        "name": "Impossible Germany",
-        "artist": "Wilco",
-        "album": "Sky Blue Sky",
-        "image": "https://i.scdn.co/image/ab67616d00001e0248473ebc10dfa3cf74da92c6",
-        "url": "https://open.spotify.com/track/6L0BBPYeWnaQJeDa0ox0IA",
-        "played_at": "2026-12-13T20:46:54.974Z",
-        "tracks": [
-          "Impossible Germany"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "I Sat by the Ocean",
-        "artist": "Queens of the Stone Age",
-        "album": "...Like Clockwork",
-        "image": "https://i.scdn.co/image/ab67616d00001e02a705b56a83b703453d8ddd04",
-        "url": "https://open.spotify.com/track/1D3YGmST01Ba0WRiT7THPG",
-        "played_at": "2026-12-13T18:16:26.311Z",
-        "tracks": [
-          "I Sat by the Ocean"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Shoegaze",
-        "artist": "Alabama Shakes",
-        "album": "Sound & Color (Deluxe Edition)",
-        "image": "https://i.scdn.co/image/ab67616d00001e02df1884a7ebca0168bdcaf69e",
-        "url": "https://open.spotify.com/track/09nDcxFx9DAkpfxDjse4gZ",
-        "played_at": "2026-12-13T16:54:26.804Z",
-        "tracks": [
-          "Shoegaze"
-        ],
-        "track_count": 1
       }
     ],
     "top_artists": [
@@ -126,9 +126,9 @@
         "url": "https://open.spotify.com/artist/2qnpHrOzdmOo1S4ox3j17x"
       },
       {
-        "name": "Queens of the Stone Age",
-        "image": "https://i.scdn.co/image/ab6761610000517469e0a759aed9e92dd2c7ce02",
-        "url": "https://open.spotify.com/artist/4pejUc4iciQfgdX6OKulQn"
+        "name": "The White Stripes",
+        "image": "https://i.scdn.co/image/ab6761610000517470cc06de8fc28226d4743cd9",
+        "url": "https://open.spotify.com/artist/4F84IBURUo98rz4r61KF70"
       }
     ]
   },
