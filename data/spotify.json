@@ -1,18 +1,19 @@
 {
-  "updated_at": "2026-12-16T16:23:09Z",
+  "updated_at": "2026-12-16T23:16:19Z",
   "recent": {
     "top_tracks": [
       {
-        "name": "Taxes",
+        "name": "Getting Killed",
         "artist": "Geese",
         "album": "Getting Killed",
         "image": "https://i.scdn.co/image/ab67616d00001e0245e82ae0372a50834825c018",
-        "url": "https://open.spotify.com/track/5cbDTZG8lBJqVVa2zqROPI",
-        "played_at": "2026-12-16T06:50:34.140Z",
+        "url": "https://open.spotify.com/album/0eeXb23yMW6EaIgm63xxPC",
+        "played_at": "2026-12-16T17:23:35.954Z",
         "tracks": [
+          "Bow Down",
           "Taxes"
         ],
-        "track_count": 1
+        "track_count": 2
       },
       {
         "name": "Gravity Blues",
@@ -241,13 +242,6 @@
         "url": "https://open.spotify.com/track/5gOfC9UzZQzTyShqPMrpjT"
       },
       {
-        "name": "luther (with sza)",
-        "artist": "Kendrick Lamar, SZA",
-        "album": "GNX",
-        "image": "https://i.scdn.co/image/ab67616d00001e02e2a0a166493a2bde5480a420",
-        "url": "https://open.spotify.com/track/45J4avUb9Ni0bnETYaYFVJ"
-      },
-      {
         "name": "Cobra",
         "artist": "Geese",
         "album": "Getting Killed",
@@ -255,18 +249,18 @@
         "url": "https://open.spotify.com/track/7qOBKhD1a54OvLvVee2tGf"
       },
       {
-        "name": "squabble up",
-        "artist": "Kendrick Lamar",
-        "album": "GNX",
-        "image": "https://i.scdn.co/image/ab67616d00001e02e2a0a166493a2bde5480a420",
-        "url": "https://open.spotify.com/track/0nj9Bq5sHDiTxSHunhgkFb"
-      },
-      {
         "name": "Madison",
         "artist": "Drugdealer",
         "album": "Hiding in Plain Sight",
         "image": "https://i.scdn.co/image/ab67616d00001e02e206a794a9ec45516eb6de6d",
         "url": "https://open.spotify.com/track/7nVLwt95qTvBUZmYRyggRr"
+      },
+      {
+        "name": "luther (with sza)",
+        "artist": "Kendrick Lamar, SZA",
+        "album": "GNX",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e2a0a166493a2bde5480a420",
+        "url": "https://open.spotify.com/track/45J4avUb9Ni0bnETYaYFVJ"
       },
       {
         "name": "NEVER ENOUGH",
@@ -283,11 +277,18 @@
         "url": "https://open.spotify.com/track/0K7FxrnT2QE5O4EqjQU7kO"
       },
       {
-        "name": "Teleharmonic",
-        "artist": "The Smile",
-        "album": "Wall Of Eyes",
-        "image": "https://i.scdn.co/image/ab67616d00001e02ec5757cdfeb9a29df135c96d",
-        "url": "https://open.spotify.com/track/6o2yIQVzajJjRrgICzcfAf"
+        "name": "squabble up",
+        "artist": "Kendrick Lamar",
+        "album": "GNX",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e2a0a166493a2bde5480a420",
+        "url": "https://open.spotify.com/track/0nj9Bq5sHDiTxSHunhgkFb"
+      },
+      {
+        "name": "mangetout",
+        "artist": "Wet Leg",
+        "album": "moisturizer",
+        "image": "https://i.scdn.co/image/ab67616d00001e022f9e981ef2f67e481a6bac03",
+        "url": "https://open.spotify.com/track/5UW4tA4j23YL6kDfRw3rWT"
       }
     ],
     "top_artists": [
