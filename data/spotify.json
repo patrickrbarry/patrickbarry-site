@@ -1,7 +1,92 @@
 {
-  "updated_at": "2026-12-16T05:18:00Z",
+  "updated_at": "2026-12-16T16:23:09Z",
   "recent": {
     "top_tracks": [
+      {
+        "name": "Taxes",
+        "artist": "Geese",
+        "album": "Getting Killed",
+        "image": "https://i.scdn.co/image/ab67616d00001e0245e82ae0372a50834825c018",
+        "url": "https://open.spotify.com/track/5cbDTZG8lBJqVVa2zqROPI",
+        "played_at": "2026-12-16T06:50:34.140Z",
+        "tracks": [
+          "Taxes"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "Gravity Blues",
+        "artist": "Geese",
+        "album": "3D Country",
+        "image": "https://i.scdn.co/image/ab67616d00001e028af65a82cdd9104f19e4047b",
+        "url": "https://open.spotify.com/track/0ChW3R8Ce4vtrcrCpKLh9A",
+        "played_at": "2026-12-16T05:42:38.127Z",
+        "tracks": [
+          "Gravity Blues"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "Jet",
+        "artist": "Paul McCartney, Wings",
+        "album": "Wingspan",
+        "image": "https://i.scdn.co/image/ab67616d00001e029ffa84889ead8579d832436b",
+        "url": "https://open.spotify.com/track/3PRCjIzUylrQWUyX1NbYFr",
+        "played_at": "2026-12-16T05:38:36.555Z",
+        "tracks": [
+          "Jet"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "Listen To What The Man Said - 2014 Remaster",
+        "artist": "Wings",
+        "album": "Venus And Mars (Archive Collection)",
+        "image": "https://i.scdn.co/image/ab67616d00001e028709fc6f85d6218690219e34",
+        "url": "https://open.spotify.com/track/0SkpjIqhANcC2QQu8DIuwG",
+        "played_at": "2026-12-16T05:33:54.623Z",
+        "tracks": [
+          "Listen To What The Man Said - 2014 Remaster"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "Get Back - Remastered 2009",
+        "artist": "The Beatles",
+        "album": "Let It Be (Remastered 2009)",
+        "image": "https://i.scdn.co/image/ab67616d00001e0284243a01af3c77b56fe01ab1",
+        "url": "https://open.spotify.com/track/4MLBqAEzNN89o2M9h92Z26",
+        "played_at": "2026-12-16T05:29:54.470Z",
+        "tracks": [
+          "Get Back - Remastered 2009"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "Life During Wartime",
+        "artist": "Talking Heads",
+        "album": "Fear of Music",
+        "image": "https://i.scdn.co/image/ab67616d00001e02874328096de13649dd64c790",
+        "url": "https://open.spotify.com/track/7veDNtXlh2n0noGdD0oqBB",
+        "played_at": "2026-12-16T05:26:39.575Z",
+        "tracks": [
+          "Life During Wartime"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "Hackney Diamonds",
+        "artist": "The Rolling Stones",
+        "album": "Hackney Diamonds",
+        "image": "https://i.scdn.co/image/ab67616d00001e02683680975bf153c97ea8ad8d",
+        "url": "https://open.spotify.com/album/1AxMcdQRLguJqSZMxvRNdO",
+        "played_at": "2026-12-16T05:22:58.493Z",
+        "tracks": [
+          "Depending On You",
+          "Get Close"
+        ],
+        "track_count": 2
+      },
       {
         "name": "Beast Of Burden - Remastered 1994",
         "artist": "The Rolling Stones",
@@ -11,90 +96,6 @@
         "played_at": "2026-12-16T05:14:10.774Z",
         "tracks": [
           "Beast Of Burden - Remastered 1994"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Turn It on Again",
-        "artist": "Genesis",
-        "album": "Duke",
-        "image": "https://i.scdn.co/image/ab67616d00001e023a939f4b33f52c893b71d9df",
-        "url": "https://open.spotify.com/track/5KXTDunEgNVBnuSBDzsm6x",
-        "played_at": "2026-12-16T05:09:45.614Z",
-        "tracks": [
-          "Turn It on Again"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Pulling Mussels (From The Shell)",
-        "artist": "Squeeze",
-        "album": "Argybargy",
-        "image": "https://i.scdn.co/image/ab67616d00001e0276b5a9fa13989564bf620434",
-        "url": "https://open.spotify.com/track/2TjXzbUt5zQ4PpHG0dEaT1",
-        "played_at": "2026-12-16T05:05:56.310Z",
-        "tracks": [
-          "Pulling Mussels (From The Shell)"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Coming Up - Remastered 2011",
-        "artist": "Paul McCartney",
-        "album": "McCartney II (Special Edition)",
-        "image": "https://i.scdn.co/image/ab67616d00001e023cef016d13d82873d45af84a",
-        "url": "https://open.spotify.com/track/4Ku6X72Q815qNd7ChuiDdD",
-        "played_at": "2026-12-16T05:01:58.173Z",
-        "tracks": [
-          "Coming Up - Remastered 2011"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Eternal Summer",
-        "artist": "The Strokes",
-        "album": "The New Abnormal",
-        "image": "https://i.scdn.co/image/ab67616d00001e02e3f1ba3de4659708c25d0f39",
-        "url": "https://open.spotify.com/track/6IRzBP4gVoV4D2zHmocoWy",
-        "played_at": "2026-12-16T04:55:42.428Z",
-        "tracks": [
-          "Eternal Summer"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "SEEIN\u2019 STARS",
-        "artist": "Turnstile",
-        "album": "NEVER ENOUGH",
-        "image": "https://i.scdn.co/image/ab67616d00001e02e6b88d3e4886ae3a17621c53",
-        "url": "https://open.spotify.com/track/2Z4nIITCxUoaZvFug5FxtO",
-        "played_at": "2026-12-16T04:49:27.129Z",
-        "tracks": [
-          "SEEIN\u2019 STARS"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "When The World Is Running Down, You Make The Best Of What's Still Around",
-        "artist": "The Police",
-        "album": "Zenyatta Mondatta (Remastered 2003)",
-        "image": "https://i.scdn.co/image/ab67616d00001e02fb1bc65edf4717e75fbc70ab",
-        "url": "https://open.spotify.com/track/2e2P8zydI5GtcaVhTkOYa9",
-        "played_at": "2026-12-16T04:46:20.853Z",
-        "tracks": [
-          "When The World Is Running Down, You Make The Best Of What's Still Around"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Madison",
-        "artist": "Drugdealer",
-        "album": "Hiding in Plain Sight",
-        "image": "https://i.scdn.co/image/ab67616d00001e02e206a794a9ec45516eb6de6d",
-        "url": "https://open.spotify.com/track/7nVLwt95qTvBUZmYRyggRr",
-        "played_at": "2026-12-16T04:42:44.247Z",
-        "tracks": [
-          "Madison"
         ],
         "track_count": 1
       }
@@ -111,24 +112,24 @@
         "url": "https://open.spotify.com/artist/0WCo84qtCKfbyIf1lqQWB4"
       },
       {
-        "name": "Vampire Weekend",
-        "image": "https://i.scdn.co/image/ab676161000051740bb49b0b71ab3f5871860617",
-        "url": "https://open.spotify.com/artist/5BvJzeQpmsdsFp4HGUYUEx"
-      },
-      {
         "name": "2 Chainz",
         "image": "https://i.scdn.co/image/ab676161000051740e2664066f00a6e455e36128",
         "url": "https://open.spotify.com/artist/17lzZA2AlOHwCwFALHttmp"
       },
       {
-        "name": "The Police",
-        "image": "https://i.scdn.co/image/72fe2cadb69ab59960ae3dbd29618549e4432699",
-        "url": "https://open.spotify.com/artist/5NGO30tJxFlKixkPSgXcFE"
+        "name": "The Rolling Stones",
+        "image": "https://i.scdn.co/image/ab676161000051742b72b000ac948eba03bb3afe",
+        "url": "https://open.spotify.com/artist/22bE4uQ6baNwSHPVcDxLCe"
       },
       {
-        "name": "Tinashe",
-        "image": "https://i.scdn.co/image/ab676161000051742aa31460f72545bb40d3fdd7",
-        "url": "https://open.spotify.com/artist/0NIIxcxNHmOoyBx03SfTCD"
+        "name": "Vampire Weekend",
+        "image": "https://i.scdn.co/image/ab676161000051740bb49b0b71ab3f5871860617",
+        "url": "https://open.spotify.com/artist/5BvJzeQpmsdsFp4HGUYUEx"
+      },
+      {
+        "name": "Paul McCartney",
+        "image": "https://i.scdn.co/image/ab6761610000517414c00beb3fb84781144246f6",
+        "url": "https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB"
       }
     ]
   },
@@ -205,6 +206,12 @@
         "url": "https://open.spotify.com/artist/2qnpHrOzdmOo1S4ox3j17x"
       },
       {
+        "name": "Geese",
+        "image": "https://i.scdn.co/image/ab67616100005174bc9546a945c7563a9eb21f3d",
+        "genres": [],
+        "url": "https://open.spotify.com/artist/0WCo84qtCKfbyIf1lqQWB4"
+      },
+      {
         "name": "The Rolling Stones",
         "image": "https://i.scdn.co/image/ab676161000051742b72b000ac948eba03bb3afe",
         "genres": [],
@@ -215,12 +222,6 @@
         "image": "https://i.scdn.co/image/7d2b454bfc3b537789ed025f59d2eba96d3af072",
         "genres": [],
         "url": "https://open.spotify.com/artist/1JXB7XQ9hjLB5pnr1eowKR"
-      },
-      {
-        "name": "Geese",
-        "image": "https://i.scdn.co/image/ab67616100005174bc9546a945c7563a9eb21f3d",
-        "genres": [],
-        "url": "https://open.spotify.com/artist/0WCo84qtCKfbyIf1lqQWB4"
       },
       {
         "name": "Wet Leg",
