@@ -1,119 +1,109 @@
 {
-  "updated_at": "2026-12-15T11:48:52Z",
+  "updated_at": "2026-12-16T05:18:00Z",
   "recent": {
     "top_tracks": [
       {
-        "name": "Ball and Biscuit",
-        "artist": "The White Stripes",
-        "album": "Elephant",
-        "image": "https://i.scdn.co/image/ab67616d00001e027028981d09d2e5833c9c78ad",
-        "url": "https://open.spotify.com/track/0O2SYh5AZ0y8MAPOVC4Mxz",
-        "played_at": "2026-12-14T02:26:36.347Z",
+        "name": "Beast Of Burden - Remastered 1994",
+        "artist": "The Rolling Stones",
+        "album": "Some Girls",
+        "image": "https://i.scdn.co/image/ab67616d00001e0205c7aec05eabf142cc33b936",
+        "url": "https://open.spotify.com/track/77oU2rjC5XbjQfNe3bD6so",
+        "played_at": "2026-12-16T05:14:10.774Z",
         "tracks": [
-          "Ball and Biscuit"
+          "Beast Of Burden - Remastered 1994"
         ],
         "track_count": 1
       },
       {
-        "name": "Let Love Rule",
-        "artist": "Lenny Kravitz",
-        "album": "Let Love Rule",
-        "image": "https://i.scdn.co/image/ab67616d00001e0239cc367cdb271ae005d61def",
-        "url": "https://open.spotify.com/track/2pmN85k5m9nO1rWaCDdrNE",
-        "played_at": "2026-12-14T00:24:33.390Z",
+        "name": "Turn It on Again",
+        "artist": "Genesis",
+        "album": "Duke",
+        "image": "https://i.scdn.co/image/ab67616d00001e023a939f4b33f52c893b71d9df",
+        "url": "https://open.spotify.com/track/5KXTDunEgNVBnuSBDzsm6x",
+        "played_at": "2026-12-16T05:09:45.614Z",
         "tracks": [
-          "Let Love Rule"
+          "Turn It on Again"
         ],
         "track_count": 1
       },
       {
-        "name": "King Of Pain",
+        "name": "Pulling Mussels (From The Shell)",
+        "artist": "Squeeze",
+        "album": "Argybargy",
+        "image": "https://i.scdn.co/image/ab67616d00001e0276b5a9fa13989564bf620434",
+        "url": "https://open.spotify.com/track/2TjXzbUt5zQ4PpHG0dEaT1",
+        "played_at": "2026-12-16T05:05:56.310Z",
+        "tracks": [
+          "Pulling Mussels (From The Shell)"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "Coming Up - Remastered 2011",
+        "artist": "Paul McCartney",
+        "album": "McCartney II (Special Edition)",
+        "image": "https://i.scdn.co/image/ab67616d00001e023cef016d13d82873d45af84a",
+        "url": "https://open.spotify.com/track/4Ku6X72Q815qNd7ChuiDdD",
+        "played_at": "2026-12-16T05:01:58.173Z",
+        "tracks": [
+          "Coming Up - Remastered 2011"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "Eternal Summer",
+        "artist": "The Strokes",
+        "album": "The New Abnormal",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e3f1ba3de4659708c25d0f39",
+        "url": "https://open.spotify.com/track/6IRzBP4gVoV4D2zHmocoWy",
+        "played_at": "2026-12-16T04:55:42.428Z",
+        "tracks": [
+          "Eternal Summer"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "SEEIN\u2019 STARS",
+        "artist": "Turnstile",
+        "album": "NEVER ENOUGH",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e6b88d3e4886ae3a17621c53",
+        "url": "https://open.spotify.com/track/2Z4nIITCxUoaZvFug5FxtO",
+        "played_at": "2026-12-16T04:49:27.129Z",
+        "tracks": [
+          "SEEIN\u2019 STARS"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "When The World Is Running Down, You Make The Best Of What's Still Around",
         "artist": "The Police",
-        "album": "Synchronicity (Remastered 2003)",
-        "image": "https://i.scdn.co/image/ab67616d00001e02c8e97cafeb2acb85b21a777e",
-        "url": "https://open.spotify.com/track/1V15l05snHYHYVxerjMFGo",
-        "played_at": "2026-12-14T00:19:06.641Z",
+        "album": "Zenyatta Mondatta (Remastered 2003)",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fb1bc65edf4717e75fbc70ab",
+        "url": "https://open.spotify.com/track/2e2P8zydI5GtcaVhTkOYa9",
+        "played_at": "2026-12-16T04:46:20.853Z",
         "tracks": [
-          "King Of Pain"
+          "When The World Is Running Down, You Make The Best Of What's Still Around"
         ],
         "track_count": 1
       },
       {
-        "name": "Time Out Of Mind",
-        "artist": "Steely Dan",
-        "album": "Gaucho",
-        "image": "https://i.scdn.co/image/ab67616d00001e0253e10b63c25c7f7a3d7e0f9d",
-        "url": "https://open.spotify.com/track/6qfN0cRXRnOCa7U3ITrRzL",
-        "played_at": "2026-12-14T00:13:31.472Z",
+        "name": "Madison",
+        "artist": "Drugdealer",
+        "album": "Hiding in Plain Sight",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e206a794a9ec45516eb6de6d",
+        "url": "https://open.spotify.com/track/7nVLwt95qTvBUZmYRyggRr",
+        "played_at": "2026-12-16T04:42:44.247Z",
         "tracks": [
-          "Time Out Of Mind"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Everything To Everyone",
-        "artist": "Everclear",
-        "album": "So Much For The Afterglow",
-        "image": "https://i.scdn.co/image/ab67616d00001e0265a9e11c89449998ac3da930",
-        "url": "https://open.spotify.com/track/6BdD561PmmMhpUYI7Qhaut",
-        "played_at": "2026-12-13T21:14:50.798Z",
-        "tracks": [
-          "Everything To Everyone"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "peekaboo (feat. azchike)",
-        "artist": "Kendrick Lamar, AZ Chike",
-        "album": "GNX",
-        "image": "https://i.scdn.co/image/ab67616d00001e02e2a0a166493a2bde5480a420",
-        "url": "https://open.spotify.com/track/2Uts1QFB4u2YNIMiqcb4de",
-        "played_at": "2026-12-13T21:04:31.179Z",
-        "tracks": [
-          "peekaboo (feat. azchike)"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Riot",
-        "artist": "2 Chainz",
-        "album": "Based On A T.R.U. Story (Deluxe)",
-        "image": "https://i.scdn.co/image/ab67616d00001e022a0e6aff34e828392e1df7d0",
-        "url": "https://open.spotify.com/track/4gd29fPdIIIU7cHJXwtycl",
-        "played_at": "2026-12-13T20:55:30.615Z",
-        "tracks": [
-          "Riot"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Good Morning Captain",
-        "artist": "The Black Crowes",
-        "album": "Before the Frost... Until the Freeze",
-        "image": "https://i.scdn.co/image/ab67616d00001e027969117b2296394202c90680",
-        "url": "https://open.spotify.com/track/4jxRfox9uMpXaOgYnWyF1H",
-        "played_at": "2026-12-13T20:51:05.203Z",
-        "tracks": [
-          "Good Morning Captain"
+          "Madison"
         ],
         "track_count": 1
       }
     ],
     "top_artists": [
       {
-        "name": "Tinashe",
-        "image": "https://i.scdn.co/image/ab676161000051742aa31460f72545bb40d3fdd7",
-        "url": "https://open.spotify.com/artist/0NIIxcxNHmOoyBx03SfTCD"
-      },
-      {
-        "name": "Vampire Weekend",
-        "image": "https://i.scdn.co/image/ab676161000051740bb49b0b71ab3f5871860617",
-        "url": "https://open.spotify.com/artist/5BvJzeQpmsdsFp4HGUYUEx"
-      },
-      {
-        "name": "The Black Crowes",
-        "image": "https://i.scdn.co/image/ab676161000051747177a009d34c009b8dbf596c",
-        "url": "https://open.spotify.com/artist/5krkohEVJYw0qoB5VWwxaC"
+        "name": "Turnstile",
+        "image": "https://i.scdn.co/image/ab67616100005174a4c3fd0017b42344516dc16c",
+        "url": "https://open.spotify.com/artist/2qnpHrOzdmOo1S4ox3j17x"
       },
       {
         "name": "Geese",
@@ -121,14 +111,24 @@
         "url": "https://open.spotify.com/artist/0WCo84qtCKfbyIf1lqQWB4"
       },
       {
-        "name": "Turnstile",
-        "image": "https://i.scdn.co/image/ab67616100005174a4c3fd0017b42344516dc16c",
-        "url": "https://open.spotify.com/artist/2qnpHrOzdmOo1S4ox3j17x"
+        "name": "Vampire Weekend",
+        "image": "https://i.scdn.co/image/ab676161000051740bb49b0b71ab3f5871860617",
+        "url": "https://open.spotify.com/artist/5BvJzeQpmsdsFp4HGUYUEx"
       },
       {
-        "name": "The White Stripes",
-        "image": "https://i.scdn.co/image/ab6761610000517470cc06de8fc28226d4743cd9",
-        "url": "https://open.spotify.com/artist/4F84IBURUo98rz4r61KF70"
+        "name": "2 Chainz",
+        "image": "https://i.scdn.co/image/ab676161000051740e2664066f00a6e455e36128",
+        "url": "https://open.spotify.com/artist/17lzZA2AlOHwCwFALHttmp"
+      },
+      {
+        "name": "The Police",
+        "image": "https://i.scdn.co/image/72fe2cadb69ab59960ae3dbd29618549e4432699",
+        "url": "https://open.spotify.com/artist/5NGO30tJxFlKixkPSgXcFE"
+      },
+      {
+        "name": "Tinashe",
+        "image": "https://i.scdn.co/image/ab676161000051742aa31460f72545bb40d3fdd7",
+        "url": "https://open.spotify.com/artist/0NIIxcxNHmOoyBx03SfTCD"
       }
     ]
   },
@@ -163,18 +163,18 @@
         "url": "https://open.spotify.com/track/6PaSOin7Y9GnXRZ5U5sMsv"
       },
       {
-        "name": "Madison",
-        "artist": "Drugdealer",
-        "album": "Hiding in Plain Sight",
-        "image": "https://i.scdn.co/image/ab67616d00001e02e206a794a9ec45516eb6de6d",
-        "url": "https://open.spotify.com/track/7nVLwt95qTvBUZmYRyggRr"
-      },
-      {
         "name": "Cruel Streak",
         "artist": "The Black Crowes",
         "album": "A Pound of Feathers",
         "image": "https://i.scdn.co/image/ab67616d00001e0266903e37ae7ffbc040745ea2",
         "url": "https://open.spotify.com/track/5DwcxI3AviY5EQjqqCq8nn"
+      },
+      {
+        "name": "Madison",
+        "artist": "Drugdealer",
+        "album": "Hiding in Plain Sight",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e206a794a9ec45516eb6de6d",
+        "url": "https://open.spotify.com/track/7nVLwt95qTvBUZmYRyggRr"
       },
       {
         "name": "DREAMING",
