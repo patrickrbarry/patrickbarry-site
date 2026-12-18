@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find a time</title>
+<meta name="description" content="Pick the times you're free. The overlap shows up instantly.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#eef1f4);--mute:light-dark(#5b6570,#9aa4ae);--line:light-dark(#e3e6ea,#2a3038);--card:light-dark(#f5f6f8,#171c22);--y:#ffd84a;--hot:#f2b400}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0}
+h2{font-size:22px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+button,input,select{font:inherit;font-size:16px}
+button{min-height:44px;padding:0 18px;border-radius:10px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);font-weight:700;cursor:pointer}
+button.ghost{background:transparent;color:var(--ink)}
+button:disabled{opacity:.5;cursor:default}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+input,select{min-height:44px;padding:0 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+label{display:block;font-weight:700;font-size:14px;margin:0 0 6px}
+.scroll{overflow-x:auto}
+.mute{color:var(--mute);font-size:14px}
+.msg{min-height:22px;font-size:14px;font-weight:600}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.top{background:var(--y);color:#101418}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px}
+.top a{color:#101418;font-weight:800;text-decoration:none;font-size:18px}
+.top .new{font-size:15px;border:2px solid #101418;border-radius:10px;padding:8px 14px}
+
+.hero{padding:28px 0 8px}
+.hero h1{font-size:clamp(32px,6vw,48px)}
+.hero p{margin:10px 0 0;max-width:60ch;color:var(--mute)}
+.make{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;margin-top:20px}
+@media(max-width:760px){.make{grid-template-columns:minmax(0,1fr)}}
+.calbox{background:var(--card);border-radius:16px;padding:16px}
+.calhead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+.calhead h3{font-size:20px}
+.calhead button{min-width:44px;padding:0}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;touch-action:none;user-select:none}
+.dow{text-align:center;font-size:13px;font-weight:700;color:var(--mute)}
+.day{min-height:48px;padding:0;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font-weight:700}
+.day.past{color:var(--mute)}
+.day.on{background:var(--y);border-color:#101418;color:#101418}
+.fields{display:grid;gap:14px;align-content:start}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.recent{margin:36px 0 48px}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;margin-top:12px}
+.ev{display:grid;gap:2px;padding:14px 16px;border-radius:12px;border:2px solid var(--line);color:var(--ink);text-decoration:none}
+.ev:hover{border-color:var(--ink)}
+
+.evtop{padding:24px 0 6px}
+.evtop h1{font-size:clamp(30px,5vw,46px)}
+.share{margin:10px 0 0;color:var(--mute);font-size:15px}
+.sharerow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+.best{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:16px;align-items:stretch;margin:20px 0}
+@media(max-width:700px){.best{grid-template-columns:minmax(0,1fr)}}
+.slab{background:var(--y);color:#101418;border-radius:16px;padding:16px 20px;min-width:260px}
+.slab .k{font-size:14px;font-weight:700}
+.slab .v{font-size:28px;font-weight:800;line-height:1.1;margin-top:4px}
+.slab .s{font-size:15px;margin-top:6px}
+.others{border:2px solid var(--line);border-radius:16px;padding:14px 18px}
+.others ol{margin:6px 0 0;padding-left:20px}
+.others li{margin:3px 0}
+.join{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:8px 0 4px}
+.join div{flex:1 1 220px;max-width:340px}
+.grids{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px;margin-top:12px}
+.gbox h2{font-size:20px;margin-bottom:4px}
+.gbox .mute{margin:0 0 10px}
+.grid{display:grid;gap:0;user-select:none;touch-action:none;width:max-content;min-width:100%}
+.dh{text-align:center;font-size:12px;font-weight:600;color:var(--mute);padding:0 2px 6px;line-height:1.2}
+.dh b{display:block;color:var(--ink);font-size:13px}
+.tl{font-size:12px;color:var(--mute);padding-right:8px;text-align:right;line-height:1;transform:translateY(-6px);white-space:nowrap}
+.c{height:18px;border-left:1px solid var(--line);border-bottom:1px dotted var(--line);background:var(--card)}
+.c.hr{border-top:1px solid var(--line)}
+.mine .c{cursor:pointer}
+.mine .c.on{background:var(--hot)}
+.locked .grid{opacity:.45;pointer-events:none}
+.group .c.all{box-shadow:inset 0 0 0 2px #101418}
+.detail{min-height:66px;margin-top:12px;padding:10px 14px;border-radius:12px;background:var(--card);font-size:14px}
+.legend{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mute);margin-bottom:10px}
+.legend i{display:inline-block;width:80px;height:12px;border-radius:4px;background:linear-gradient(90deg,var(--card),var(--hot))}
+.people{margin:28px 0 48px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{border:2px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:600}
+.chip.me{border-color:var(--ink)}
+</style></head><body>
+
+<header class="top"><div class="wrap"><a href="./">Find a time</a><a class="new" href="./">New event</a></div></header>
+
+<main id="home" class="wrap" hidden>
+ <section class="hero">
+  <h1>Pick dates, share the link, see when everyone's free.</h1>
+  <p>Make an event below. Friends open the link, type their name, and drag across the grid to mark their free times. The overlap shows up instantly.</p>
+ </section>
+ <form id="createForm" class="make" autocomplete="off">
+  <div class="calbox">
+   <div class="calhead"><button type="button" class="ghost" id="prev" aria-label="Previous month">‹</button><h3 id="calTitle"></h3><button type="button" class="ghost" id="next" aria-label="Next month">›</button></div>
+   <div class="cal" id="cal"></div>
+   <p class="mute" id="selCount" style="margin:12px 0 0"></p>
+  </div>
+  <div class="fields">
+   <div><label for="evName">Event name</label><input id="evName" maxlength="80" placeholder="Greenhouse Pitch Sessions - January"></div>
+   <div class="two">
+    <div><label for="startH">No earlier than</label><select id="startH"></select></div>
+    <div><label for="endH">No later than</label><select id="endH"></select></div>
+   </div>
+   <div><label for="step">Time slots</label><select id="step"><option value="15">15 minutes</option><option value="30" selected>30 minutes</option><option value="60">1 hour</option></select></div>
+   <p class="mute" style="margin:0">Times are in your time zone: <b id="tzName"></b>.</p>
+   <button id="createBtn" type="submit">Create event</button>
+   <div class="msg" id="createMsg" role="status"></div>
+  </div>
+ </form>
+ <section class="recent"><h2>Events</h2><div class="list" id="recent"></div></section>
+</main>
+
+<main id="event" class="wrap" hidden>
+ <section class="evtop">
+  <h1 id="evTitle">Loading…</h1>
+  <p class="share" id="evMeta"></p>
+  <div class="sharerow"><button type="button" class="ghost" id="copyLink">Copy link to share</button><span class="mute" id="copyMsg"></span></div>
+ </section>
+ <section class="best" id="bestBox" hidden>
+  <div class="slab"><div class="k">Best time so far</div><div class="v" id="bestV"></div><div class="s" id="bestS"></div></div>
+  <div class="others"><b>Next best</b><ol id="bestList"></ol></div>
+ </section>
+ <form class="join" id="joinForm" autocomplete="off">
+  <div><label for="who">Your name</label><input id="who" maxlength="40" placeholder="Type your name"></div>
+  <button type="submit">That's me</button>
+  <button type="button" class="ghost" id="clearMine" hidden>Clear my times</button>
+ </form>
+ <div class="msg" id="joinMsg" role="status"></div>
+ <div class="grids">
+  <section class="gbox mine locked" id="mineBox">
+   <h2>Your availability</h2>
+   <p class="mute">Drag across times you're free. Drag again to unmark. <span id="saveState"></span></p>
+   <div class="scroll"><div id="mineGrid"></div></div>
+  </section>
+  <section class="gbox group">
+   <h2>Group availability</h2>
+   <div class="legend"><span>0 free</span><i></i><span id="maxN">all free</span></div>
+   <div class="scroll"><div id="groupGrid"></div></div>
+   <div class="detail" id="detail">Tap or hover a time to see who's free.</div>
+  </section>
+ </div>
+ <section class="people"><h2>Who's responded</h2><div class="chips" id="chips"></div></section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script>
+// ====== SETTINGS: same Supabase project as Bookish (public anon key) ======
+const SUPABASE_URL = 'https://ouiczkqxcbqriiefixsh.supabase.co';
+const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im91aWN6a3F4Y2JxcmlpZWZpeHNoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Njg0MzY1OTgsImV4cCI6MjA4NDAxMjU5OH0.2YvZmVt1HPwtWc6z-oTeXn8pNb-PP5J6Des1yPl5vGE';
+// ========================================================================================
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const ymd=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const parse=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
+const fmtDay=s=>parse(s).toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'});
+const fmtTime=m=>{if(m>=1440)return'Midnight';let h=Math.floor(m/60),mm=m%60,ap=h>=12?'PM':'AM';h=h%12||12;return h+(mm?':'+pad(mm):'')+' '+ap};
+const keyOf=n=>String(n||'').trim().toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,40);
+const tz=(Intl.DateTimeFormat().resolvedOptions().timeZone)||'local time';
+$('tzName').textContent=tz;
+
+const configured=!SUPABASE_URL.startsWith('PASTE')&&!SUPABASE_ANON_KEY.startsWith('PASTE');
+const sb=configured&&window.supabase?window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY):null;
+const NOT_READY='This page is not connected to its database yet: paste the Supabase URL and anon key into the settings at the top of the script.';
+
+let ev=null,evId=null,people={},me=null,mine=new Set(),shape='',dirty=false,saveT=null,saving=false,again=false,poll=null;
+
+for(const id of['startH','endH']){const s=$(id);for(let h=0;h<=24;h++){const o=document.createElement('option');o.value=h*60;o.textContent=fmtTime(h*60);s.append(o)}}
+$('startH').value='540';$('endH').value='1020';
+
+function painter(box,sel,can,isOn,apply,done){
+ let mode=null,seen=null;
+ box.addEventListener('pointerdown',e=>{const c=e.target.closest(sel);if(!c||!box.contains(c)||!can())return;e.preventDefault();mode=!isOn(c);seen=new Set([c]);apply(c,mode);try{box.setPointerCapture(e.pointerId)}catch{}});
+ box.addEventListener('pointermove',e=>{if(mode===null)return;const el=document.elementFromPoint(e.clientX,e.clientY),c=el&&el.closest(sel);if(c&&box.contains(c)&&!seen.has(c)){seen.add(c);apply(c,mode)}});
+ const end=()=>{if(mode!==null){mode=null;done()}};
+ box.addEventListener('pointerup',end);box.addEventListener('pointercancel',end);
+}
+
+/* ---------- calendar ---------- */
+const sel=new Set();const cal=new Date();cal.setDate(1);
+function countLine(){$('selCount').textContent=sel.size?sel.size+' date'+(sel.size>1?'s':'')+' picked. Drag to pick several at once.':'Tap or drag across dates to pick them.'}
+function drawCal(){
+ $('calTitle').textContent=cal.toLocaleDateString(undefined,{month:'long',year:'numeric'});
+ const y=cal.getFullYear(),m=cal.getMonth(),first=new Date(y,m,1).getDay(),days=new Date(y,m+1,0).getDate(),today=ymd(new Date());
+ let h=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].map(d=>'<span class="dow">'+d+'</span>').join('');
+ for(let i=0;i<first;i++)h+='<span></span>';
+ for(let d=1;d<=days;d++){const k=ymd(new Date(y,m,d)),on=sel.has(k);h+='<button type="button" class="day'+(on?' on':'')+(k<today?' past':'')+'" data-k="'+k+'" aria-pressed="'+on+'">'+d+'</button>'}
+ $('cal').innerHTML=h;countLine();
+}
+const setDay=(c,on)=>{on?sel.add(c.dataset.k):sel.delete(c.dataset.k);c.classList.toggle('on',on);c.setAttribute('aria-pressed',on)};
+painter($('cal'),'.day',()=>true,c=>c.classList.contains('on'),setDay,countLine);
+$('cal').addEventListener('keydown',e=>{const c=e.target.closest('.day');if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();setDay(c,!c.classList.contains('on'));countLine()}});
+$('prev').addEventListener('click',()=>{cal.setMonth(cal.getMonth()-1);drawCal()});
+$('next').addEventListener('click',()=>{cal.setMonth(cal.getMonth()+1);drawCal()});
+drawCal();
+
+$('createForm').addEventListener('submit',async e=>{
+ e.preventDefault();
+ const msg=$('createMsg'),name=$('evName').value.trim(),s=+$('startH').value,en=+$('endH').value,step=+$('step').value;
+ if(!name){msg.textContent='Give the event a name.';return}
+ if(!sel.size){msg.textContent='Pick at least one date.';return}
+ if(sel.size>31){msg.textContent='Pick 31 dates or fewer.';return}
+ if(en<=s){msg.textContent='"No later than" must be after "No earlier than".';return}
+ if(!sb){msg.textContent=NOT_READY;return}
+ const id=Math.random().toString(36).slice(2,10);
+ $('createBtn').disabled=true;msg.textContent='Creating…';
+ const {error}=await sb.from('meet_events').insert({id,name:name.slice(0,80),dates:[...sel].sort(),start_min:s,end_min:en,step,tz});
+ $('createBtn').disabled=false;
+ if(error){msg.textContent='Could not save the event: '+error.message;return}
+ location.href='?e='+id;
+});
+
+/* ---------- home ---------- */
+async function listRecent(){
+ const box=$('recent');
+ if(!sb){box.innerHTML='<p class="mute">'+esc(NOT_READY)+'</p>';return}
+ box.innerHTML='<p class="mute">Loading…</p>';
+ const {data,error}=await sb.from('meet_events').select('id,name,dates,created_at').order('created_at',{ascending:false}).limit(24);
+ if(error){box.innerHTML='<p class="mute">Could not load events: '+esc(error.message)+'</p>';return}
+ box.innerHTML=data.length?data.map(v=>{const ds=v.dates||[];return '<a class="ev" href="?e='+encodeURIComponent(v.id)+'"><b>'+esc(v.name||'Untitled')+'</b><span class="mute">'+ds.length+' date'+(ds.length===1?'':'s')+(ds[0]?' from '+esc(fmtDay(ds[0])):'')+'</span></a>'}).join(''):'<p class="mute">No events yet. Make the first one above.</p>';
+}
+
+/* ---------- event ---------- */
+async function loadEvent(){
+ const {data,error}=await sb.from('meet_events').select('*').eq('id',evId).maybeSingle();
+ if(error){$('evTitle').textContent='Could not load this event';$('evMeta').textContent=error.message;return false}
+ if(!data){$('evTitle').textContent='Event not found';$('evMeta').textContent='Check the link, or make a new event.';return false}
+ ev={name:data.name,dates:data.dates||[],start:data.start_min,end:data.end_min,step:data.step,tz:data.tz};
+ return true;
+}
+async function loadPeople(){
+ const {data,error}=await sb.from('meet_responses').select('name_key,name,slots').eq('event_id',evId);
+ if(error)return;
+ people={};data.forEach(r=>{people[r.name_key]={name:r.name,slots:r.slots||[]}});
+ if(me&&!dirty){const p=people[keyOf(me)];mine=new Set((p&&p.slots)||[])}
+ render();
+}
+async function showEvent(id){
+ $('event').hidden=false;evId=id;
+ try{me=localStorage.getItem('meet-'+id)}catch{}
+ $('who').value=me||'';
+ if(!sb){$('evTitle').textContent='Not connected yet';$('evMeta').textContent=NOT_READY;return}
+ if(!(await loadEvent()))return;
+ if(me){$('joinMsg').textContent='Welcome back, '+me+'.'}
+ await loadPeople();
+ poll=setInterval(()=>{if(!document.hidden&&!saving)loadPeople()},8000);
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadPeople()});
+}
+const times=()=>{const o=[];for(let m=ev.start;m<ev.end;m+=ev.step)o.push(m);return o};
+function gridHTML(){
+ const ts=times(),n=ev.dates.length,cell=ev.step===15?12:ev.step===60?28:18;
+ let h='<div class="grid" style="grid-template-columns:auto repeat('+n+',minmax(46px,1fr))"><span></span>';
+ h+=ev.dates.map(d=>{const x=parse(d);return '<span class="dh">'+esc(x.toLocaleDateString(undefined,{weekday:'short'}))+'<b>'+esc(x.toLocaleDateString(undefined,{month:'short',day:'numeric'}))+'</b></span>'}).join('');
+ ts.forEach(m=>{h+='<span class="tl">'+(m%60===0?esc(fmtTime(m)):'')+'</span>';h+=ev.dates.map(d=>'<span class="c'+(m%60===0?' hr':'')+'" style="height:'+cell+'px" data-k="'+esc(d)+'T'+m+'"></span>').join('')});
+ return h+'</div>';
+}
+function entries(){
+ const mk=keyOf(me),out=Object.entries(people).filter(([k])=>!(me&&k===mk)).map(([,p])=>({name:p.name||'Someone',slots:new Set(p.slots||[]),me:false}));
+ if(me&&(mine.size||people[mk]))out.push({name:me,slots:mine,me:true});
+ return out.sort((a,b)=>a.name.localeCompare(b.name));
+}
+const slotLabel=k=>{const[d,m]=k.split('T');return fmtDay(d)+', '+fmtTime(+m)};
+function render(){
+ if(!ev)return;
+ $('evTitle').textContent=ev.name||'Untitled';document.title=(ev.name||'Event')+' · Find a time';
+ const es=entries();
+ $('evMeta').textContent=ev.dates.length+' date'+(ev.dates.length===1?'':'s')+' · '+fmtTime(ev.start)+' to '+fmtTime(ev.end)+' · times in '+(ev.tz||'the organizer\'s time zone')+' · '+es.length+' responded';
+ const sh=JSON.stringify([ev.dates,ev.start,ev.end,ev.step]);
+ if(sh!==shape){shape=sh;$('mineGrid').innerHTML=gridHTML();$('groupGrid').innerHTML=gridHTML()}
+ $('mineBox').classList.toggle('locked',!me);
+ $('clearMine').hidden=!me;
+ for(const c of $('mineGrid').querySelectorAll('.c'))c.classList.toggle('on',mine.has(c.dataset.k));
+ paintGroup(es);
+ $('chips').innerHTML=es.length?es.map(p=>'<span class="chip'+(p.me?' me':'')+'">'+esc(p.name)+'</span>').join(''):'<span class="mute">Nobody yet. Be the first.</span>';
+}
+function paintGroup(es){
+ es=es||entries();const n=es.length,cnt={};
+ es.forEach(p=>p.slots.forEach(k=>{cnt[k]=(cnt[k]||0)+1}));
+ $('maxN').textContent=n?'all '+n+' free':'all free';
+ for(const c of $('groupGrid').querySelectorAll('.c')){const v=cnt[c.dataset.k]||0;c.style.background=v?'color-mix(in srgb, var(--hot) '+Math.round(20+80*v/n)+'%, var(--card))':'';c.classList.toggle('all',n>1&&v===n)}
+ best(es);
+}
+function best(es){
+ const ts=times(),runs=[];
+ ev.dates.forEach(d=>{let cur=null;ts.forEach(m=>{const k=d+'T'+m,who=es.filter(p=>p.slots.has(k)).map(p=>p.name),sig=who.join('|');
+  if(who.length&&cur&&cur.sig===sig){cur.end=m+ev.step}else{if(cur)runs.push(cur);cur=who.length?{d,start:m,end:m+ev.step,who,sig}:null}});if(cur)runs.push(cur)});
+ if(!runs.length){$('bestBox').hidden=true;return}
+ runs.sort((a,b)=>b.who.length-a.who.length||(b.end-b.start)-(a.end-a.start)||(a.d<b.d?-1:a.d>b.d?1:a.start-b.start));
+ const r=runs[0],n=es.length,line=x=>fmtDay(x.d)+', '+fmtTime(x.start)+' to '+fmtTime(x.end);
+ $('bestBox').hidden=false;
+ $('bestV').textContent=line(r);
+ $('bestS').textContent=(r.who.length===n?'Everyone ('+n+')':r.who.length+' of '+n)+' free: '+r.who.join(', ');
+ const rest=runs.slice(1,6);
+ $('bestList').innerHTML=rest.length?rest.map(x=>'<li>'+esc(line(x))+' <span class="mute">· '+x.who.length+' of '+n+'</span></li>').join(''):'<li class="mute">No other options yet.</li>';
+}
+function showDetail(c){
+ if(!c||!ev)return;const k=c.dataset.k,es=entries(),yes=es.filter(p=>p.slots.has(k)).map(p=>p.name),no=es.filter(p=>!p.slots.has(k)).map(p=>p.name),box=$('detail');
+ box.textContent='';const b=document.createElement('b');b.textContent=slotLabel(k);box.append(b);
+ const l1=document.createElement('div');l1.textContent='Free ('+yes.length+'): '+(yes.join(', ')||'nobody');
+ const l2=document.createElement('div');l2.className='mute';l2.textContent='Not free ('+no.length+'): '+(no.join(', ')||'nobody');
+ box.append(l1,l2);
+}
+$('groupGrid').addEventListener('pointerover',e=>showDetail(e.target.closest('.c')));
+$('groupGrid').addEventListener('pointerdown',e=>showDetail(e.target.closest('.c')));
+
+painter($('mineGrid'),'.c',()=>!!me&&!!ev,c=>c.classList.contains('on'),(c,on)=>{on?mine.add(c.dataset.k):mine.delete(c.dataset.k);c.classList.toggle('on',on);dirty=true},()=>{queueSave();render()});
+
+$('joinForm').addEventListener('submit',e=>{
+ e.preventDefault();const v=$('who').value.trim().slice(0,40);
+ if(!keyOf(v)){$('joinMsg').textContent='Type your name first (letters or numbers).';return}
+ me=v;dirty=false;try{localStorage.setItem('meet-'+evId,v)}catch{}
+ const p=people[keyOf(v)];mine=new Set((p&&p.slots)||[]);
+ $('joinMsg').textContent=p?'Welcome back, '+v+'. Your times are loaded.':'Hi '+v+'. Drag across the left grid to mark when you\'re free. It saves as you go.';
+ render();
+});
+$('clearMine').addEventListener('click',()=>{if(!me)return;mine.clear();dirty=true;queueSave();render()});
+
+$('copyLink').addEventListener('click',async()=>{
+ const url=location.origin+location.pathname+'?e='+evId;
+ try{await navigator.clipboard.writeText(url);$('copyMsg').textContent='Copied: '+url}
+ catch{$('copyMsg').textContent=url}
+});
+
+function queueSave(){clearTimeout(saveT);$('saveState').textContent='Saving…';saveT=setTimeout(save,400)}
+async function save(){
+ if(!sb||!me||!evId)return;
+ if(saving){again=true;return}
+ saving=true;
+ const {error}=await sb.from('meet_responses').upsert({event_id:evId,name_key:keyOf(me),name:me,slots:[...mine].sort(),updated_at:new Date().toISOString()},{onConflict:'event_id,name_key'});
+ $('saveState').textContent=error?'Not saved: '+error.message:'Saved.';
+ saving=false;
+ if(again){again=false;save()}else if(!error)dirty=false;
+}
+
+const id=new URLSearchParams(location.search).get('e');
+if(id&&/^[a-z0-9]{4,20}$/.test(id))showEvent(id);
+else{$('home').hidden=false;listRecent()}
+}
+</script>
+</body></html>
