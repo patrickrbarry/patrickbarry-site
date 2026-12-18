@@ -86,6 +86,9 @@ label{display:block;font-weight:700;font-size:14px;margin:0 0 6px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .chip{border:2px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:600}
 .chip.me{border-color:var(--ink)}
+.chip.hl{background:var(--y);border-color:#101418;color:#101418}
+.group .c.hl{outline:2px solid var(--ink);outline-offset:-2px}
+.hlnote{margin:0 0 10px;font-size:14px;font-weight:600}
 </style></head><body>
 
 <header class="top"><div class="wrap"><a href="./">Find a time</a><a class="new" href="./">New event</a></div></header>
@@ -140,6 +143,7 @@ label{display:block;font-weight:700;font-size:14px;margin:0 0 6px}
   </section>
   <section class="gbox group">
    <h2>Group availability</h2>
+   <p class="hlnote" id="hlNote" hidden></p>
    <div class="legend"><span>0 free</span><i></i><span id="maxN">all free</span></div>
    <div class="scroll"><div id="groupGrid"></div></div>
    <div class="detail" id="detail">Tap or hover a time to see who's free.</div>
@@ -147,6 +151,11 @@ label{display:block;font-weight:700;font-size:14px;margin:0 0 6px}
  </div>
  <section class="people"><h2>Who's responded</h2><div class="chips" id="chips"></div></section>
 </main>
+
+<!-- Netlify sends an email for each submission of this hidden form (see Netlify: Forms > notifications) -->
+<form name="meet-notify" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+ <input name="event"><input name="person"><input name="times"><input name="link"><input name="bot-field">
+</form>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 <script>
@@ -278,13 +287,14 @@ function render(){
  $('clearMine').hidden=!me;
  for(const c of $('mineGrid').querySelectorAll('.c'))c.classList.toggle('on',mine.has(c.dataset.k));
  paintGroup(es);
- $('chips').innerHTML=es.length?es.map(p=>'<span class="chip'+(p.me?' me':'')+'">'+esc(p.name)+'</span>').join(''):'<span class="mute">Nobody yet. Be the first.</span>';
+ $('chips').innerHTML=es.length?es.map(p=>'<span class="chip'+(p.me?' me':'')+(hlKey&&keyOf(p.name)===hlKey?' hl':'')+'">'+esc(p.name)+'</span>').join(''):'<span class="mute">Nobody yet. Be the first.</span>';
 }
 function paintGroup(es){
- es=es||entries();const n=es.length,cnt={};
+ es=es||entries();const n=es.length,cnt={},hl=hlKey?es.find(p=>keyOf(p.name)===hlKey):null;
  es.forEach(p=>p.slots.forEach(k=>{cnt[k]=(cnt[k]||0)+1}));
  $('maxN').textContent=n?'all '+n+' free':'all free';
- for(const c of $('groupGrid').querySelectorAll('.c')){const v=cnt[c.dataset.k]||0;c.style.background=v?'color-mix(in srgb, var(--hot) '+Math.round(20+80*v/n)+'%, var(--card))':'';c.classList.toggle('all',n>1&&v===n)}
+ for(const c of $('groupGrid').querySelectorAll('.c')){const v=cnt[c.dataset.k]||0;c.style.background=v?'color-mix(in srgb, var(--hot) '+Math.round(20+80*v/n)+'%, var(--card))':'';c.classList.toggle('all',n>1&&v===n);c.classList.toggle('hl',!!hl&&hl.slots.has(c.dataset.k))}
+ const note=$('hlNote');note.hidden=!hl;if(hl)note.textContent='Outlined: '+hl.name+'\'s free times.';
  best(es);
 }
 function best(es){
@@ -335,10 +345,35 @@ async function save(){
  saving=true;
  const {error}=await sb.from('meet_responses').upsert({event_id:evId,name_key:keyOf(me),name:me,slots:[...mine].sort(),updated_at:new Date().toISOString()},{onConflict:'event_id,name_key'});
  $('saveState').textContent=error?'Not saved: '+error.message:'Saved.';
+ if(!error)queueNotify();
  saving=false;
  if(again){again=false;save()}else if(!error)dirty=false;
 }
 
+/* ---------- email Patrick when someone adds or changes their times ---------- */
+// One email per visit, sent 45 s after the person's last change (or when they leave the page).
+const NO_NOTIFY=['patrick'];
+let notifyT=null,notified=false;
+function queueNotify(){
+ if(notified||!me||NO_NOTIFY.includes(keyOf(me)))return;
+ clearTimeout(notifyT);notifyT=setTimeout(sendNotify,45000);
+}
+function timesSummary(){
+ if(!mine.size)return 'No times (cleared their entry)';
+ const ts=times(),out=[];
+ ev.dates.forEach(d=>{let s=null,e=null;ts.forEach(m=>{const on=mine.has(d+'T'+m);if(on){if(s===null)s=m;e=m+ev.step}else if(s!==null){out.push(fmtDay(d)+', '+fmtTime(s)+' to '+fmtTime(e));s=null}});if(s!==null)out.push(fmtDay(d)+', '+fmtTime(s)+' to '+fmtTime(e))});
+ return out.join('; ');
+}
+function sendNotify(){
+ if(notified||!me||!ev)return;
+ notified=true;clearTimeout(notifyT);notifyT=null;
+ const body=new URLSearchParams({'form-name':'meet-notify',event:ev.name||'',person:me,times:timesSummary(),link:location.origin+location.pathname+'?e='+evId+'&who='+encodeURIComponent(keyOf(me))});
+ try{fetch(location.pathname,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body.toString(),keepalive:true}).catch(()=>{})}catch{}
+}
+addEventListener('pagehide',()=>{if(notifyT)sendNotify()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&notifyT)sendNotify()});
+
+const hlKey=keyOf(new URLSearchParams(location.search).get('who')||'')||null;
 const id=new URLSearchParams(location.search).get('e');
 if(id&&/^[a-z0-9]{4,20}$/.test(id))showEvent(id);
 else{$('home').hidden=false;listRecent()}
