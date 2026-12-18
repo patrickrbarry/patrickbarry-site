@@ -47,6 +47,13 @@ label{display:block;font-weight:700;font-size:14px;margin:0 0 6px}
 .fields{display:grid;gap:14px;align-content:start}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
 .recent{margin:36px 0 48px}
+.ev{position:relative}
+.ev .act{justify-self:start;margin-top:8px;min-height:36px;padding:0 12px;font-size:14px}
+.archived{margin-top:20px}
+.archived summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.ev.closed{opacity:.75}
+.closedbar{background:var(--card);border-left:6px solid var(--hot);border-radius:12px;padding:12px 16px;margin:16px 0;font-weight:600}
+.adminbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
 .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;margin-top:12px}
 .ev{display:grid;gap:2px;padding:14px 16px;border-radius:12px;border:2px solid var(--line);color:var(--ink);text-decoration:none}
 .ev:hover{border-color:var(--ink)}
@@ -116,7 +123,7 @@ label{display:block;font-weight:700;font-size:14px;margin:0 0 6px}
    <div class="msg" id="createMsg" role="status"></div>
   </div>
  </form>
- <section class="recent"><h2>Events</h2><div class="list" id="recent"></div></section>
+ <section class="recent"><h2>Events</h2><div id="recent" style="margin-top:12px"></div></section>
 </main>
 
 <main id="event" class="wrap" hidden>
@@ -124,6 +131,8 @@ label{display:block;font-weight:700;font-size:14px;margin:0 0 6px}
   <h1 id="evTitle">Loading…</h1>
   <p class="share" id="evMeta"></p>
   <div class="sharerow"><button type="button" class="ghost" id="copyLink">Copy link to share</button><span class="mute" id="copyMsg"></span></div>
+  <div class="adminbar" id="adminBar" hidden><button type="button" id="closeEv">Close this event</button><span class="mute" id="adminMsg"></span></div>
+  <div class="closedbar" id="closedBar" hidden></div>
  </section>
  <section class="best" id="bestBox" hidden>
   <div class="slab"><div class="k">Best time so far</div><div class="v" id="bestV"></div><div class="s" id="bestS"></div></div>
@@ -153,6 +162,9 @@ label{display:block;font-weight:700;font-size:14px;margin:0 0 6px}
 </main>
 
 <!-- Netlify sends an email for each submission of this hidden form (see Netlify: Forms > notifications) -->
+<form name="meet-closed" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+ <input name="event"><input name="how"><input name="responses"><input name="best"><input name="link"><input name="bot-field">
+</form>
 <form name="meet-notify" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
  <input name="event"><input name="person"><input name="times"><input name="link"><input name="bot-field">
 </form>
@@ -227,21 +239,37 @@ $('createForm').addEventListener('submit',async e=>{
 });
 
 /* ---------- home ---------- */
+function card(v,closed){
+ const ds=v.dates||[],url='?e='+encodeURIComponent(v.id);
+ const sub=closed?'Closed '+esc(new Date(v.archived_at).toLocaleDateString(undefined,{month:'short',day:'numeric'})):ds.length+' date'+(ds.length===1?'':'s')+(ds[0]?' from '+esc(fmtDay(ds[0])):'');
+ const btn=ADMIN?'<button type="button" class="ghost act" data-act="'+(closed?'reopen':'close')+'" data-id="'+esc(v.id)+'">'+(closed?'Reopen':'Close')+'</button>':'';
+ return '<div class="ev'+(closed?' closed':'')+'"><a href="'+url+'" style="color:inherit;text-decoration:none"><b>'+esc(v.name||'Untitled')+'</b><br><span class="mute">'+sub+'</span></a>'+btn+'</div>';
+}
 async function listRecent(){
  const box=$('recent');
  if(!sb){box.innerHTML='<p class="mute">'+esc(NOT_READY)+'</p>';return}
  box.innerHTML='<p class="mute">Loading…</p>';
- const {data,error}=await sb.from('meet_events').select('id,name,dates,created_at').order('created_at',{ascending:false}).limit(24);
+ const {data,error}=await sb.from('meet_events').select('id,name,dates,created_at,archived_at').order('created_at',{ascending:false}).limit(100);
  if(error){box.innerHTML='<p class="mute">Could not load events: '+esc(error.message)+'</p>';return}
- box.innerHTML=data.length?data.map(v=>{const ds=v.dates||[];return '<a class="ev" href="?e='+encodeURIComponent(v.id)+'"><b>'+esc(v.name||'Untitled')+'</b><span class="mute">'+ds.length+' date'+(ds.length===1?'':'s')+(ds[0]?' from '+esc(fmtDay(ds[0])):'')+'</span></a>'}).join(''):'<p class="mute">No events yet. Make the first one above.</p>';
+ const open=data.filter(v=>!v.archived_at),closed=data.filter(v=>v.archived_at);
+ let h=open.length?'<div class="list">'+open.map(v=>card(v,false)).join('')+'</div>':'<p class="mute">No open events. Make one above.</p>';
+ if(ADMIN&&closed.length)h+='<details class="archived"><summary>Closed events ('+closed.length+')</summary><div class="list">'+closed.map(v=>card(v,true)).join('')+'</div></details>';
+ box.innerHTML=h;
 }
+$('recent').addEventListener('click',async e=>{
+ const b=e.target.closest('button[data-act]');if(!b)return;
+ b.disabled=true;b.textContent=b.dataset.act==='close'?'Closing…':'Reopening…';
+ const err=b.dataset.act==='close'?await closeEvent(b.dataset.id,'Closed by Patrick'):await reopenEvent(b.dataset.id);
+ if(err){b.disabled=false;b.textContent='Failed: '+err;return}
+ listRecent();
+});
 
 /* ---------- event ---------- */
 async function loadEvent(){
  const {data,error}=await sb.from('meet_events').select('*').eq('id',evId).maybeSingle();
  if(error){$('evTitle').textContent='Could not load this event';$('evMeta').textContent=error.message;return false}
  if(!data){$('evTitle').textContent='Event not found';$('evMeta').textContent='Check the link, or make a new event.';return false}
- ev={name:data.name,dates:data.dates||[],start:data.start_min,end:data.end_min,step:data.step,tz:data.tz};
+ ev={name:data.name,dates:data.dates||[],start:data.start_min,end:data.end_min,step:data.step,tz:data.tz,archived:data.archived_at};
  return true;
 }
 async function loadPeople(){
@@ -283,6 +311,11 @@ function render(){
  $('evMeta').textContent=ev.dates.length+' date'+(ev.dates.length===1?'':'s')+' · '+fmtTime(ev.start)+' to '+fmtTime(ev.end)+' · times in '+(ev.tz||'the organizer\'s time zone')+' · '+es.length+' responded';
  const sh=JSON.stringify([ev.dates,ev.start,ev.end,ev.step]);
  if(sh!==shape){shape=sh;$('mineGrid').innerHTML=gridHTML();$('groupGrid').innerHTML=gridHTML()}
+ const closed=!!ev.archived;
+ $('closedBar').hidden=!closed;
+ if(closed)$('closedBar').textContent='This event is closed, so new times can\'t be added. Final results are below.';
+ $('joinForm').hidden=closed;$('joinMsg').hidden=closed;$('mineBox').hidden=closed;
+ $('adminBar').hidden=!ADMIN;$('closeEv').textContent=closed?'Reopen this event':'Close this event';
  $('mineBox').classList.toggle('locked',!me);
  $('clearMine').hidden=!me;
  for(const c of $('mineGrid').querySelectorAll('.c'))c.classList.toggle('on',mine.has(c.dataset.k));
@@ -320,7 +353,7 @@ function showDetail(c){
 $('groupGrid').addEventListener('pointerover',e=>showDetail(e.target.closest('.c')));
 $('groupGrid').addEventListener('pointerdown',e=>showDetail(e.target.closest('.c')));
 
-painter($('mineGrid'),'.c',()=>!!me&&!!ev,c=>c.classList.contains('on'),(c,on)=>{on?mine.add(c.dataset.k):mine.delete(c.dataset.k);c.classList.toggle('on',on);dirty=true},()=>{queueSave();render()});
+painter($('mineGrid'),'.c',()=>!!me&&!!ev&&!ev.archived,c=>c.classList.contains('on'),(c,on)=>{on?mine.add(c.dataset.k):mine.delete(c.dataset.k);c.classList.toggle('on',on);dirty=true},()=>{queueSave();render()});
 
 $('joinForm').addEventListener('submit',e=>{
  e.preventDefault();const v=$('who').value.trim().slice(0,40);
@@ -349,6 +382,40 @@ async function save(){
  saving=false;
  if(again){again=false;save()}else if(!error)dirty=false;
 }
+
+/* ---------- closing (archiving) events ---------- */
+// Admin mode: visit /meet/?admin=on once in your browser (?admin=off to turn it off).
+const ADMIN=(()=>{const a=new URLSearchParams(location.search).get('admin');try{if(a==='on')localStorage.setItem('meet-admin','1');if(a==='off')localStorage.removeItem('meet-admin');return localStorage.getItem('meet-admin')==='1'}catch{return a==='on'}})();
+function summarize(e,rows){
+ const names=rows.map(r=>r.name).sort((a,b)=>a.localeCompare(b)),sets=rows.map(r=>({name:r.name,s:new Set(r.slots||[])})),runs=[];
+ for(const d of e.dates){let cur=null;for(let m=e.start;m<e.end;m+=e.step){const k=d+'T'+m,who=sets.filter(p=>p.s.has(k)).map(p=>p.name).sort(),sig=who.join('|');
+  if(who.length&&cur&&cur.sig===sig)cur.end=m+e.step;else{if(cur)runs.push(cur);cur=who.length?{d,start:m,end:m+e.step,who,sig}:null}}if(cur)runs.push(cur)}
+ runs.sort((a,b)=>b.who.length-a.who.length||(b.end-b.start)-(a.end-a.start)||(a.d<b.d?-1:a.d>b.d?1:a.start-b.start));
+ const r=runs[0];
+ return{responses:names.length?names.length+' responded: '+names.join(', '):'Nobody responded',
+  best:r?fmtDay(r.d)+', '+fmtTime(r.start)+' to '+fmtTime(r.end)+' ('+(r.who.length===names.length?'everyone':r.who.length+' of '+names.length)+' free: '+r.who.join(', ')+')':'No overlapping times'};
+}
+async function closeEvent(id,how){
+ const a=await sb.from('meet_events').select('*').eq('id',id).maybeSingle();
+ if(a.error||!a.data)return a.error?a.error.message:'not found';
+ const b=await sb.from('meet_responses').select('name,slots').eq('event_id',id);
+ if(b.error)return b.error.message;
+ const u=await sb.from('meet_events').update({archived_at:new Date().toISOString(),archived_reason:how}).eq('id',id);
+ if(u.error)return u.error.message;
+ const d=a.data,sum=summarize({dates:d.dates||[],start:d.start_min,end:d.end_min,step:d.step},b.data||[]);
+ const body=new URLSearchParams({'form-name':'meet-closed',event:d.name||'',how,responses:sum.responses,best:sum.best,link:location.origin+location.pathname+'?e='+id});
+ try{await fetch(location.pathname,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body.toString()})}catch{}
+ return null;
+}
+async function reopenEvent(id){const u=await sb.from('meet_events').update({archived_at:null,archived_reason:null}).eq('id',id);return u.error?u.error.message:null}
+$('closeEv').addEventListener('click',async()=>{
+ const b=$('closeEv'),closing=!ev.archived;b.disabled=true;$('adminMsg').textContent=closing?'Closing…':'Reopening…';
+ const err=closing?await closeEvent(evId,'Closed by Patrick'):await reopenEvent(evId);
+ b.disabled=false;
+ if(err){$('adminMsg').textContent='Failed: '+err;return}
+ $('adminMsg').textContent=closing?'Closed. A summary email is on its way.':'Reopened.';
+ await loadEvent();render();
+});
 
 /* ---------- email Patrick when someone adds or changes their times ---------- */
 // One email per visit, sent 45 s after the person's last change (or when they leave the page).

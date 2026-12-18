@@ -1,3 +1,7 @@
 [build]
   publish = "."
   functions = "netlify/functions"
+
+# Close past "Find a time" events daily (09:17 UTC = 1:17 AM Pacific)
+[functions."meet-archive"]
+  schedule = "17 9 * * *"
