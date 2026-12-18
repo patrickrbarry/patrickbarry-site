@@ -73,6 +73,7 @@ exports.handler = async () => {
     const sum = summarize(e, rows);
     const body = new URLSearchParams({
       'form-name': 'meet-closed',
+      subject: `Find a time: "${e.name || 'Event'}" is closed`,
       event: e.name || '',
       how: 'Closed automatically: its dates have passed',
       responses: sum.responses,

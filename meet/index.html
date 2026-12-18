@@ -163,10 +163,10 @@ label{display:block;font-weight:700;font-size:14px;margin:0 0 6px}
 
 <!-- Netlify sends an email for each submission of this hidden form (see Netlify: Forms > notifications) -->
 <form name="meet-closed" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
- <input name="event"><input name="how"><input name="responses"><input name="best"><input name="link"><input name="bot-field">
+ <input name="subject"><input name="event"><input name="how"><input name="responses"><input name="best"><input name="link"><input name="bot-field">
 </form>
 <form name="meet-notify" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
- <input name="event"><input name="person"><input name="times"><input name="link"><input name="bot-field">
+ <input name="subject"><input name="event"><input name="person"><input name="times"><input name="link"><input name="bot-field">
 </form>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
@@ -403,7 +403,7 @@ async function closeEvent(id,how){
  const u=await sb.from('meet_events').update({archived_at:new Date().toISOString(),archived_reason:how}).eq('id',id);
  if(u.error)return u.error.message;
  const d=a.data,sum=summarize({dates:d.dates||[],start:d.start_min,end:d.end_min,step:d.step},b.data||[]);
- const body=new URLSearchParams({'form-name':'meet-closed',event:d.name||'',how,responses:sum.responses,best:sum.best,link:location.origin+location.pathname+'?e='+id});
+ const body=new URLSearchParams({'form-name':'meet-closed',subject:'Find a time: "'+(d.name||'Event')+'" is closed',event:d.name||'',how,responses:sum.responses,best:sum.best,link:location.origin+location.pathname+'?e='+id});
  try{await fetch(location.pathname,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body.toString()})}catch{}
  return null;
 }
@@ -434,7 +434,7 @@ function timesSummary(){
 function sendNotify(){
  if(notified||!me||!ev)return;
  notified=true;clearTimeout(notifyT);notifyT=null;
- const body=new URLSearchParams({'form-name':'meet-notify',event:ev.name||'',person:me,times:timesSummary(),link:location.origin+location.pathname+'?e='+evId+'&who='+encodeURIComponent(keyOf(me))});
+ const body=new URLSearchParams({'form-name':'meet-notify',subject:'Find a time: '+me+' added times to "'+(ev.name||'your event')+'"',event:ev.name||'',person:me,times:timesSummary(),link:location.origin+location.pathname+'?e='+evId+'&who='+encodeURIComponent(keyOf(me))});
  try{fetch(location.pathname,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body.toString(),keepalive:true}).catch(()=>{})}catch{}
 }
 addEventListener('pagehide',()=>{if(notifyT)sendNotify()});
