@@ -1,106 +1,102 @@
 {
-  "updated_at": "2026-12-20T13:52:15Z",
+  "updated_at": "2026-12-20T18:00:08Z",
   "recent": {
     "top_tracks": [
       {
-        "name": "NEVER ENOUGH",
-        "artist": "Turnstile",
-        "album": "NEVER ENOUGH",
-        "image": "https://i.scdn.co/image/ab67616d00001e02e6b88d3e4886ae3a17621c53",
-        "url": "https://open.spotify.com/album/52yD51X7yDinwlg6tbCtpP",
-        "played_at": "2026-12-17T00:48:23.107Z",
-        "tracks": [
-          "LOOK OUT FOR ME",
-          "DULL",
-          "LIGHT DESIGN"
-        ],
-        "track_count": 3
-      },
-      {
-        "name": "Getting Killed",
+        "name": "Cobra",
         "artist": "Geese",
         "album": "Getting Killed",
         "image": "https://i.scdn.co/image/ab67616d00001e0245e82ae0372a50834825c018",
-        "url": "https://open.spotify.com/album/0eeXb23yMW6EaIgm63xxPC",
-        "played_at": "2026-12-16T17:23:35.954Z",
+        "url": "https://open.spotify.com/track/7qOBKhD1a54OvLvVee2tGf",
+        "played_at": "2026-12-20T17:49:48.339Z",
         "tracks": [
-          "Bow Down",
-          "Taxes"
+          "Cobra"
         ],
-        "track_count": 2
+        "track_count": 1
       },
       {
-        "name": "Gravity Blues",
+        "name": "Dirty Work",
+        "artist": "Steely Dan",
+        "album": "Can't Buy A Thrill",
+        "image": "https://i.scdn.co/image/ab67616d00001e020ddd7e736f870994f4707947",
+        "url": "https://open.spotify.com/track/3IvTwPCCjfZczCN2k4qPiH",
+        "played_at": "2026-12-20T17:46:11.239Z",
+        "tracks": [
+          "Dirty Work"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "SOLE",
+        "artist": "Turnstile",
+        "album": "NEVER ENOUGH",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e6b88d3e4886ae3a17621c53",
+        "url": "https://open.spotify.com/track/6PaSOin7Y9GnXRZ5U5sMsv",
+        "played_at": "2026-12-20T17:43:11.915Z",
+        "tracks": [
+          "SOLE"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "Islands of Men",
         "artist": "Geese",
-        "album": "3D Country",
-        "image": "https://i.scdn.co/image/ab67616d00001e028af65a82cdd9104f19e4047b",
-        "url": "https://open.spotify.com/track/0ChW3R8Ce4vtrcrCpKLh9A",
-        "played_at": "2026-12-16T05:42:38.127Z",
+        "album": "Getting Killed",
+        "image": "https://i.scdn.co/image/ab67616d00001e0245e82ae0372a50834825c018",
+        "url": "https://open.spotify.com/track/75DUBuQSZ5fXbp7GHbTmTV",
+        "played_at": "2026-12-20T17:40:03.237Z",
         "tracks": [
-          "Gravity Blues"
+          "Islands of Men"
         ],
         "track_count": 1
       },
       {
-        "name": "Jet",
-        "artist": "Paul McCartney, Wings",
-        "album": "Wingspan",
-        "image": "https://i.scdn.co/image/ab67616d00001e029ffa84889ead8579d832436b",
-        "url": "https://open.spotify.com/track/3PRCjIzUylrQWUyX1NbYFr",
-        "played_at": "2026-12-16T05:38:36.555Z",
+        "name": "Wristwatch",
+        "artist": "MJ Lenderman",
+        "album": "Manning Fireworks",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b18fae872e1700b83e72a15b",
+        "url": "https://open.spotify.com/track/4j2DQgFAyVuKOBFpq4vEPR",
+        "played_at": "2026-12-20T17:34:02.374Z",
         "tracks": [
-          "Jet"
+          "Wristwatch"
         ],
         "track_count": 1
       },
       {
-        "name": "Listen To What The Man Said - 2014 Remaster",
-        "artist": "Wings",
-        "album": "Venus And Mars (Archive Collection)",
-        "image": "https://i.scdn.co/image/ab67616d00001e028709fc6f85d6218690219e34",
-        "url": "https://open.spotify.com/track/0SkpjIqhANcC2QQu8DIuwG",
-        "played_at": "2026-12-16T05:33:54.623Z",
+        "name": "Capricorn",
+        "artist": "Vampire Weekend",
+        "album": "Only God Was Above Us",
+        "image": "https://i.scdn.co/image/ab67616d00001e024eb80469be3cfbbd3471081d",
+        "url": "https://open.spotify.com/track/4oAGV7IADPWfkpk6aGQqZt",
+        "played_at": "2026-12-20T17:30:20.242Z",
         "tracks": [
-          "Listen To What The Man Said - 2014 Remaster"
+          "Capricorn"
         ],
         "track_count": 1
       },
       {
-        "name": "Get Back - Remastered 2009",
-        "artist": "The Beatles",
-        "album": "Let It Be (Remastered 2009)",
-        "image": "https://i.scdn.co/image/ab67616d00001e0284243a01af3c77b56fe01ab1",
-        "url": "https://open.spotify.com/track/4MLBqAEzNN89o2M9h92Z26",
-        "played_at": "2026-12-16T05:29:54.470Z",
+        "name": "Nausica\u00e4 (Love Will Be Revealed)",
+        "artist": "Cameron Winter",
+        "album": "Heavy Metal",
+        "image": "https://i.scdn.co/image/ab67616d00001e024738aa171569052376f162fe",
+        "url": "https://open.spotify.com/track/2tdNTV4xpZgiom27mENc2N",
+        "played_at": "2026-12-20T17:26:13.536Z",
         "tracks": [
-          "Get Back - Remastered 2009"
+          "Nausica\u00e4 (Love Will Be Revealed)"
         ],
         "track_count": 1
       },
       {
-        "name": "Life During Wartime",
-        "artist": "Talking Heads",
-        "album": "Fear of Music",
-        "image": "https://i.scdn.co/image/ab67616d00001e02874328096de13649dd64c790",
-        "url": "https://open.spotify.com/track/7veDNtXlh2n0noGdD0oqBB",
-        "played_at": "2026-12-16T05:26:39.575Z",
+        "name": "Goodbye Daughters of the Revolution",
+        "artist": "The Black Crowes",
+        "album": "Warpaint",
+        "image": "https://i.scdn.co/image/ab67616d00001e022eaa41aa11232f4f9117353f",
+        "url": "https://open.spotify.com/track/4oMRGrDrvpp1TpveeAl8AQ",
+        "played_at": "2026-12-20T17:22:44.159Z",
         "tracks": [
-          "Life During Wartime"
+          "Goodbye Daughters of the Revolution"
         ],
         "track_count": 1
-      },
-      {
-        "name": "Hackney Diamonds",
-        "artist": "The Rolling Stones",
-        "album": "Hackney Diamonds",
-        "image": "https://i.scdn.co/image/ab67616d00001e02683680975bf153c97ea8ad8d",
-        "url": "https://open.spotify.com/album/1AxMcdQRLguJqSZMxvRNdO",
-        "played_at": "2026-12-16T05:22:58.493Z",
-        "tracks": [
-          "Depending On You",
-          "Get Close"
-        ],
-        "track_count": 2
       }
     ],
     "top_artists": [
@@ -115,14 +111,14 @@
         "url": "https://open.spotify.com/artist/0WCo84qtCKfbyIf1lqQWB4"
       },
       {
-        "name": "The Rolling Stones",
-        "image": "https://i.scdn.co/image/ab676161000051742b72b000ac948eba03bb3afe",
-        "url": "https://open.spotify.com/artist/22bE4uQ6baNwSHPVcDxLCe"
-      },
-      {
         "name": "Vampire Weekend",
         "image": "https://i.scdn.co/image/ab676161000051740bb49b0b71ab3f5871860617",
         "url": "https://open.spotify.com/artist/5BvJzeQpmsdsFp4HGUYUEx"
+      },
+      {
+        "name": "The Rolling Stones",
+        "image": "https://i.scdn.co/image/ab676161000051742b72b000ac948eba03bb3afe",
+        "url": "https://open.spotify.com/artist/22bE4uQ6baNwSHPVcDxLCe"
       },
       {
         "name": "2 Chainz",
@@ -130,9 +126,9 @@
         "url": "https://open.spotify.com/artist/17lzZA2AlOHwCwFALHttmp"
       },
       {
-        "name": "Paul McCartney",
-        "image": "https://i.scdn.co/image/ab6761610000517414c00beb3fb84781144246f6",
-        "url": "https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB"
+        "name": "MJ Lenderman",
+        "image": "https://i.scdn.co/image/ab6761610000517427fa0080c12d5330cf5562b8",
+        "url": "https://open.spotify.com/artist/4tK6Z8fK7Sc9133byjPGIT"
       }
     ]
   },
