@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:54:07Z",
+  "updated_at": "2026-12-23T18:18:45Z",
   "recent": {
     "top_tracks": [
       {
@@ -111,11 +111,6 @@
         "url": "https://open.spotify.com/artist/1eEfMU2AhEo7XnKgL7c304"
       },
       {
-        "name": "Geese",
-        "image": "https://i.scdn.co/image/ab67616100005174bc9546a945c7563a9eb21f3d",
-        "url": "https://open.spotify.com/artist/0WCo84qtCKfbyIf1lqQWB4"
-      },
-      {
         "name": "Tinashe",
         "image": "https://i.scdn.co/image/ab676161000051742aa31460f72545bb40d3fdd7",
         "url": "https://open.spotify.com/artist/0NIIxcxNHmOoyBx03SfTCD"
@@ -124,6 +119,11 @@
         "name": "Frank Sinatra",
         "image": "https://i.scdn.co/image/ab67616100005174248223ed1a612f85b14da149",
         "url": "https://open.spotify.com/artist/1Mxqyy3pSjf8kZZL4QVxS0"
+      },
+      {
+        "name": "Geese",
+        "image": "https://i.scdn.co/image/ab67616100005174bc9546a945c7563a9eb21f3d",
+        "url": "https://open.spotify.com/artist/0WCo84qtCKfbyIf1lqQWB4"
       },
       {
         "name": "Brenda Lee",
