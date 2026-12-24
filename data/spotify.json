@@ -1,114 +1,109 @@
 {
-  "updated_at": "2026-12-24T17:34:03Z",
+  "updated_at": "2026-12-24T22:16:11Z",
   "recent": {
     "top_tracks": [
       {
-        "name": "NEVER ENOUGH",
-        "artist": "Turnstile",
-        "album": "NEVER ENOUGH",
-        "image": "https://i.scdn.co/image/ab67616d00001e02e6b88d3e4886ae3a17621c53",
-        "url": "https://open.spotify.com/track/1zoXDi9AY4TF5JoUuCCTL6",
-        "played_at": "2026-12-22T16:33:07.054Z",
+        "name": "What You Won't Do for Love",
+        "artist": "Bobby Caldwell",
+        "album": "What You Won't Do for Love",
+        "image": "https://i.scdn.co/image/ab67616d00001e020f98789111606f77a27d6f67",
+        "url": "https://open.spotify.com/track/6Dk5fHTvH897XrVzCO64Mx",
+        "played_at": "2026-12-24T22:15:46.025Z",
         "tracks": [
-          "NEVER ENOUGH"
+          "What You Won't Do for Love"
         ],
         "track_count": 1
       },
       {
-        "name": "Crash Out",
-        "artist": "Tinashe",
-        "album": "Popstar",
-        "image": "https://i.scdn.co/image/ab67616d00001e02f8dc54881b35310061266cdf",
-        "url": "https://open.spotify.com/track/0Rt3ejQiStGoqH7yQDXSQI",
-        "played_at": "2026-12-22T16:28:55.713Z",
+        "name": "Baby Come Back",
+        "artist": "Player",
+        "album": "The Best Of Player: Baby Come Back",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ef0d65084591b500e97a2850",
+        "url": "https://open.spotify.com/track/2bwYGPDCC31QTdFca1mQRh",
+        "played_at": "2026-12-24T22:10:59.562Z",
         "tracks": [
-          "Crash Out"
+          "Baby Come Back"
         ],
         "track_count": 1
       },
       {
-        "name": "A Marshmallow World",
-        "artist": "Brenda Lee",
-        "album": "Merry Christmas From Brenda Lee",
-        "image": "https://i.scdn.co/image/ab67616d00001e027845f74d6db14b400fa61cd3",
-        "url": "https://open.spotify.com/track/6Eh1XqjaOX2BVL0hVCnwb0",
-        "played_at": "2026-12-22T02:15:12.722Z",
+        "name": "Ride Like the Wind - 2019 Remaster",
+        "artist": "Christopher Cross",
+        "album": "Christopher Cross (2019 Remaster)",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f67cd3c47c12fc17fa475893",
+        "url": "https://open.spotify.com/track/2ibiJCDgb0N53RXRtYsDtg",
+        "played_at": "2026-12-24T22:06:45.837Z",
         "tracks": [
-          "A Marshmallow World"
+          "Ride Like the Wind - 2019 Remaster"
         ],
         "track_count": 1
       },
       {
-        "name": "The First No\u00ebl",
-        "artist": "Andy Williams",
-        "album": "The Andy Williams Christmas Album",
-        "image": "https://i.scdn.co/image/ab67616d00001e02bc5b8079eaec602335cc6e5d",
-        "url": "https://open.spotify.com/track/1DvjCIefxg1YsdG3ETROph",
-        "played_at": "2026-12-22T01:12:40.406Z",
+        "name": "Give Me the Night",
+        "artist": "George Benson",
+        "album": "Give Me the Night",
+        "image": "https://i.scdn.co/image/ab67616d00001e029877c2b01fca3367809f9e27",
+        "url": "https://open.spotify.com/track/5gaUkg5JNk8c4mr2jnpX8H",
+        "played_at": "2026-12-24T22:02:15.750Z",
         "tracks": [
-          "The First No\u00ebl"
+          "Give Me the Night"
         ],
         "track_count": 1
       },
       {
-        "name": "Blue Christmas",
-        "artist": "Zach Top",
-        "album": "Blue Christmas",
-        "image": "https://i.scdn.co/image/ab67616d00001e029d54b8ab96473ca316bce8f6",
-        "url": "https://open.spotify.com/track/2Tr32Hngb0M5lEVOUFNPEO",
-        "played_at": "2026-12-22T01:09:32.474Z",
+        "name": "Just the Two of Us (feat. Bill Withers) - Edit",
+        "artist": "Grover Washington, Jr., Bill Withers",
+        "album": "Lean on Me: The Best of Bill Withers",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f8560af696925c50080dcc35",
+        "url": "https://open.spotify.com/track/2tH28YyKYOldxhuBHoI79M",
+        "played_at": "2026-12-24T21:57:14.846Z",
         "tracks": [
-          "Blue Christmas"
+          "Just the Two of Us (feat. Bill Withers) - Edit"
         ],
         "track_count": 1
       },
       {
-        "name": "Up On The House Top",
-        "artist": "Gene Autry",
-        "album": "The Original: Gene Autry Sings Rudolph The Red-Nosed Reindeer & Other Christmas Favorites",
-        "image": "https://i.scdn.co/image/ab67616d00001e024b6a1b679d5fbd0dd55a91c7",
-        "url": "https://open.spotify.com/track/4V3vrAqZhEHimov4qO8m5C",
-        "played_at": "2026-12-22T01:05:22.149Z",
+        "name": "What a Fool Believes",
+        "artist": "The Doobie Brothers",
+        "album": "Minute by Minute",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ba6340ac3b1653b6ea0e5da5",
+        "url": "https://open.spotify.com/track/2yBVeksU2EtrPJbTu4ZslK",
+        "played_at": "2026-12-24T21:53:17.333Z",
         "tracks": [
-          "Up On The House Top"
+          "What a Fool Believes"
         ],
         "track_count": 1
       },
       {
-        "name": "Driving Home for Christmas - Spotify Singles Holiday",
-        "artist": "Dasha",
-        "album": "Driving Home for Christmas - Spotify Singles Holiday",
-        "image": "https://i.scdn.co/image/ab67616d00001e0202c9e155c87ab1f28130f9fc",
-        "url": "https://open.spotify.com/track/2gciS7UJjv59l7608DFGNl",
-        "played_at": "2026-12-22T01:02:46.900Z",
+        "name": "Let It Snow! Let It Snow! Let It Snow!",
+        "artist": "Dean Martin",
+        "album": "A Winter Romance",
+        "image": "https://i.scdn.co/image/ab67616d00001e026d88028a85c771f37374c8ea",
+        "url": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg",
+        "played_at": "2026-12-24T21:49:29.987Z",
         "tracks": [
-          "Driving Home for Christmas - Spotify Singles Holiday"
+          "Let It Snow! Let It Snow! Let It Snow!"
         ],
         "track_count": 1
       },
       {
-        "name": "My Favourite Things",
-        "artist": "Tony Bennett",
-        "album": "Snowfall: The Tony Bennett Christmas Album",
-        "image": "https://i.scdn.co/image/ab67616d00001e02d41ef52554079288ae92c4d1",
-        "url": "https://open.spotify.com/track/7qLTpTd1Txpo8Vd84yci7u",
-        "played_at": "2026-12-22T01:00:00.338Z",
+        "name": "Christmas (Baby Please Come Home)",
+        "artist": "Darlene Love",
+        "album": "Christmas (Baby, Please Come Home)",
+        "image": "https://i.scdn.co/image/ab67616d00001e024bd42504ca3569f71af64fc8",
+        "url": "https://open.spotify.com/track/47ohYW8e7dxCYn9qbUMBCI",
+        "played_at": "2026-12-24T21:48:57.154Z",
         "tracks": [
-          "My Favourite Things"
+          "Christmas (Baby Please Come Home)"
         ],
         "track_count": 1
       }
     ],
     "top_artists": [
       {
-        "name": "Turnstile",
-        "image": "https://i.scdn.co/image/ab67616100005174a4c3fd0017b42344516dc16c",
-        "url": "https://open.spotify.com/artist/2qnpHrOzdmOo1S4ox3j17x"
-      },
-      {
-        "name": "Carpenters",
-        "image": "https://i.scdn.co/image/ed45f575339b044d7168780a15ff457b85be851a",
-        "url": "https://open.spotify.com/artist/1eEfMU2AhEo7XnKgL7c304"
+        "name": "Brenda Lee",
+        "image": "https://i.scdn.co/image/ab676161000051744ea49bdca366a3baa5cbb006",
+        "url": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
       },
       {
         "name": "Tinashe",
@@ -116,19 +111,24 @@
         "url": "https://open.spotify.com/artist/0NIIxcxNHmOoyBx03SfTCD"
       },
       {
-        "name": "Frank Sinatra",
-        "image": "https://i.scdn.co/image/ab67616100005174248223ed1a612f85b14da149",
-        "url": "https://open.spotify.com/artist/1Mxqyy3pSjf8kZZL4QVxS0"
+        "name": "The Doobie Brothers",
+        "image": "https://i.scdn.co/image/ab6761610000517428f5622994674caec36fd95c",
+        "url": "https://open.spotify.com/artist/39T6qqI0jDtSWWioX8eGJz"
       },
       {
-        "name": "Geese",
-        "image": "https://i.scdn.co/image/ab67616100005174bc9546a945c7563a9eb21f3d",
-        "url": "https://open.spotify.com/artist/0WCo84qtCKfbyIf1lqQWB4"
+        "name": "Dean Martin",
+        "image": "https://i.scdn.co/image/ab676161000051746cd6243f252c50b89eee1bbc",
+        "url": "https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9"
       },
       {
-        "name": "Brenda Lee",
-        "image": "https://i.scdn.co/image/ab676161000051744ea49bdca366a3baa5cbb006",
-        "url": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
+        "name": "Darlene Love",
+        "image": "https://i.scdn.co/image/deadec5dc3301a503b6987b197af912c960dd7b4",
+        "url": "https://open.spotify.com/artist/391oLRVmoTkumiN79HkTWu"
+      },
+      {
+        "name": "Laufey",
+        "image": "https://i.scdn.co/image/ab67616100005174c751deb23ed62e7cadfb669a",
+        "url": "https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO"
       }
     ]
   },
