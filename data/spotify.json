@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-25T09:37:38Z",
+  "updated_at": "2026-12-25T16:54:55Z",
   "recent": {
     "top_tracks": [
+      {
+        "name": "SEEIN\u2019 STARS",
+        "artist": "Turnstile",
+        "album": "NEVER ENOUGH",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e6b88d3e4886ae3a17621c53",
+        "url": "https://open.spotify.com/track/2Z4nIITCxUoaZvFug5FxtO",
+        "played_at": "2026-12-25T16:52:24.268Z",
+        "tracks": [
+          "SEEIN\u2019 STARS"
+        ],
+        "track_count": 1
+      },
       {
         "name": "Thank God It's Christmas",
         "artist": "Queen",
@@ -83,18 +95,6 @@
         "played_at": "2026-12-25T03:33:11.599Z",
         "tracks": [
           "take me home (4 christmas)"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres & His Orchestra)",
-        "artist": "Perry Como, The Fontane Sisters, Mitchell Ayres & His Orchestra",
-        "album": "Greatest Christmas Songs",
-        "image": "https://i.scdn.co/image/ab67616d00001e02d5f598be32d3027b9578ecd6",
-        "url": "https://open.spotify.com/track/2pXpURmn6zC5ZYDMms6fwa",
-        "played_at": "2026-12-25T03:30:13.952Z",
-        "tracks": [
-          "It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres & His Orchestra)"
         ],
         "track_count": 1
       }
