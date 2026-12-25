@@ -1,119 +1,109 @@
 {
-  "updated_at": "2026-12-25T16:54:55Z",
+  "updated_at": "2026-12-25T21:43:16Z",
   "recent": {
     "top_tracks": [
       {
-        "name": "SEEIN\u2019 STARS",
-        "artist": "Turnstile",
-        "album": "NEVER ENOUGH",
-        "image": "https://i.scdn.co/image/ab67616d00001e02e6b88d3e4886ae3a17621c53",
-        "url": "https://open.spotify.com/track/2Z4nIITCxUoaZvFug5FxtO",
-        "played_at": "2026-12-25T16:52:24.268Z",
+        "name": "Silver Bells",
+        "artist": "Dean Martin",
+        "album": "The Dean Martin Christmas Album",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e2cd235faefb5f45cc1050bc",
+        "url": "https://open.spotify.com/track/4QX5pZQpQTgVlkqfUTDim0",
+        "played_at": "2026-12-25T21:04:13.201Z",
         "tracks": [
-          "SEEIN\u2019 STARS"
+          "Silver Bells"
         ],
         "track_count": 1
       },
       {
-        "name": "Thank God It's Christmas",
-        "artist": "Queen",
-        "album": "The Works (Deluxe Edition)",
-        "image": "https://i.scdn.co/image/ab67616d00001e02975560eaf8d7e9addc85f30d",
-        "url": "https://open.spotify.com/track/2AEjZQblAZwdbcYA1qiexM",
-        "played_at": "2026-12-25T04:47:50.778Z",
+        "name": "Happy Holiday / The Holiday Season",
+        "artist": "Andy Williams",
+        "album": "The Andy Williams Christmas Album",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bc5b8079eaec602335cc6e5d",
+        "url": "https://open.spotify.com/track/3sDdyBHQ60Cs1opmIyRvhp",
+        "played_at": "2026-12-25T21:01:49.135Z",
         "tracks": [
-          "Thank God It's Christmas"
+          "Happy Holiday / The Holiday Season"
         ],
         "track_count": 1
       },
       {
-        "name": "The Christmas Song",
-        "artist": "Olivia Dean",
-        "album": "The Christmas Song",
-        "image": "https://i.scdn.co/image/ab67616d00001e020d06d742f447db58556906bc",
-        "url": "https://open.spotify.com/track/4WRb5qAPnvMbUIrnjLaggC",
-        "played_at": "2026-12-25T03:46:05.470Z",
+        "name": "Do You Hear What I Hear? - Remastered 2006",
+        "artist": "Bing Crosby",
+        "album": "Bing Crosby - Christmas Classics",
+        "image": "https://i.scdn.co/image/ab67616d00001e027459a0913548d00ff4455259",
+        "url": "https://open.spotify.com/track/5aDoUmxBsbdpS16alksb5Z",
+        "played_at": "2026-12-25T20:59:07.771Z",
         "tracks": [
-          "The Christmas Song"
+          "Do You Hear What I Hear? - Remastered 2006"
         ],
         "track_count": 1
       },
       {
-        "name": "Let It Snow! Let It Snow! Let It Snow! (with The B. Swanson Quartet)",
-        "artist": "Frank Sinatra, B. Swanson Quartet",
-        "album": "Christmas Songs by Sinatra",
-        "image": "https://i.scdn.co/image/ab67616d00001e029457e3a848ca8bc8270f6057",
-        "url": "https://open.spotify.com/track/4kKdvXD0ez7jp1296JmAts",
-        "played_at": "2026-12-25T03:43:10.125Z",
+        "name": "Caroling, Caroling",
+        "artist": "Nat King Cole",
+        "album": "The Christmas Song (Expanded Edition)",
+        "image": "https://i.scdn.co/image/ab67616d00001e0230dc6027fd140c7ba68e900c",
+        "url": "https://open.spotify.com/track/11Z7sdkpC5IaaydoIvDn74",
+        "played_at": "2026-12-25T20:56:22.101Z",
         "tracks": [
-          "Let It Snow! Let It Snow! Let It Snow! (with The B. Swanson Quartet)"
+          "Caroling, Caroling"
         ],
         "track_count": 1
       },
       {
-        "name": "Little Saint Nick - 1991 Remix",
-        "artist": "The Beach Boys",
-        "album": "The Beach Boys' Christmas Album",
-        "image": "https://i.scdn.co/image/ab67616d00001e0208c270b3ef1602ff84ed2c05",
-        "url": "https://open.spotify.com/track/5xlS0QkVrSH7ssEbBgBzbM",
-        "played_at": "2026-12-25T03:40:34.718Z",
+        "name": "Frosty the Snowman",
+        "artist": "The Ronettes",
+        "album": "A Christmas Gift For You From Phil Spector",
+        "image": "https://i.scdn.co/image/ab67616d00001e020899a5627109fbfd913f1727",
+        "url": "https://open.spotify.com/track/7n5m8nDAnyXo81tr4B3Bcw",
+        "played_at": "2026-12-25T20:54:20.141Z",
         "tracks": [
-          "Little Saint Nick - 1991 Remix"
+          "Frosty the Snowman"
         ],
         "track_count": 1
       },
       {
-        "name": "Merry Christmas Darling - Spotify Singles Holiday",
-        "artist": "NIKI",
-        "album": "Merry Christmas Darling - Spotify Singles Holiday",
-        "image": "https://i.scdn.co/image/ab67616d00001e02159acc77a33564ac05a611df",
-        "url": "https://open.spotify.com/track/4ukTFyAEnLtqAYC1uw57aD",
-        "played_at": "2026-12-25T03:38:35.908Z",
+        "name": "(Everybody's Waitin' For) The Man With The Bag",
+        "artist": "Kay Starr",
+        "album": "A Capitol Christmas",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fd5194116530b88579c63eb3",
+        "url": "https://open.spotify.com/track/7azp0ySqPkkXHi9M9aeg3T",
+        "played_at": "2026-12-25T20:51:59.374Z",
         "tracks": [
-          "Merry Christmas Darling - Spotify Singles Holiday"
+          "(Everybody's Waitin' For) The Man With The Bag"
         ],
         "track_count": 1
       },
       {
-        "name": "Christmas Time Is Here - Vocal",
-        "artist": "Vince Guaraldi Trio",
-        "album": "A Charlie Brown Christmas [2012 Remastered & Expanded Edition]",
-        "image": "https://i.scdn.co/image/ab67616d00001e02644aec058f5a108fac6ec0fb",
-        "url": "https://open.spotify.com/track/06Pfxmp9TtC2H00apclouT",
-        "played_at": "2026-12-25T03:35:58.020Z",
+        "name": "A Marshmallow World",
+        "artist": "Darlene Love",
+        "album": "A Christmas Gift For You From Phil Spector",
+        "image": "https://i.scdn.co/image/ab67616d00001e020899a5627109fbfd913f1727",
+        "url": "https://open.spotify.com/track/7GNsHkiYPcQQjvhTiILFUL",
+        "played_at": "2026-12-25T20:49:17.032Z",
         "tracks": [
-          "Christmas Time Is Here - Vocal"
+          "A Marshmallow World"
         ],
         "track_count": 1
       },
       {
-        "name": "take me home (4 christmas)",
-        "artist": "Olivia Rodrigo",
-        "album": "take me home (4 christmas)",
-        "image": "https://i.scdn.co/image/ab67616d00001e02046e076b1fba2bac0770f65f",
-        "url": "https://open.spotify.com/track/4UjYZS6Jbt3lee27qmiNOu",
-        "played_at": "2026-12-25T03:33:11.599Z",
+        "name": "Cool Yule",
+        "artist": "Louis Armstrong, The Commanders",
+        "album": "The Decca Singles 1949-1958",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e9de8f0a84e44c32d748d3eb",
+        "url": "https://open.spotify.com/track/2QWKbE6GpWhRtlbRwcP7g8",
+        "played_at": "2026-12-25T20:46:50.955Z",
         "tracks": [
-          "take me home (4 christmas)"
+          "Cool Yule"
         ],
         "track_count": 1
       }
     ],
     "top_artists": [
       {
-        "name": "Frank Sinatra",
-        "image": "https://i.scdn.co/image/ab67616100005174248223ed1a612f85b14da149",
-        "url": "https://open.spotify.com/artist/1Mxqyy3pSjf8kZZL4QVxS0"
-      },
-      {
-        "name": "Mariah Carey",
-        "image": "https://i.scdn.co/image/ab6761610000517417037ab32f28bf1e7b092bde",
-        "url": "https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ"
-      },
-      {
-        "name": "Laufey",
-        "image": "https://i.scdn.co/image/ab67616100005174c751deb23ed62e7cadfb669a",
-        "url": "https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO"
+        "name": "Bing Crosby",
+        "image": "https://i.scdn.co/image/ab67616100005174efe8005b7fcc4327cd1e382d",
+        "url": "https://open.spotify.com/artist/6ZjFtWeHP9XN7FeKSUe80S"
       },
       {
         "name": "Nat King Cole",
@@ -121,14 +111,24 @@
         "url": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
       },
       {
-        "name": "Michael Bubl\u00e9",
-        "image": "https://i.scdn.co/image/ab676161000051744fc97b9fa6874f06699c535e",
-        "url": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
+        "name": "Darlene Love",
+        "image": "https://i.scdn.co/image/deadec5dc3301a503b6987b197af912c960dd7b4",
+        "url": "https://open.spotify.com/artist/391oLRVmoTkumiN79HkTWu"
       },
       {
-        "name": "Kelly Clarkson",
-        "image": "https://i.scdn.co/image/ab67616100005174efb966f070f078ccd302f342",
-        "url": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+        "name": "Dean Martin",
+        "image": "https://i.scdn.co/image/ab676161000051746cd6243f252c50b89eee1bbc",
+        "url": "https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9"
+      },
+      {
+        "name": "The Ronettes",
+        "image": "https://i.scdn.co/image/ab67616100005174c47897b69089f59e31817f26",
+        "url": "https://open.spotify.com/artist/7CyeXFnOrfC1N6z4naIpgo"
+      },
+      {
+        "name": "Andy Williams",
+        "image": "https://i.scdn.co/image/ab676161000051745888acdca5e748e796b4e69b",
+        "url": "https://open.spotify.com/artist/4sj6D0zlMOl25nprDJBiU9"
       }
     ]
   },
