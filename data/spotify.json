@@ -1,100 +1,100 @@
 {
-  "updated_at": "2026-12-28T08:56:04Z",
+  "updated_at": "2026-12-28T19:34:29Z",
   "recent": {
     "top_tracks": [
       {
-        "name": "Hollywood Nights",
-        "artist": "Bob Seger",
-        "album": "Stranger In Town",
-        "image": "https://i.scdn.co/image/ab67616d00001e02ef063cb80508c55eb443a671",
-        "url": "https://open.spotify.com/track/5VbePtZp1at8gH990zVyTI",
-        "played_at": "2026-12-28T02:03:30.738Z",
+        "name": "The Longest Wave",
+        "artist": "Red Hot Chili Peppers",
+        "album": "The Getaway",
+        "image": "https://i.scdn.co/image/ab67616d00001e0258406b3f1ac3ceaff7a64fef",
+        "url": "https://open.spotify.com/track/0pjCkLjbgSLn5c0Ilwuv8z",
+        "played_at": "2026-12-28T16:47:08.861Z",
         "tracks": [
-          "Hollywood Nights"
+          "The Longest Wave"
         ],
         "track_count": 1
       },
       {
-        "name": "Spend It",
-        "artist": "2 Chainz",
-        "album": "Codeine Cowboy",
-        "image": "https://i.scdn.co/image/ab67616d00001e020c3a068e5aff2397a3826076",
-        "url": "https://open.spotify.com/track/36vjs14mqcOXQEZrFnK0Kp",
-        "played_at": "2026-12-27T21:31:24.183Z",
+        "name": "In The Stars",
+        "artist": "The Rolling Stones",
+        "album": "Foreign Tongues",
+        "image": "https://i.scdn.co/image/ab67616d00001e0213b9f6190eb9a01538240c62",
+        "url": "https://open.spotify.com/track/2NxvINbGnBMtcphlpX3UDE",
+        "played_at": "2026-12-28T16:44:06.705Z",
         "tracks": [
-          "Spend It"
+          "In The Stars"
         ],
         "track_count": 1
       },
       {
-        "name": "Renegade",
-        "artist": "Styx",
-        "album": "Pieces Of Eight",
-        "image": "https://i.scdn.co/image/ab67616d00001e02f106d873a30a31efa73f4e74",
-        "url": "https://open.spotify.com/track/1CQqupcyMg7176PPmIVmSj",
-        "played_at": "2026-12-27T21:27:54.477Z",
+        "name": "The Lost Art Of Keeping A Secret",
+        "artist": "Queens of the Stone Age",
+        "album": "Rated R",
+        "image": "https://i.scdn.co/image/ab67616d00001e029c4d9db5d6895352b6eea6fc",
+        "url": "https://open.spotify.com/track/1RwDsaft1szD0FO3DVEtaT",
+        "played_at": "2026-12-28T16:40:12.289Z",
         "tracks": [
-          "Renegade"
+          "The Lost Art Of Keeping A Secret"
         ],
         "track_count": 1
       },
       {
-        "name": "Dirty Work",
-        "artist": "Steely Dan",
-        "album": "Can't Buy A Thrill",
-        "image": "https://i.scdn.co/image/ab67616d00001e020ddd7e736f870994f4707947",
-        "url": "https://open.spotify.com/track/3IvTwPCCjfZczCN2k4qPiH",
-        "played_at": "2026-12-27T21:23:37.303Z",
+        "name": "Sting Me",
+        "artist": "The Black Crowes",
+        "album": "The Southern Harmony And Musical Companion",
+        "image": "https://i.scdn.co/image/ab67616d00001e028d02d37cd208d1cb2e0d29a4",
+        "url": "https://open.spotify.com/track/134cGRMQbwEn7XQcSBFvkm",
+        "played_at": "2026-12-28T16:36:36.976Z",
         "tracks": [
-          "Dirty Work"
+          "Sting Me"
         ],
         "track_count": 1
       },
       {
-        "name": "Money for Nothing",
-        "artist": "Dire Straits",
-        "album": "Brothers in Arms",
-        "image": "https://i.scdn.co/image/ab67616d00001e02fb995d2871f084b34afae3b3",
-        "url": "https://open.spotify.com/track/4yqtwO7MQIIXqoiRBPHAgR",
-        "played_at": "2026-12-27T21:20:27.179Z",
+        "name": "Peaches",
+        "artist": "The Presidents Of The United States Of America",
+        "album": "The Presidents of The United States of America: Ten Year Super Bonus Special Anniversary Edition",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ec96ce38f636ef7b49460079",
+        "url": "https://open.spotify.com/track/750wm5pwuAQfnSLX8mxa5f",
+        "played_at": "2026-12-28T16:31:35.792Z",
         "tracks": [
-          "Money for Nothing"
+          "Peaches"
         ],
         "track_count": 1
       },
       {
-        "name": "Big Steppin' (feat. E-40 & P-Lo) - Remix",
-        "artist": "Timeless Stunna, QuakeBeatz, E-40, P-Lo",
-        "album": "Big Steppin' (Remix) [feat. E-40 & P-Lo]",
-        "image": "https://i.scdn.co/image/ab67616d00001e0211e4b8def4c8dfe38e1da433",
-        "url": "https://open.spotify.com/track/7wOG9tjfJUrdMQvV5BXJz1",
-        "played_at": "2026-12-27T21:12:00.798Z",
+        "name": "Santa Monica - Remastered 2025",
+        "artist": "Everclear",
+        "album": "Sparkle And Fade (30th Anniversary Remastered Deluxe Edition)",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bbb3ef616769e83c5aa70938",
+        "url": "https://open.spotify.com/track/72oAuKZFmh2ZHiCTJGPaMh",
+        "played_at": "2026-12-28T16:29:03.727Z",
         "tracks": [
-          "Big Steppin' (feat. E-40 & P-Lo) - Remix"
+          "Santa Monica - Remastered 2025"
         ],
         "track_count": 1
       },
       {
-        "name": "Riot",
-        "artist": "2 Chainz",
-        "album": "Based On A T.R.U. Story (Deluxe)",
-        "image": "https://i.scdn.co/image/ab67616d00001e022a0e6aff34e828392e1df7d0",
-        "url": "https://open.spotify.com/track/4gd29fPdIIIU7cHJXwtycl",
-        "played_at": "2026-12-27T21:08:53.041Z",
+        "name": "Bite My Head Off",
+        "artist": "The Rolling Stones",
+        "album": "Hackney Diamonds",
+        "image": "https://i.scdn.co/image/ab67616d00001e02683680975bf153c97ea8ad8d",
+        "url": "https://open.spotify.com/track/5C6p9XU3B36GPyfzcNBP6R",
+        "played_at": "2026-12-28T16:25:48.215Z",
         "tracks": [
-          "Riot"
+          "Bite My Head Off"
         ],
         "track_count": 1
       },
       {
-        "name": "Enter Sandman (Remastered)",
-        "artist": "Metallica",
-        "album": "Metallica (Remastered)",
-        "image": "https://i.scdn.co/image/ab67616d00001e021f9edf15e43f4c2f4938b869",
-        "url": "https://open.spotify.com/track/3VqHuw0wFlIHcIPWkhIbdQ",
-        "played_at": "2026-12-27T21:06:05.550Z",
+        "name": "Gone",
+        "artist": "The Black Crowes",
+        "album": "amorica.",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fd80dcd6e6fa06d0603d64f3",
+        "url": "https://open.spotify.com/track/1DeDhpnSSy6KQTwajbGErO",
+        "played_at": "2026-12-28T16:22:29.153Z",
         "tracks": [
-          "Enter Sandman (Remastered)"
+          "Gone"
         ],
         "track_count": 1
       }
@@ -116,14 +116,14 @@
         "url": "https://open.spotify.com/artist/3crnzLy8R4lVwaigKEOz7V"
       },
       {
-        "name": "Paul McCartney",
-        "image": "https://i.scdn.co/image/ab6761610000517414c00beb3fb84781144246f6",
-        "url": "https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB"
+        "name": "The Rolling Stones",
+        "image": "https://i.scdn.co/image/ab676161000051742b72b000ac948eba03bb3afe",
+        "url": "https://open.spotify.com/artist/22bE4uQ6baNwSHPVcDxLCe"
       },
       {
-        "name": "Wings",
-        "image": "https://i.scdn.co/image/ab67616100005174e2990620300995034db37d79",
-        "url": "https://open.spotify.com/artist/3sFhA6G1N0gG1pszb6kk1m"
+        "name": "The Black Crowes",
+        "image": "https://i.scdn.co/image/ab676161000051747177a009d34c009b8dbf596c",
+        "url": "https://open.spotify.com/artist/5krkohEVJYw0qoB5VWwxaC"
       },
       {
         "name": "Bob Seger",
