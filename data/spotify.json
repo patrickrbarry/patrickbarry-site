@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T01:45:32Z",
+  "updated_at": "2026-12-28T08:56:04Z",
   "recent": {
     "top_tracks": [
       {
@@ -8,7 +8,7 @@
         "album": "Stranger In Town",
         "image": "https://i.scdn.co/image/ab67616d00001e02ef063cb80508c55eb443a671",
         "url": "https://open.spotify.com/track/5VbePtZp1at8gH990zVyTI",
-        "played_at": "2026-12-27T22:34:38.035Z",
+        "played_at": "2026-12-28T02:03:30.738Z",
         "tracks": [
           "Hollywood Nights"
         ],
@@ -116,11 +116,6 @@
         "url": "https://open.spotify.com/artist/3crnzLy8R4lVwaigKEOz7V"
       },
       {
-        "name": "Steely Dan",
-        "image": "https://i.scdn.co/image/067bf3caa525edb4e97e19b2a630ccf361897350",
-        "url": "https://open.spotify.com/artist/6P7H3ai06vU1sGvdpBwDmE"
-      },
-      {
         "name": "Paul McCartney",
         "image": "https://i.scdn.co/image/ab6761610000517414c00beb3fb84781144246f6",
         "url": "https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB"
@@ -129,6 +124,11 @@
         "name": "Wings",
         "image": "https://i.scdn.co/image/ab67616100005174e2990620300995034db37d79",
         "url": "https://open.spotify.com/artist/3sFhA6G1N0gG1pszb6kk1m"
+      },
+      {
+        "name": "Bob Seger",
+        "image": "https://i.scdn.co/image/ab67616100005174d98e2abb8fbebc2e2340f178",
+        "url": "https://open.spotify.com/artist/485uL27bPomh29R4JmQehQ"
       }
     ]
   },
@@ -223,10 +223,10 @@
         "url": "https://open.spotify.com/artist/2TwOrUcYnAlIiKmVQkkoSZ"
       },
       {
-        "name": "Tinashe",
-        "image": "https://i.scdn.co/image/ab676161000051742aa31460f72545bb40d3fdd7",
+        "name": "Steely Dan",
+        "image": "https://i.scdn.co/image/067bf3caa525edb4e97e19b2a630ccf361897350",
         "genres": [],
-        "url": "https://open.spotify.com/artist/0NIIxcxNHmOoyBx03SfTCD"
+        "url": "https://open.spotify.com/artist/6P7H3ai06vU1sGvdpBwDmE"
       }
     ]
   },
