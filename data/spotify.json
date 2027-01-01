@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-31T21:37:13Z",
+  "updated_at": "2027-01-01T02:16:51Z",
   "recent": {
     "top_tracks": [
+      {
+        "name": "Memory Box",
+        "artist": "Peter Cat Recording Co.",
+        "album": "Bismillah",
+        "image": "https://i.scdn.co/image/ab67616d00001e02db88abf0fe30030cf30c3a87",
+        "url": "https://open.spotify.com/track/6C5xm2roWdAIda9WJmu1jG",
+        "played_at": "2026-12-31T22:47:58.909Z",
+        "tracks": [
+          "Memory Box"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "Joker Lips",
+        "artist": "MJ Lenderman",
+        "album": "Manning Fireworks",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b18fae872e1700b83e72a15b",
+        "url": "https://open.spotify.com/track/2zFtMNj2s82nml4wSKbtyL",
+        "played_at": "2026-12-31T22:47:09.545Z",
+        "tracks": [
+          "Joker Lips"
+        ],
+        "track_count": 1
+      },
+      {
+        "name": "Cobra",
+        "artist": "Geese",
+        "album": "Getting Killed",
+        "image": "https://i.scdn.co/image/ab67616d00001e0245e82ae0372a50834825c018",
+        "url": "https://open.spotify.com/track/7qOBKhD1a54OvLvVee2tGf",
+        "played_at": "2026-12-31T22:44:16.944Z",
+        "tracks": [
+          "Cobra"
+        ],
+        "track_count": 1
+      },
       {
         "name": "Moon So High",
         "artist": "Remi Wolf, John Mayer",
@@ -59,42 +95,6 @@
         "played_at": "2026-12-28T16:36:36.976Z",
         "tracks": [
           "Sting Me"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Peaches",
-        "artist": "The Presidents Of The United States Of America",
-        "album": "The Presidents of The United States of America: Ten Year Super Bonus Special Anniversary Edition",
-        "image": "https://i.scdn.co/image/ab67616d00001e02ec96ce38f636ef7b49460079",
-        "url": "https://open.spotify.com/track/750wm5pwuAQfnSLX8mxa5f",
-        "played_at": "2026-12-28T16:31:35.792Z",
-        "tracks": [
-          "Peaches"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Santa Monica - Remastered 2025",
-        "artist": "Everclear",
-        "album": "Sparkle And Fade (30th Anniversary Remastered Deluxe Edition)",
-        "image": "https://i.scdn.co/image/ab67616d00001e02bbb3ef616769e83c5aa70938",
-        "url": "https://open.spotify.com/track/72oAuKZFmh2ZHiCTJGPaMh",
-        "played_at": "2026-12-28T16:29:03.727Z",
-        "tracks": [
-          "Santa Monica - Remastered 2025"
-        ],
-        "track_count": 1
-      },
-      {
-        "name": "Bite My Head Off",
-        "artist": "The Rolling Stones",
-        "album": "Hackney Diamonds",
-        "image": "https://i.scdn.co/image/ab67616d00001e02683680975bf153c97ea8ad8d",
-        "url": "https://open.spotify.com/track/5C6p9XU3B36GPyfzcNBP6R",
-        "played_at": "2026-12-28T16:25:48.215Z",
-        "tracks": [
-          "Bite My Head Off"
         ],
         "track_count": 1
       }
