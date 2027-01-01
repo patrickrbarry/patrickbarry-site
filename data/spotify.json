@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:16:51Z",
+  "updated_at": "2027-01-01T10:23:52Z",
   "recent": {
     "top_tracks": [
       {
@@ -254,18 +254,18 @@
         "url": "https://open.spotify.com/track/7nVLwt95qTvBUZmYRyggRr"
       },
       {
-        "name": "luther (with sza)",
-        "artist": "Kendrick Lamar, SZA",
-        "album": "GNX",
-        "image": "https://i.scdn.co/image/ab67616d00001e02e2a0a166493a2bde5480a420",
-        "url": "https://open.spotify.com/track/45J4avUb9Ni0bnETYaYFVJ"
-      },
-      {
         "name": "NEVER ENOUGH",
         "artist": "Turnstile",
         "album": "NEVER ENOUGH",
         "image": "https://i.scdn.co/image/ab67616d00001e02e6b88d3e4886ae3a17621c53",
         "url": "https://open.spotify.com/track/1zoXDi9AY4TF5JoUuCCTL6"
+      },
+      {
+        "name": "luther (with sza)",
+        "artist": "Kendrick Lamar, SZA",
+        "album": "GNX",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e2a0a166493a2bde5480a420",
+        "url": "https://open.spotify.com/track/45J4avUb9Ni0bnETYaYFVJ"
       },
       {
         "name": "CPR",
@@ -275,18 +275,18 @@
         "url": "https://open.spotify.com/track/0K7FxrnT2QE5O4EqjQU7kO"
       },
       {
-        "name": "squabble up",
-        "artist": "Kendrick Lamar",
-        "album": "GNX",
-        "image": "https://i.scdn.co/image/ab67616d00001e02e2a0a166493a2bde5480a420",
-        "url": "https://open.spotify.com/track/0nj9Bq5sHDiTxSHunhgkFb"
-      },
-      {
         "name": "mangetout",
         "artist": "Wet Leg",
         "album": "moisturizer",
         "image": "https://i.scdn.co/image/ab67616d00001e022f9e981ef2f67e481a6bac03",
         "url": "https://open.spotify.com/track/5UW4tA4j23YL6kDfRw3rWT"
+      },
+      {
+        "name": "Banshee",
+        "artist": "Comfort Fashion",
+        "album": "Salt Veridian",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bcab01f5166397758f16edb6",
+        "url": "https://open.spotify.com/track/1mTOZNFuQ9lgij5CPEhvOP"
       }
     ],
     "top_artists": [
