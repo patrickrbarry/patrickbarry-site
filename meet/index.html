@@ -117,7 +117,7 @@ label{display:block;font-weight:700;font-size:14px;margin:0 0 6px}
     <div><label for="startH">No earlier than</label><select id="startH"></select></div>
     <div><label for="endH">No later than</label><select id="endH"></select></div>
    </div>
-   <div><label for="step">Time slots</label><select id="step"><option value="15">15 minutes</option><option value="30" selected>30 minutes</option><option value="60">1 hour</option></select></div>
+   <div><label for="step">Time slots</label><select id="step"><option value="15">15 minutes</option><option value="30" selected>30 minutes</option><option value="60">1 hour</option><option value="120">2 hours</option><option value="180">3 hours</option><option value="240">4 hours</option></select><p class="mute" id="stepHint" style="margin:6px 0 0" hidden></p></div>
    <p class="mute" style="margin:0">Times are in your time zone: <b id="tzName"></b>.</p>
    <button id="createBtn" type="submit">Create event</button>
    <div class="msg" id="createMsg" role="status"></div>
@@ -195,6 +195,15 @@ let ev=null,evId=null,people={},me=null,mine=new Set(),shape='',dirty=false,save
 
 for(const id of['startH','endH']){const s=$(id);for(let h=0;h<=24;h++){const o=document.createElement('option');o.value=h*60;o.textContent=fmtTime(h*60);s.append(o)}}
 $('startH').value='540';$('endH').value='1020';
+// Long slots: list the blocks they make, since a window may not divide evenly.
+function stepHint(){
+ const s=+$('startH').value,en=+$('endH').value,st=+$('step').value,h=$('stepHint'),b=[];
+ for(let m=s;m+st<=en;m+=st)b.push(fmtTime(m)+' to '+fmtTime(m+st));
+ h.hidden=st<=60||en<=s;if(h.hidden)return;
+ const end=s+b.length*st;
+ h.textContent=b.length?'Slots: '+b.join(', ')+'.'+(end<en?' '+fmtTime(end)+' to '+fmtTime(en)+' is left over.':''):'Your hours are shorter than one slot.';
+}
+for(const id of['startH','endH','step'])$(id).addEventListener('change',stepHint);stepHint();
 
 function painter(box,sel,can,isOn,apply,done){
  let mode=null,seen=null;
@@ -229,6 +238,7 @@ $('createForm').addEventListener('submit',async e=>{
  if(!sel.size){msg.textContent='Pick at least one date.';return}
  if(sel.size>31){msg.textContent='Pick 31 dates or fewer.';return}
  if(en<=s){msg.textContent='"No later than" must be after "No earlier than".';return}
+ if(en-s<step){msg.textContent='Your hours are shorter than one time slot.';return}
  if(!sb){msg.textContent=NOT_READY;return}
  const id=Math.random().toString(36).slice(2,10);
  $('createBtn').disabled=true;msg.textContent='Creating…';
@@ -290,9 +300,9 @@ async function showEvent(id){
  poll=setInterval(()=>{if(!document.hidden&&!saving)loadPeople()},8000);
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadPeople()});
 }
-const times=()=>{const o=[];for(let m=ev.start;m<ev.end;m+=ev.step)o.push(m);return o};
+const times=()=>{const o=[];for(let m=ev.start;m+ev.step<=ev.end;m+=ev.step)o.push(m);return o};
 function gridHTML(){
- const ts=times(),n=ev.dates.length,cell=ev.step===15?12:ev.step===60?28:18;
+ const ts=times(),n=ev.dates.length,cell=ev.step===15?12:ev.step===60?28:ev.step>60?28+ev.step/10:18;
  let h='<div class="grid" style="grid-template-columns:auto repeat('+n+',minmax(46px,1fr))"><span></span>';
  h+=ev.dates.map(d=>{const x=parse(d);return '<span class="dh">'+esc(x.toLocaleDateString(undefined,{weekday:'short'}))+'<b>'+esc(x.toLocaleDateString(undefined,{month:'short',day:'numeric'}))+'</b></span>'}).join('');
  ts.forEach(m=>{h+='<span class="tl">'+(m%60===0?esc(fmtTime(m)):'')+'</span>';h+=ev.dates.map(d=>'<span class="c'+(m%60===0?' hr':'')+'" style="height:'+cell+'px" data-k="'+esc(d)+'T'+m+'"></span>').join('')});
@@ -303,7 +313,7 @@ function entries(){
  if(me&&(mine.size||people[mk]))out.push({name:me,slots:mine,me:true});
  return out.sort((a,b)=>a.name.localeCompare(b.name));
 }
-const slotLabel=k=>{const[d,m]=k.split('T');return fmtDay(d)+', '+fmtTime(+m)};
+const slotLabel=k=>{const[d,m]=k.split('T');return fmtDay(d)+', '+fmtTime(+m)+(ev.step>60?' to '+fmtTime(+m+ev.step):'')};
 function render(){
  if(!ev)return;
  $('evTitle').textContent=ev.name||'Untitled';document.title=(ev.name||'Event')+' · Find a time';
@@ -388,7 +398,7 @@ async function save(){
 const ADMIN=(()=>{const a=new URLSearchParams(location.search).get('admin');try{if(a==='on')localStorage.setItem('meet-admin','1');if(a==='off')localStorage.removeItem('meet-admin');return localStorage.getItem('meet-admin')==='1'}catch{return a==='on'}})();
 function summarize(e,rows){
  const names=rows.map(r=>r.name).sort((a,b)=>a.localeCompare(b)),sets=rows.map(r=>({name:r.name,s:new Set(r.slots||[])})),runs=[];
- for(const d of e.dates){let cur=null;for(let m=e.start;m<e.end;m+=e.step){const k=d+'T'+m,who=sets.filter(p=>p.s.has(k)).map(p=>p.name).sort(),sig=who.join('|');
+ for(const d of e.dates){let cur=null;for(let m=e.start;m+e.step<=e.end;m+=e.step){const k=d+'T'+m,who=sets.filter(p=>p.s.has(k)).map(p=>p.name).sort(),sig=who.join('|');
   if(who.length&&cur&&cur.sig===sig)cur.end=m+e.step;else{if(cur)runs.push(cur);cur=who.length?{d,start:m,end:m+e.step,who,sig}:null}}if(cur)runs.push(cur)}
  runs.sort((a,b)=>b.who.length-a.who.length||(b.end-b.start)-(a.end-a.start)||(a.d<b.d?-1:a.d>b.d?1:a.start-b.start));
  const r=runs[0];

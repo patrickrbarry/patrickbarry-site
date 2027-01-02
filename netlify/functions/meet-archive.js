@@ -35,7 +35,7 @@ function summarize(e, rows) {
   const runs = [];
   for (const d of e.dates) {
     let cur = null;
-    for (let m = e.start_min; m < e.end_min; m += e.step) {
+    for (let m = e.start_min; m + e.step <= e.end_min; m += e.step) {
       const k = d + 'T' + m;
       const who = sets.filter(p => p.s.has(k)).map(p => p.name).sort();
       const sig = who.join('|');
